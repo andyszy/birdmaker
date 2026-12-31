@@ -1,0 +1,7 @@
+{
+  "id": "cardinal-hen",
+  "name": "Northern cardinal, female",
+  "formOf": "cardinal",
+  "shape": { "lean": 28, "crest": 0.9 },
+  "paint": { "body": "#b39a7c", "wing": "#9c6f57", "tips": "#8a5a48", "crown": "#a8604a", "crest": "#a8564a", "throat": "#57483e", "back": "#9f8a70", "tail": "#a05d4b", "beak": "#cf5a2c", "legs": "#6d4a3f" }
+}

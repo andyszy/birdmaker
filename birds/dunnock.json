@@ -1,0 +1,11 @@
+{
+  "id": "dunnock",
+  "name": "Dunnock",
+  "scientific": "Prunella modularis",
+  "parent": "prunellidae",
+  "way": "song",
+  "shape": { "lean": 16, "grain": 0.35 },
+  "paint": { "body": "#85644a", "wing": "#75543c", "tips": "#55402f", "head": "#7b7f86", "crown": "#857a6c", "throat": "#7b7f86", "breast": "#7f838a", "belly": "#a89f92", "back": "#75543c", "tail": "#5f4a39", "beak": "#332f2c", "legs": "#a5745c" },
+  "size": { "beak": 14, "beakWidth": 3.7, "beakDepth": 3.6, "leg": 20.4, "wing": 69.1, "tip": 14.7, "inner": 54.5, "tail": 59.6, "weight": 20.2 },
+  "sizeFrom": "AVONET"
+}

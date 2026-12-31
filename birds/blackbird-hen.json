@@ -1,0 +1,7 @@
+{
+  "id": "blackbird-hen",
+  "name": "Common blackbird, female",
+  "formOf": "blackbird",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#58483b", "wing": "#4e4034", "tips": "#42372e", "throat": "#8a7a69", "breast": "#6d5a49", "beak": "#7d6a4c", "legs": "#5a4638" }
+}

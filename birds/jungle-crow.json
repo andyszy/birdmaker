@@ -1,0 +1,10 @@
+{
+  "id": "jungle-crow",
+  "name": "Large-billed crow",
+  "scientific": "Corvus macrorhynchos",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14, "head": 1.06 },
+  "paint": { "body": "#22232a", "wing": "#24252d", "tips": "#1b1c21", "beak": "#151515", "legs": "#1b1b1b" },
+  "size": { "beak": 62, "beakWidth": 17.4, "beakDepth": 21.9, "leg": 57, "wing": 318.6, "tip": 111.2, "inner": 207.6, "tail": 182.9, "weight": 513.1 },
+  "sizeFrom": "AVONET"
+}

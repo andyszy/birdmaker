@@ -1,0 +1,11 @@
+{
+  "id": "house-wren",
+  "name": "House wren",
+  "scientific": "Troglodytes aedon",
+  "alsoCalled": ["Troglodytes musculus"],
+  "parent": "troglodytidae",
+  "shape": { "lean": 24, "arch": 0.8, "grain": 0.4 },
+  "paint": { "body": "#94785f", "wing": "#80634b", "tips": "#634c3a", "throat": "#c9b8a2", "breast": "#bda78e", "belly": "#c3b19a", "tail": "#7a5d47", "beak": "#4d3d30", "legs": "#9c7a5c" },
+  "size": { "beak": 15.9, "beakWidth": 3, "beakDepth": 3.1, "leg": 20.1, "wing": 51.4, "tip": 6.7, "inner": 44.9, "tail": 41.1, "weight": 10.9 },
+  "sizeFrom": "AVONET"
+}

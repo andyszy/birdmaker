@@ -1,0 +1,11 @@
+{
+  "id": "magpie-robin",
+  "name": "Oriental magpie-robin",
+  "scientific": "Copsychus saularis",
+  "parent": "muscicapidae",
+  "way": "lawn",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#26282d", "wing": "#232428", "bar": "#ece9e3", "coverts": "#e4e1da", "head": "#22252c", "breast": "#26282d", "belly": "#e4e1da", "tail": "#232428", "tailEdge": "#ece9e3", "beak": "#1c1c1c", "legs": "#2a2a2a" },
+  "size": { "beak": 23.2, "beakWidth": 5.4, "beakDepth": 5.8, "leg": 29.5, "wing": 97.5, "tip": 18.7, "inner": 79.2, "tail": 84, "weight": 36 },
+  "sizeFrom": "AVONET"
+}

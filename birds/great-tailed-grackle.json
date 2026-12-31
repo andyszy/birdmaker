@@ -1,0 +1,10 @@
+{
+  "id": "great-tailed-grackle",
+  "name": "Great-tailed grackle",
+  "scientific": "Quiscalus mexicanus",
+  "parent": "icteridae",
+  "shape": { "lean": 14, "arch": 0.3 },
+  "paint": { "body": "#24232e", "wing": "#26262c", "tips": "#1e1e22", "head": "#2d2440", "tail": "#202027", "beak": "#1a1a1a", "legs": "#1c1c1c", "iris": "#e8d987" },
+  "size": { "beak": 43.3, "beakWidth": 8.2, "beakDepth": 11.5, "leg": 47.9, "wing": 168.6, "tip": 46, "inner": 126.4, "tail": 170.1, "weight": 160.5 },
+  "sizeFrom": "AVONET"
+}

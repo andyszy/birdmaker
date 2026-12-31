@@ -1,0 +1,10 @@
+{
+  "id": "kestrel",
+  "name": "Common kestrel",
+  "scientific": "Falco tinnunculus",
+  "parent": "falconidae",
+  "shape": { "long": 1.05, "lean": 42, "hook": 1.7, "bill": 0.7, "head": 1.1, "grain": 0.5 },
+  "paint": { "body": "#cdaa80", "wing": "#a86a45", "tips": "#3a3230", "back": "#a86a45", "head": "#8f959c", "crown": "#8f959c", "throat": "#ddd0ba", "breast": "#d3b48c", "tail": "#8f959c", "tailTip": "#26262a", "beak": "#4a5260", "legs": "#cfae3a", "ring": "#cfae3a" },
+  "size": { "beak": 20.8, "beakWidth": 10.6, "beakDepth": 11.5, "leg": 39.1, "wing": 241, "tip": 123.2, "inner": 118.4, "tail": 154.5, "weight": 183.2 },
+  "sizeFrom": "AVONET"
+}

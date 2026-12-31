@@ -1,0 +1,11 @@
+{
+  "id": "wren",
+  "name": "Eurasian wren",
+  "scientific": "Troglodytes troglodytes",
+  "alsoCalled": ["Troglodytes hiemalis"],
+  "parent": "troglodytidae",
+  "shape": { "lean": 26, "arch": 1.2, "tail": 0.9, "grain": 0.5 },
+  "paint": { "body": "#8f6846", "wing": "#7a5538", "tips": "#60432d", "brow": "#d8c6a8", "throat": "#c2a583", "breast": "#b39270", "belly": "#a5835f", "tail": "#7a5538", "beak": "#4d3d30", "legs": "#9c7a5c" },
+  "size": { "beak": 13.8, "beakWidth": 2.5, "beakDepth": 2.7, "leg": 17.6, "wing": 48.5, "tip": 7.6, "inner": 40.7, "tail": 30.5, "weight": 9.7 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "gnatcatcher",
+  "name": "Blue-gray gnatcatcher",
+  "scientific": "Polioptila caerulea",
+  "parent": "polioptilidae",
+  "way": "song",
+  "shape": { "lean": 22, "arch": 0.6 },
+  "paint": { "body": "#cfd3d6", "wing": "#6b7078", "tips": "#4a4d52", "back": "#8494a5", "crown": "#7d8fa3", "head": "#9caab8", "throat": "#e4e4e2", "breast": "#dcdddd", "belly": "#ece9e3", "tail": "#26262a", "tailEdge": "#ece9e3", "beak": "#33353a", "legs": "#33353a", "ring": "#ece9e3" },
+  "size": { "beak": 11.3, "beakWidth": 2.8, "beakDepth": 2.3, "leg": 15.9, "wing": 50.8, "tip": 9.6, "inner": 40.8, "tail": 49.1, "weight": 5.8 },
+  "sizeFrom": "AVONET"
+}

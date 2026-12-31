@@ -1,0 +1,7 @@
+{
+  "id": "phasianidae",
+  "name": "Pheasants and chickens",
+  "scientific": "Phasianidae",
+  "parent": "galliformes",
+  "typical": "chicken"
+}

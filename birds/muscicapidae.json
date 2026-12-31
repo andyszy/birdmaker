@@ -1,0 +1,8 @@
+{
+  "id": "muscicapidae",
+  "name": "Chats and flycatchers",
+  "scientific": "Muscicapidae",
+  "parent": "passeriformes",
+  "typical": "european-robin",
+  "way": "song"
+}

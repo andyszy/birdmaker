@@ -1,0 +1,10 @@
+{
+  "id": "american-robin",
+  "name": "American robin",
+  "scientific": "Turdus migratorius",
+  "parent": "turdidae",
+  "shape": { "lean": 24 },
+  "paint": { "body": "#66625e", "wing": "#5b5752", "tips": "#47433f", "head": "#37342f", "throat": "#a8a39c", "collar": "#b0532b", "breast": "#b85a2e", "belly": "#b3603a", "vent": "#e4e1da", "tail": "#403d3a", "beak": "#d3a03a", "legs": "#5a4a3c", "ring": "#e4e1da" },
+  "size": { "beak": 23.4, "beakWidth": 5.6, "beakDepth": 6.8, "leg": 32.7, "wing": 127, "tip": 36.9, "inner": 90.3, "tail": 95.7, "weight": 78.5 },
+  "sizeFrom": "AVONET"
+}

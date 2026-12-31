@@ -1,0 +1,9 @@
+{
+  "id": "white-breasted-nuthatch",
+  "name": "White-breasted nuthatch",
+  "scientific": "Sitta carolinensis",
+  "parent": "sittidae",
+  "paint": { "body": "#e4e1da", "wing": "#75808c", "tips": "#4f565f", "back": "#75869a", "crown": "#1f1f22", "nape": "#1f1f22", "head": "#ece9e3", "throat": "#ece9e3", "breast": "#e8e5de", "vent": "#9c5a3a", "tail": "#3f454c", "beak": "#3b3c42", "legs": "#55483b" },
+  "size": { "beak": 19.1, "beakWidth": 4, "beakDepth": 4.2, "leg": 18.5, "wing": 88.6, "tip": 27.6, "inner": 60.9, "tail": 48.8, "weight": 21 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "passeridae",
+  "name": "Old World sparrows",
+  "scientific": "Passeridae",
+  "parent": "passeriformes",
+  "typical": "house-sparrow",
+  "way": "flock",
+  "shape": { "lean": 20, "grain": 0.3 }
+}

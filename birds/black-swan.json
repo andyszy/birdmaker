@@ -1,0 +1,10 @@
+{
+  "id": "black-swan",
+  "name": "Black swan",
+  "scientific": "Cygnus atratus",
+  "parent": "anatidae",
+  "shape": { "neck": 5.5, "lean": 6, "head": 0.52, "spoon": true, "slender": 0.76, "tipsFrom": 0.45 },
+  "paint": { "body": "#2a2a2d", "wing": "#2c2c30", "tips": "#ecebe6", "beak": "#b3281e", "bill": "#e6ddd6", "legs": "#26262a", "iris": "#b3281e" },
+  "size": { "beak": 71.4, "beakWidth": 24.4, "beakDepth": 20.8, "leg": 86.9, "wing": 459.2, "tip": 206, "inner": 253.2, "tail": 106.2, "weight": 5623.2 },
+  "sizeFrom": "AVONET"
+}

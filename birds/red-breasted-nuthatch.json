@@ -1,0 +1,9 @@
+{
+  "id": "red-breasted-nuthatch",
+  "name": "Red-breasted nuthatch",
+  "scientific": "Sitta canadensis",
+  "parent": "sittidae",
+  "paint": { "body": "#c98f62", "wing": "#75869a", "tips": "#55606d", "back": "#75869a", "crown": "#1f1f22", "mask": "#1f1f22", "brow": "#ece9e3", "throat": "#e4d9c9", "breast": "#c98f62", "tail": "#4a525c", "beak": "#3b3c42", "legs": "#55483b" },
+  "size": { "beak": 14, "beakWidth": 3.3, "beakDepth": 3.2, "leg": 14.5, "wing": 66.4, "tip": 17.3, "inner": 48.9, "tail": 35.6, "weight": 9.8 },
+  "sizeFrom": "AVONET"
+}

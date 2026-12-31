@@ -1,0 +1,10 @@
+{
+  "id": "coppersmith-barbet",
+  "name": "Coppersmith barbet",
+  "scientific": "Psilopogon haemacephalus",
+  "parent": "megalaimidae",
+  "shape": { "lean": 28, "head": 1.15, "thick": 1.15 },
+  "paint": { "body": "#7d9a5a", "wing": "#4f7d3a", "tips": "#47632f", "head": "#26302a", "crown": "#b3281e", "cheek": "#e2cc4a", "throat": "#e2cc4a", "collar": "#b3281e", "breast": "#c9bf6a", "belly": "#b9c39a", "back": "#4f7d3a", "tail": "#47703a", "beak": "#26241f", "legs": "#b0463a" },
+  "size": { "beak": 18.6, "beakWidth": 9.3, "beakDepth": 9.4, "leg": 19.2, "wing": 80.6, "tip": 19.8, "inner": 59.3, "tail": 36.1, "weight": 44.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "little-cormorant",
+  "name": "Little cormorant",
+  "scientific": "Microcarbo niger",
+  "parent": "phalacrocoracidae",
+  "shape": { "lean": 42, "neck": 3.2, "slender": 0.45, "tucks": true, "hook": 0.6, "long": 1.15 },
+  "paint": { "collar": "#26282a", "body": "#26282a", "wing": "#2c2f30", "tips": "#222425", "throat": "#8d8a80", "beak": "#55503f", "legs": "#26241f" },
+  "size": { "beak": 34.6, "beakWidth": 7.2, "beakDepth": 11.3, "leg": 36, "wing": 196.4, "tip": 65, "inner": 129.5, "tail": 131.4, "weight": 427 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "crested-grebe",
+  "name": "Great crested grebe",
+  "scientific": "Podiceps cristatus",
+  "parent": "podicipedidae",
+  "way": "water",
+  "shape": { "head": 0.8, "neck": 2.9, "slender": 0.66, "crest": 0.5, "tail": 0.3 },
+  "paint": { "body": "#8f7a68", "wing": "#6b5a4f", "tips": "#4f443d", "patch": "#ece9e3", "crown": "#26201d", "head": "#ece9e3", "cheek": "#b5602f", "throat": "#a5532c", "collar": "#ece9e3", "breast": "#ece9e3", "belly": "#ece9e3", "flank": "#b58a68", "beak": "#c98a75", "legs": "#7d8265", "iris": "#b8281e" },
+  "size": { "beak": 57.5, "beakWidth": 6.6, "beakDepth": 10.6, "leg": 60.9, "wing": 183.6, "tip": 79, "inner": 105.4, "tail": 40.7, "weight": 731 },
+  "sizeFrom": "AVONET"
+}

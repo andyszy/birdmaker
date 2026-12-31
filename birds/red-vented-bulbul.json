@@ -1,0 +1,10 @@
+{
+  "id": "red-vented-bulbul",
+  "name": "Red-vented bulbul",
+  "scientific": "Pycnonotus cafer",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 20, "crest": 0.35, "grain": 0.35 },
+  "paint": { "body": "#5d5048", "wing": "#55483f", "tips": "#443a33", "head": "#1f1d1c", "throat": "#1f1d1c", "breast": "#57493f", "belly": "#8c7d71", "vent": "#b8281e", "rump": "#dcd8d0", "tail": "#2c2825", "tailTip": "#e4e1da", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 19.4, "beakWidth": 4.8, "beakDepth": 5.3, "leg": 21.3, "wing": 94.5, "tip": 15.7, "inner": 78.8, "tail": 86.2, "weight": 42.9 },
+  "sizeFrom": "AVONET"
+}

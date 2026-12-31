@@ -1,0 +1,10 @@
+{
+  "id": "peregrine",
+  "name": "Peregrine falcon",
+  "scientific": "Falco peregrinus",
+  "parent": "falconidae",
+  "shape": { "long": 1.05, "lean": 42, "hook": 1.7, "bill": 0.7, "head": 1.05, "grain": 0.45 },
+  "paint": { "body": "#ddd8cd", "wing": "#55606c", "tips": "#33393f", "back": "#55606c", "head": "#26292e", "crown": "#26292e", "cheek": "#ece9e3", "throat": "#ece9e3", "breast": "#e6e0d3", "belly": "#cfcbc2", "tail": "#55606c", "tailTip": "#b5b8ba", "beak": "#55606c", "legs": "#cfae3a", "ring": "#cfae3a" },
+  "size": { "beak": 31.1, "beakWidth": 13.7, "beakDepth": 15.4, "leg": 45.1, "wing": 314.7, "tip": 165, "inner": 152.6, "tail": 143, "weight": 760 },
+  "sizeFrom": "AVONET"
+}

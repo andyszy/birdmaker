@@ -1,0 +1,10 @@
+{
+  "id": "prinia",
+  "name": "Plain prinia",
+  "scientific": "Prinia inornata",
+  "parent": "cisticolidae",
+  "shape": { "lean": 24, "arch": 0.7, "fork": -0.5 },
+  "paint": { "body": "#b5a183", "wing": "#9c8263", "tips": "#7d6850", "brow": "#dcd0b5", "throat": "#dccfb5", "breast": "#d9c9a8", "belly": "#dcc79f", "tail": "#94795a", "beak": "#3b3733", "legs": "#c29a7a" },
+  "size": { "beak": 12.2, "beakWidth": 2.3, "beakDepth": 2.6, "leg": 18.1, "wing": 50.4, "tip": 7.2, "inner": 43.4, "tail": 70.8, "weight": 7 },
+  "sizeFrom": "AVONET"
+}

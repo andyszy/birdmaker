@@ -1,0 +1,8 @@
+{
+  "id": "turdidae",
+  "name": "Thrushes",
+  "scientific": "Turdidae",
+  "parent": "passeriformes",
+  "typical": "song-thrush",
+  "way": "lawn"
+}

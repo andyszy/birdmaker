@@ -1,0 +1,11 @@
+{
+  "id": "scrub-jay",
+  "name": "California scrub jay",
+  "scientific": "Aphelocoma californica",
+  "parent": "corvidae",
+  "way": "song",
+  "shape": { "lean": 25 },
+  "paint": { "body": "#c9c6c0", "wing": "#4b74a6", "tips": "#41648f", "back": "#8a857d", "head": "#4b74a6", "throat": "#e4e2dd", "breast": "#cfcbc4", "belly": "#cfcbc4", "cheek": "#5a6068", "tail": "#4b74a6", "beak": "#232323", "legs": "#2a2a2a" },
+  "size": { "beak": 34, "beakWidth": 9.1, "beakDepth": 9.8, "leg": 42.4, "wing": 128.5, "tip": 18, "inner": 109.8, "tail": 140.2, "weight": 85.7 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "greenfinch",
+  "name": "European greenfinch",
+  "scientific": "Chloris chloris",
+  "alsoCalled": ["Carduelis chloris"],
+  "parent": "fringillidae",
+  "shape": { "lean": 22, "thick": 1.1 },
+  "paint": { "body": "#94a24e", "wing": "#7d8a55", "tips": "#55574a", "coverts": "#8f9e52", "patch": "#e2d23a", "throat": "#a5b257", "breast": "#a5b257", "belly": "#b9bf7a", "tail": "#62654a", "tailEdge": "#e2d23a", "beak": "#dcc0b0", "legs": "#c99a8a" },
+  "size": { "beak": 14.4, "beakWidth": 7.6, "beakDepth": 8.8, "leg": 17.3, "wing": 85.3, "tip": 27.8, "inner": 57.4, "tail": 55.7, "weight": 26 },
+  "sizeFrom": "AVONET"
+}

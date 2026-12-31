@@ -1,0 +1,10 @@
+{
+  "id": "pond-heron",
+  "name": "Indian pond heron",
+  "scientific": "Ardeola grayii",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 1.8, "tucks": true, "lean": 22, "head": 0.85, "tibia": 1, "slender": 0.2, "fan": 0.6, "grain": 0.4 },
+  "paint": { "body": "#c9b99a", "wing": "#efeeea", "tips": "#ecebe7", "back": "#7d644a", "head": "#b9a27d", "breast": "#c9b48d", "belly": "#ece9e3", "tail": "#efeeea", "beak": "#b0a04a", "bill": "#26262a", "legs": "#a5a04a", "iris": "#dcc03a" },
+  "size": { "beak": 72.4, "beakWidth": 9.3, "beakDepth": 12.1, "leg": 57.3, "wing": 207.4, "tip": 59.6, "inner": 147.8, "tail": 74, "weight": 253 },
+  "sizeFrom": "AVONET"
+}

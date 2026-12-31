@@ -1,0 +1,27 @@
+{
+  "name": "birdmaker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" }
+  },
+  "scripts": {
+    "build": "node scripts/birds.mjs && tsc",
+    "check": "npm run build && node scripts/check.mjs",
+    "test": "npm run check && vitest run",
+    "new": "npm run build --silent && node scripts/new.mjs",
+    "maker": "npm run build && vite build maker --base ./ && cp -R LICENSE CREDITS.md llms.txt maker/dist/ && node scripts/catalog.mjs",
+    "preview": "npm run maker && node scripts/preview.mjs"
+  },
+  "peerDependencies": { "three": ">=0.180.0" },
+  "devDependencies": {
+    "@types/three": "0.188.0",
+    "playwright": "^1.52.0",
+    "three": "0.188.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.3.0",
+    "vitest": "~4.0.18"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "sacred-ibis",
+  "name": "African sacred ibis",
+  "scientific": "Threskiornis aethiopicus",
+  "parent": "threskiornithidae",
+  "paint": { "body": "#ecebe6", "wing": "#ecebe6", "tips": "#232427", "head": "#232427", "crown": "#232427", "throat": "#232427", "nape": "#232427", "rump": "#232427", "tail": "#ecebe6", "beak": "#232427", "legs": "#232427" },
+  "size": { "beak": 160.4, "beakWidth": 16, "beakDepth": 24.7, "leg": 106.7, "wing": 364.2, "tip": 133.6, "inner": 233.4, "tail": 148, "weight": 1493.2 },
+  "sizeFrom": "AVONET"
+}

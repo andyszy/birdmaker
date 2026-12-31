@@ -1,0 +1,8 @@
+{
+  "id": "hen",
+  "name": "Hen",
+  "formOf": "chicken",
+  "share": 2,
+  "shape": { "neck": 1.4, "slender": 0.25, "lean": 10, "comb": 0.35, "arch": 0.75, "fan": 0.7, "head": 0.66, "bill": 0.8, "hook": 0.3, "grain": 0.3 },
+  "paint": { "body": "#8f6a45", "wing": "#7d5b3b", "tips": "#57402c", "head": "#a5703f", "crown": "#a9543a", "collar": "#b98a4e", "breast": "#a87a52", "belly": "#9b7a58", "tail": "#4a3728", "beak": "#a98f60", "legs": "#a9a07a", "iris": "#b8571f" }
+}

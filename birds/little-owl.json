@@ -1,0 +1,10 @@
+{
+  "id": "little-owl",
+  "name": "Little owl",
+  "scientific": "Athene noctua",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 48, "head": 1.35, "broad": 1.15, "flat": 0.6, "hook": 1.4, "bill": 0.55, "eye": 1.05, "spots": 0.5 },
+  "paint": { "body": "#b8a78f", "wing": "#7a6854", "tips": "#655545", "back": "#7a6854", "head": "#8f7d68", "brow": "#e4dccb", "throat": "#e4dccb", "breast": "#c3b59d", "belly": "#dbd1bf", "tail": "#7a6854", "beak": "#cfc48a", "legs": "#ddd3c2", "iris": "#e0c338", "face": "#b5a68e" },
+  "size": { "beak": 18.8, "beakWidth": 7.8, "beakDepth": 11.4, "leg": 32.6, "wing": 157, "tip": 50, "inner": 107, "tail": 74.2, "weight": 168.9 },
+  "sizeFrom": "AVONET"
+}

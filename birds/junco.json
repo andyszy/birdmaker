@@ -1,0 +1,10 @@
+{
+  "id": "junco",
+  "name": "Dark-eyed junco",
+  "scientific": "Junco hyemalis",
+  "parent": "passerellidae",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#54555a", "wing": "#4c4d52", "tips": "#404146", "head": "#45464b", "belly": "#e6e4df", "vent": "#e6e4df", "tail": "#45464b", "tailEdge": "#ece9e3", "beak": "#d8b4a5", "legs": "#8d7060" },
+  "size": { "beak": 11.6, "beakWidth": 4.5, "beakDepth": 5.3, "leg": 21.1, "wing": 75.2, "tip": 16.4, "inner": 58.6, "tail": 63.8, "weight": 19.5 },
+  "sizeFrom": "AVONET"
+}

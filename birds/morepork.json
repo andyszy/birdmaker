@@ -1,0 +1,10 @@
+{
+  "id": "morepork",
+  "name": "Morepork (ruru)",
+  "scientific": "Ninox novaeseelandiae",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.4, "broad": 1.12, "flat": 0.6, "hook": 1.4, "bill": 0.55, "eye": 1.1, "spots": 0.5 },
+  "paint": { "body": "#96704f", "wing": "#65493a", "tips": "#553d31", "back": "#65493a", "head": "#6d503f", "breast": "#96704f", "belly": "#b08a68", "tail": "#65493a", "beak": "#75777a", "legs": "#b0926f", "iris": "#e0c338" },
+  "size": { "beak": 22.8, "beakWidth": 7.8, "beakDepth": 12.3, "leg": 32.5, "wing": 194.2, "tip": 64.2, "inner": 130, "tail": 118.5, "weight": 183.4 },
+  "sizeFrom": "AVONET"
+}

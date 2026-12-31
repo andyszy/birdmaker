@@ -1,0 +1,11 @@
+{
+  "id": "red-turtle-dove",
+  "name": "Red turtle dove",
+  "scientific": "Streptopelia tranquebarica",
+  "parent": "columbidae",
+  "way": "pair",
+  "shape": { "head": 0.8, "neck": 0.25, "lean": 14 },
+  "paint": { "body": "#a86a62", "wing": "#9b5a50", "tips": "#47403f", "head": "#8d939e", "collar": "#26272b", "breast": "#b0766e", "tail": "#757a84", "tailTip": "#e4e1da", "beak": "#26241f", "legs": "#6b4038" },
+  "size": { "beak": 15.7, "beakWidth": 3.4, "beakDepth": 3.5, "leg": 17.1, "wing": 134.8, "tip": 53.2, "inner": 81, "tail": 82.3, "weight": 103 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "pied-crow",
+  "name": "Pied crow",
+  "scientific": "Corvus albus",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#232428", "wing": "#25262b", "tips": "#1c1d21", "collar": "#e9e7e2", "breast": "#e9e7e2", "nape": "#e9e7e2", "belly": "#232428", "beak": "#171717", "legs": "#1b1b1b" },
+  "size": { "beak": 60.4, "beakWidth": 15.6, "beakDepth": 20.6, "leg": 61.5, "wing": 353.3, "tip": 147.9, "inner": 205.3, "tail": 177.2, "weight": 524 },
+  "sizeFrom": "AVONET"
+}

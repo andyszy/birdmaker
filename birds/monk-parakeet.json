@@ -1,0 +1,10 @@
+{
+  "id": "monk-parakeet",
+  "name": "Monk parakeet",
+  "scientific": "Myiopsitta monachus",
+  "parent": "psittacidae",
+  "shape": { "thick": 0.72, "lean": 35, "hook": 1.9, "bill": 0.8, "fork": -0.8 },
+  "paint": { "body": "#7fa046", "wing": "#5f8c46", "tips": "#3f5f8c", "crown": "#a5a7a4", "head": "#a5a7a4", "throat": "#b3b4b0", "breast": "#b0b0a4", "belly": "#a9b75a", "tail": "#5f8c46", "beak": "#cba98a", "legs": "#7d7a74" },
+  "size": { "beak": 22.2, "beakWidth": 12.9, "beakDepth": 20.2, "leg": 16.6, "wing": 145.2, "tip": 64.8, "inner": 80, "tail": 125.6, "weight": 120 },
+  "sizeFrom": "AVONET"
+}

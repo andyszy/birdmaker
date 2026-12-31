@@ -1,0 +1,12 @@
+{
+  "id": "purple-sunbird",
+  "name": "Purple sunbird",
+  "scientific": "Leptocoma zeylonica",
+  "alsoCalled": ["Cinnyris jugularis", "Cinnyris asiaticus"],
+  "parent": "nectariniidae",
+  "way": "song",
+  "shape": { "lean": 26, "hook": 0.5 },
+  "paint": { "body": "#d9c85a", "wing": "#6b4a35", "tips": "#4f3a2d", "back": "#6b3226", "head": "#3f4a3a", "crown": "#4f8a62", "throat": "#5f3a6b", "breast": "#6b2f2a", "belly": "#dcca55", "rump": "#6b3a7a", "tail": "#26262f", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 17, "beakWidth": 3.1, "beakDepth": 2.9, "leg": 15.1, "wing": 52.3, "tip": 7.2, "inner": 44.7, "tail": 32.6, "weight": 8.8 },
+  "sizeFrom": "AVONET"
+}

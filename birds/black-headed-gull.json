@@ -1,0 +1,11 @@
+{
+  "id": "black-headed-gull",
+  "name": "Black-headed gull",
+  "scientific": "Larus ridibundus",
+  "alsoCalled": ["Chroicocephalus ridibundus"],
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.45, "lean": 4, "head": 0.86, "hook": 0.15 },
+  "paint": { "body": "#ecebe6", "wing": "#b9bec2", "tips": "#ecebe6", "tipSpot": "#26272b", "back": "#b9bec2", "head": "#efeeea", "cheek": "#55504d", "tail": "#efeeea", "rump": "#efeeea", "beak": "#a8342a", "bill": "#55231f", "legs": "#a8342a" },
+  "size": { "beak": 43.4, "beakWidth": 4, "beakDepth": 7.9, "leg": 41.4, "wing": 291.2, "tip": 169.9, "inner": 120.2, "tail": 109.8, "weight": 284 },
+  "sizeFrom": "AVONET"
+}

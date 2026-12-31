@@ -1,0 +1,8 @@
+{
+  "id": "strigidae",
+  "name": "True owls",
+  "scientific": "Strigidae",
+  "parent": "strigiformes",
+  "typical": "tawny-owl",
+  "way": "owl"
+}

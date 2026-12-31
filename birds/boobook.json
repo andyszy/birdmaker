@@ -1,0 +1,10 @@
+{
+  "id": "boobook",
+  "name": "Australian boobook",
+  "scientific": "Ninox boobook",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.4, "broad": 1.12, "flat": 0.6, "hook": 1.4, "bill": 0.55, "eye": 1.1, "spots": 0.5 },
+  "paint": { "body": "#a0785a", "wing": "#75553f", "tips": "#604635", "back": "#75553f", "head": "#7d5c45", "brow": "#ddd0ba", "throat": "#ddd0ba", "breast": "#a87f60", "belly": "#c3a488", "tail": "#75553f", "beak": "#8d9398", "legs": "#c3a98d", "iris": "#c9b85a", "face": "#9a7a62" },
+  "size": { "beak": 26.2, "beakWidth": 7.7, "beakDepth": 13.2, "leg": 40.6, "wing": 226.5, "tip": 70.4, "inner": 156.1, "tail": 143, "weight": 282.2 },
+  "sizeFrom": "AVONET"
+}

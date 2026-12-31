@@ -1,0 +1,7 @@
+{
+  "id": "pigeon-dark",
+  "name": "Rock pigeon, dark",
+  "formOf": "pigeon",
+  "share": 3,
+  "paint": { "body": "#565b65", "wing": "#5d626b", "tips": "#3b3e45", "head": "#40464f", "throat": "#3f5a50", "collar": "#4a4a60", "tail": "#50545d", "tailTip": "#2f3136", "beak": "#3c3a39", "legs": "#b5564a", "iris": "#c8671f" }
+}

@@ -1,0 +1,12 @@
+{
+  "id": "american-goldfinch",
+  "name": "American goldfinch",
+  "scientific": "Spinus tristis",
+  "alsoCalled": ["Carduelis tristis", "Spinus psaltria"],
+  "parent": "fringillidae",
+  "way": "flock",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#e2c832", "wing": "#26241f", "tips": "#26241f", "bar": "#ece9e3", "crown": "#26241f", "breast": "#e2c832", "rump": "#ece9e3", "vent": "#ece9e3", "tail": "#26241f", "tailEdge": "#ece9e3", "beak": "#d99a5c", "legs": "#c2956e" },
+  "size": { "beak": 11.5, "beakWidth": 4.3, "beakDepth": 6.3, "leg": 13.5, "wing": 69.8, "tip": 19.1, "inner": 50.3, "tail": 48.3, "weight": 12.8 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "chinese-pond-heron",
+  "name": "Chinese pond heron",
+  "scientific": "Ardeola bacchus",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 1.8, "tucks": true, "lean": 22, "head": 0.85, "tibia": 1, "slender": 0.2, "fan": 0.6, "grain": 0.35 },
+  "paint": { "body": "#c3b59b", "wing": "#efeeea", "tips": "#ecebe7", "back": "#55453a", "head": "#8c5a40", "breast": "#a5826a", "belly": "#ece9e3", "tail": "#efeeea", "beak": "#c9b04a", "bill": "#26262a", "legs": "#a5a04a", "iris": "#dcc03a" },
+  "size": { "beak": 72.9, "beakWidth": 9.2, "beakDepth": 12.2, "leg": 56.2, "wing": 213, "tip": 56.6, "inner": 153.4, "tail": 73.4, "weight": 304.9 },
+  "sizeFrom": "AVONET"
+}

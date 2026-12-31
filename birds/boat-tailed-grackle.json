@@ -1,0 +1,10 @@
+{
+  "id": "boat-tailed-grackle",
+  "name": "Boat-tailed grackle",
+  "scientific": "Quiscalus major",
+  "parent": "icteridae",
+  "shape": { "lean": 14, "arch": 0.3 },
+  "paint": { "body": "#22252f", "wing": "#25272c", "tips": "#1e1f22", "tail": "#202227", "beak": "#1a1a1a", "legs": "#1c1c1c", "iris": "#c9a860" },
+  "size": { "beak": 38.5, "beakWidth": 6.9, "beakDepth": 10.5, "leg": 42.8, "wing": 155, "tip": 47.6, "inner": 111.9, "tail": 141.4, "weight": 151.2 },
+  "sizeFrom": "AVONET"
+}

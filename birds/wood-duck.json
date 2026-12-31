@@ -1,0 +1,11 @@
+{
+  "id": "wood-duck",
+  "name": "Australian wood duck",
+  "scientific": "Chenonetta jubata",
+  "parent": "anatidae",
+  "way": "graze",
+  "shape": { "neck": 1.3, "lean": 12, "head": 0.75, "spoon": true, "slender": 0.35, "grain": 0.35 },
+  "paint": { "body": "#a9a8a5", "wing": "#8c8d90", "tips": "#2f2f31", "patch": "#ece9e3", "head": "#55382a", "crown": "#55382a", "nape": "#2f2520", "throat": "#55382a", "breast": "#8d7b6d", "belly": "#26262a", "tail": "#26262a", "beak": "#3a3632", "legs": "#4a443c" },
+  "size": { "beak": 36.5, "beakWidth": 13.6, "beakDepth": 9.7, "leg": 47.8, "wing": 258.8, "tip": 121.2, "inner": 136.5, "tail": 93.7, "weight": 807.5 },
+  "sizeFrom": "AVONET"
+}

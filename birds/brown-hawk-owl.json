@@ -1,0 +1,11 @@
+{
+  "id": "brown-hawk-owl",
+  "name": "Brown boobook",
+  "scientific": "Ninox scutulata",
+  "alsoCalled": ["Ninox japonica"],
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.25, "broad": 1.08, "flat": 0.65, "hook": 1.4, "bill": 0.55, "eye": 1.15, "grain": 0.45 },
+  "paint": { "body": "#b59a80", "wing": "#5a463a", "tips": "#4a392f", "back": "#5a463a", "head": "#5f4a3d", "breast": "#96705a", "belly": "#d3bfa8", "tail": "#75604f", "tailTip": "#c9bda9", "beak": "#55606a", "legs": "#cfb84a", "iris": "#e0c338", "face": "#75604f" },
+  "size": { "beak": 28.2, "beakWidth": 7.2, "beakDepth": 12.2, "leg": 22, "wing": 181.5, "tip": 53.1, "inner": 128.3, "tail": 99.2, "weight": 191 },
+  "sizeFrom": "AVONET"
+}

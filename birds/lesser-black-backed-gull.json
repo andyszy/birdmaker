@@ -1,0 +1,10 @@
+{
+  "id": "lesser-black-backed-gull",
+  "name": "Lesser black-backed gull",
+  "scientific": "Larus fuscus",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.35 },
+  "paint": { "body": "#ecebe6", "wing": "#4e5258", "tips": "#232427", "tipSpot": "#ecebe6", "back": "#4e5258", "tail": "#efeeea", "rump": "#efeeea", "beak": "#d9a92e", "bill": "#cf7a2c", "legs": "#d8b03a", "iris": "#e2d79a" },
+  "size": { "beak": 62.3, "beakWidth": 7.9, "beakDepth": 15.8, "leg": 61.5, "wing": 412.2, "tip": 235.5, "inner": 174.5, "tail": 147, "weight": 762.4 },
+  "sizeFrom": "AVONET"
+}

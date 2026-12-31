@@ -1,0 +1,10 @@
+{
+  "id": "swift",
+  "name": "Common swift",
+  "scientific": "Apus apus",
+  "parent": "apodidae",
+  "shape": { "lean": 30, "fork": 0.7, "foot": 0.5, "folds": 0.8, "flat": 0.9 },
+  "paint": { "body": "#38322c", "wing": "#3a342e", "tips": "#302b27", "throat": "#8d857a", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 10.2, "beakWidth": 4, "beakDepth": 2.8, "leg": 8.8, "wing": 161.3, "tip": 120.2, "inner": 48.1, "tail": 67.4, "weight": 37.6 },
+  "sizeFrom": "AVONET"
+}

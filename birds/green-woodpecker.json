@@ -1,0 +1,11 @@
+{
+  "id": "green-woodpecker",
+  "name": "European green woodpecker",
+  "scientific": "Picus viridis",
+  "parent": "picidae",
+  "way": "lawn",
+  "shape": { "lean": 30 },
+  "paint": { "body": "#b5bf8a", "wing": "#7d9a45", "tips": "#55573f", "back": "#7d9a45", "crown": "#b8281e", "nape": "#b8281e", "mask": "#26262a", "throat": "#cfd0a8", "breast": "#c2c795", "rump": "#dccf3a", "tail": "#5f6b3f", "beak": "#4a4d50", "legs": "#6b7065" },
+  "size": { "beak": 45, "beakWidth": 11.5, "beakDepth": 9.8, "leg": 29, "wing": 165.4, "tip": 41, "inner": 125, "tail": 103, "weight": 176 },
+  "sizeFrom": "AVONET"
+}

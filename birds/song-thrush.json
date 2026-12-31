@@ -1,0 +1,10 @@
+{
+  "id": "song-thrush",
+  "name": "Song thrush",
+  "scientific": "Turdus philomelos",
+  "parent": "turdidae",
+  "shape": { "lean": 22, "spots": 0.1, "grain": 0.8 },
+  "paint": { "body": "#8f7355", "wing": "#866b4f", "tips": "#6b5541", "throat": "#e4d8c2", "breast": "#dcc49c", "belly": "#ece5d8", "tail": "#80664b", "beak": "#6b5a48", "legs": "#c2a08a" },
+  "size": { "beak": 23.1, "beakWidth": 5, "beakDepth": 5.7, "leg": 31.8, "wing": 116, "tip": 35.7, "inner": 80.5, "tail": 81.7, "weight": 67.7 },
+  "sizeFrom": "AVONET"
+}

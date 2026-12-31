@@ -1,0 +1,11 @@
+{
+  "id": "mourning-dove",
+  "name": "Mourning dove",
+  "scientific": "Zenaida macroura",
+  "parent": "columbidae",
+  "way": "pair",
+  "shape": { "head": 0.75, "neck": 0.25, "lean": 12, "fork": -0.9 },
+  "paint": { "body": "#b9a38c", "wing": "#9d8e7d", "tips": "#6a625b", "bar": "#3f3a36", "head": "#bba48b", "breast": "#c3a792", "tail": "#a19280", "tailEdge": "#e6e1d8", "beak": "#2f2c2a", "legs": "#b0574c" },
+  "size": { "beak": 19.6, "beakWidth": 2.7, "beakDepth": 3.4, "leg": 19.6, "wing": 144.4, "tip": 53.1, "inner": 91.6, "tail": 122.2, "weight": 118.9 },
+  "sizeFrom": "AVONET"
+}

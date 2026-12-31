@@ -1,0 +1,11 @@
+{
+  "id": "long-tailed-tit",
+  "name": "Long-tailed tit",
+  "scientific": "Aegithalos caudatus",
+  "parent": "aegithalidae",
+  "way": "song",
+  "shape": { "lean": 18, "head": 1.1 },
+  "paint": { "body": "#d9c4bd", "wing": "#3b3536", "tips": "#2f2b2c", "back": "#55474a", "head": "#ece7e0", "brow": "#332f30", "throat": "#ece7e0", "breast": "#e2dad2", "belly": "#d6b9b3", "tail": "#26262a", "tailEdge": "#ece9e3", "beak": "#1c1c1c", "legs": "#332f2c" },
+  "size": { "beak": 7.6, "beakWidth": 2.5, "beakDepth": 3.3, "leg": 15.9, "wing": 63.1, "tip": 14, "inner": 49.5, "tail": 87.8, "weight": 8.6 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "red-tailed-hawk",
+  "name": "Red-tailed hawk",
+  "scientific": "Buteo jamaicensis",
+  "parent": "accipitridae",
+  "shape": { "long": 1.05, "lean": 42, "hook": 1.7, "bill": 0.7, "arm": 1.25, "grain": 0.35 },
+  "paint": { "body": "#e0d6c6", "wing": "#6d5644", "tips": "#453a32", "back": "#6a5443", "head": "#7a6350", "throat": "#d8cbb8", "breast": "#e2d8c9", "belly": "#c9b59c", "tail": "#a8562f", "tailTip": "#ddc9ae", "beak": "#26241f", "legs": "#cfae3a" },
+  "size": { "beak": 37.6, "beakWidth": 14.4, "beakDepth": 20.2, "leg": 80.9, "wing": 402.8, "tip": 139.9, "inner": 270.8, "tail": 212.2, "weight": 1101.2 },
+  "sizeFrom": "AVONET"
+}

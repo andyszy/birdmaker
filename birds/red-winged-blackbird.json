@@ -1,0 +1,11 @@
+{
+  "id": "red-winged-blackbird",
+  "name": "Red-winged blackbird",
+  "scientific": "Agelaius phoeniceus",
+  "parent": "icteridae",
+  "way": "song",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#212124", "wing": "#232326", "tips": "#1e1e20", "coverts": "#b93a22", "beak": "#1a1a1a", "legs": "#1c1c1c" },
+  "size": { "beak": 22.7, "beakWidth": 5.6, "beakDepth": 8.8, "leg": 28, "wing": 118, "tip": 27.8, "inner": 88.9, "tail": 88.9, "weight": 50.8 },
+  "sizeFrom": "AVONET"
+}

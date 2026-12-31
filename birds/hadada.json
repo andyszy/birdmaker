@@ -1,0 +1,10 @@
+{
+  "id": "hadada",
+  "name": "Hadada ibis",
+  "scientific": "Bostrychia hagedash",
+  "parent": "threskiornithidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 1.8, "lean": 12, "head": 0.66, "hook": 0.85, "tibia": 0.8, "slender": 0.4, "fan": 0.6 },
+  "paint": { "body": "#857d72", "wing": "#4f5f50", "tips": "#2f3335", "coverts": "#6d5a78", "head": "#8d857a", "cheek": "#ccc6ba", "tail": "#33383a", "beak": "#55403c", "legs": "#55504a" },
+  "size": { "beak": 144.4, "beakWidth": 15, "beakDepth": 20, "leg": 74, "wing": 338.8, "tip": 91.1, "inner": 245.3, "tail": 162.4, "weight": 1238 },
+  "sizeFrom": "AVONET"
+}

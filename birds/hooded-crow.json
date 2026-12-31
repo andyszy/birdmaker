@@ -1,0 +1,10 @@
+{
+  "id": "hooded-crow",
+  "name": "Hooded crow",
+  "scientific": "Corvus cornix",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#a09d98", "wing": "#26272c", "tips": "#1f2024", "back": "#a09d98", "head": "#222327", "throat": "#222327", "collar": "#2b2c30", "tail": "#232428", "beak": "#191919", "legs": "#1d1d1d" },
+  "size": { "beak": 55, "beakWidth": 15.1, "beakDepth": 18.5, "leg": 59.4, "wing": 323.9, "tip": 119.6, "inner": 204.6, "tail": 179.6, "weight": 570 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "masked-lapwing",
+  "name": "Masked lapwing",
+  "scientific": "Vanellus miles",
+  "parent": "charadriidae",
+  "shape": { "lean": 14, "tibia": 2.2 },
+  "paint": { "body": "#ece9e3", "wing": "#96846d", "tips": "#232427", "back": "#96846d", "head": "#ece9e3", "crown": "#232427", "nape": "#232427", "mask": "#dcc03a", "cheek": "#dcc03a", "tail": "#ece9e3", "tailTip": "#232427", "beak": "#dcc03a", "legs": "#a34a42" },
+  "size": { "beak": 38.8, "beakWidth": 5.6, "beakDepth": 6.5, "leg": 76.2, "wing": 245.7, "tip": 87.2, "inner": 154.8, "tail": 103.8, "weight": 387 },
+  "sizeFrom": "AVONET"
+}

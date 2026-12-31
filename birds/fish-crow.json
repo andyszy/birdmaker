@@ -1,0 +1,10 @@
+{
+  "id": "fish-crow",
+  "name": "Fish crow",
+  "scientific": "Corvus ossifragus",
+  "parent": "corvidae",
+  "shape": { "lean": 14 },
+  "paint": { "body": "#232529", "wing": "#212327", "tips": "#1e2023", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 43.3, "beakWidth": 13.8, "beakDepth": 14.8, "leg": 47.1, "wing": 276.7, "tip": 100.6, "inner": 176.2, "tail": 157.1, "weight": 284.6 },
+  "sizeFrom": "AVONET"
+}

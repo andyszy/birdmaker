@@ -1,0 +1,10 @@
+{
+  "id": "australian-raven",
+  "name": "Australian raven",
+  "scientific": "Corvus coronoides",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#202126", "wing": "#23242a", "tips": "#1a1b1f", "beak": "#151515", "legs": "#1b1b1b", "iris": "#e9e5dc" },
+  "size": { "beak": 61.1, "beakWidth": 16.2, "beakDepth": 20.1, "leg": 63.6, "wing": 356.1, "tip": 147.8, "inner": 211.6, "tail": 198.7, "weight": 644.3 },
+  "sizeFrom": "AVONET"
+}

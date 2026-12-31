@@ -1,0 +1,11 @@
+{
+  "id": "rainbow-lorikeet",
+  "name": "Rainbow lorikeet",
+  "scientific": "Trichoglossus moluccanus",
+  "alsoCalled": ["Trichoglossus haematodus"],
+  "parent": "psittaculidae",
+  "shape": { "thick": 0.72, "lean": 35, "hook": 1.9, "bill": 0.8, "fork": -0.7 },
+  "paint": { "body": "#4f8c3a", "wing": "#4a8a3a", "tips": "#33552f", "head": "#2f4a9e", "throat": "#2f4a9e", "nape": "#b5c44a", "collar": "#cf5a2a", "breast": "#cf5a2a", "belly": "#33459a", "vent": "#7fa03a", "tail": "#4a8a3a", "beak": "#c2362a", "legs": "#6d6a64", "iris": "#b3281e" },
+  "size": { "beak": 24, "beakWidth": 12, "beakDepth": 20.8, "leg": 19, "wing": 142.8, "tip": 65.6, "inner": 77.2, "tail": 114.8, "weight": 113.3 },
+  "sizeFrom": "AVONET"
+}

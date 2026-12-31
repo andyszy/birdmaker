@@ -1,0 +1,10 @@
+{
+  "id": "openbill",
+  "name": "Asian openbill",
+  "scientific": "Anastomus oscitans",
+  "parent": "ciconiidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 3.2, "lean": 20, "head": 0.62, "tibia": 3.4, "slender": 0.45, "fan": 0.6 },
+  "paint": { "body": "#d8d6d1", "wing": "#232427", "tips": "#1f2023", "coverts": "#d8d6d1", "back": "#d8d6d1", "tail": "#232427", "beak": "#8d8878", "legs": "#b58c80" },
+  "size": { "beak": 156.7, "beakWidth": 21.5, "beakDepth": 37.7, "leg": 137.7, "wing": 397, "tip": 160.5, "inner": 238.8, "tail": 162.4, "weight": 1590 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "tropical-mockingbird",
+  "name": "Tropical mockingbird",
+  "scientific": "Mimus gilvus",
+  "parent": "mimidae",
+  "paint": { "body": "#aaa8a4", "wing": "#76736e", "tips": "#5d5a56", "breast": "#d3d0ca", "belly": "#e0ddd7", "tail": "#5d5a56", "tailTip": "#ece9e3", "beak": "#37332f", "legs": "#4a453f", "iris": "#c9b34a" },
+  "size": { "beak": 22.9, "beakWidth": 5.1, "beakDepth": 5.8, "leg": 33, "wing": 105.8, "tip": 23.9, "inner": 80.7, "tail": 115.7, "weight": 52 },
+  "sizeFrom": "AVONET"
+}

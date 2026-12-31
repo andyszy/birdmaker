@@ -1,0 +1,12 @@
+{
+  "id": "spotted-towhee",
+  "name": "Spotted towhee",
+  "scientific": "Pipilo maculatus",
+  "alsoCalled": ["Pipilo erythrophthalmus"],
+  "parent": "passerellidae",
+  "way": "song",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#26262a", "wing": "#26262a", "tips": "#2f2e30", "bar": "#ece9e3", "breast": "#26262a", "throat": "#1f1f22", "flank": "#b5582c", "belly": "#ece9e3", "vent": "#cf9a62", "tail": "#1f1f22", "tailEdge": "#ece9e3", "beak": "#1f1f22", "legs": "#b58a75", "iris": "#b8281e" },
+  "size": { "beak": 17.4, "beakWidth": 6, "beakDepth": 8, "leg": 28.4, "wing": 85.8, "tip": 11.8, "inner": 74, "tail": 99.4, "weight": 39.3 },
+  "sizeFrom": "AVONET"
+}

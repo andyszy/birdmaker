@@ -1,0 +1,10 @@
+{
+  "id": "common-bulbul",
+  "name": "Common bulbul",
+  "scientific": "Pycnonotus barbatus",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#87796b", "wing": "#75685a", "tips": "#65594d", "head": "#3a322c", "throat": "#453b33", "belly": "#cfc7ba", "vent": "#ddd6c9", "tail": "#5f5449", "beak": "#1f1d1c", "legs": "#26231f" },
+  "size": { "beak": 18.1, "beakWidth": 4.3, "beakDepth": 5, "leg": 21.2, "wing": 93.6, "tip": 14.1, "inner": 79.5, "tail": 85.3, "weight": 32.1 },
+  "sizeFrom": "AVONET"
+}

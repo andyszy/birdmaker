@@ -1,0 +1,10 @@
+{
+  "id": "kiskadee",
+  "name": "Great kiskadee",
+  "scientific": "Pitangus sulphuratus",
+  "parent": "tyrannidae",
+  "shape": { "lean": 24 },
+  "paint": { "body": "#dcbf35", "wing": "#8d6242", "tips": "#7d5438", "back": "#8b7350", "crown": "#1f1d1c", "brow": "#ece9e3", "mask": "#1f1d1c", "throat": "#ece9e3", "breast": "#dcbf35", "belly": "#dcbf35", "tail": "#865c3e", "beak": "#1a1a1a", "legs": "#26241f" },
+  "size": { "beak": 29.3, "beakWidth": 10.1, "beakDepth": 9.1, "leg": 25.8, "wing": 111.9, "tip": 20.6, "inner": 92.5, "tail": 84.8, "weight": 62.9 },
+  "sizeFrom": "AVONET"
+}

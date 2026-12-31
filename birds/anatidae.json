@@ -1,0 +1,8 @@
+{
+  "id": "anatidae",
+  "name": "Ducks, geese and swans",
+  "scientific": "Anatidae",
+  "parent": "anseriformes",
+  "typical": "mallard",
+  "way": "water"
+}

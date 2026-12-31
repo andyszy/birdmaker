@@ -1,0 +1,10 @@
+{
+  "id": "grey-heron",
+  "name": "Grey heron",
+  "scientific": "Ardea cinerea",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 4.6, "lean": 26, "head": 0.6, "tibia": 3.2, "slender": 0.74, "arm": 1.3, "fan": 0.6 },
+  "paint": { "body": "#b5b8ba", "wing": "#8c9298", "tips": "#33363b", "head": "#e6e5e1", "crown": "#232427", "nape": "#dcdbd7", "throat": "#ece9e3", "collar": "#d9d8d4", "breast": "#dcdbd7", "belly": "#d3d2ce", "tail": "#8c9298", "beak": "#cfa53f", "legs": "#8d8062", "iris": "#dcc03a" },
+  "size": { "beak": 138.9, "beakWidth": 18.7, "beakDepth": 25.4, "leg": 137.9, "wing": 441, "tip": 152.7, "inner": 287.9, "tail": 169.1, "weight": 1443 },
+  "sizeFrom": "AVONET"
+}

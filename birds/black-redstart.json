@@ -1,0 +1,10 @@
+{
+  "id": "black-redstart",
+  "name": "Black redstart",
+  "scientific": "Phoenicurus ochruros",
+  "parent": "muscicapidae",
+  "shape": { "lean": 26 },
+  "paint": { "body": "#55575c", "wing": "#62615f", "tips": "#4a4947", "throat": "#1f1f22", "breast": "#26262a", "belly": "#8a8682", "rump": "#c4582a", "tail": "#c4582a", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 15.4, "beakWidth": 2.8, "beakDepth": 2.9, "leg": 22.4, "wing": 83.1, "tip": 19.2, "inner": 64.1, "tail": 60.4, "weight": 16.5 },
+  "sizeFrom": "AVONET"
+}

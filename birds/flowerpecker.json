@@ -1,0 +1,11 @@
+{
+  "id": "flowerpecker",
+  "name": "Scarlet-backed flowerpecker",
+  "scientific": "Dicaeum cruentatum",
+  "parent": "dicaeidae",
+  "way": "song",
+  "shape": { "lean": 24 },
+  "paint": { "body": "#d5cdb8", "wing": "#26303f", "tips": "#26262a", "back": "#b3281e", "crown": "#b3281e", "nape": "#b3281e", "head": "#33353d", "throat": "#e4dfd0", "breast": "#dcd5c2", "rump": "#b3281e", "tail": "#26303f", "beak": "#26241f", "legs": "#26241f" },
+  "size": { "beak": 11, "beakWidth": 3.2, "beakDepth": 3, "leg": 12, "wing": 47.3, "tip": 10.2, "inner": 37.6, "tail": 25, "weight": 5.6 },
+  "sizeFrom": "AVONET"
+}

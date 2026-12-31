@@ -1,0 +1,10 @@
+{
+  "id": "woodpigeon",
+  "name": "Common wood pigeon",
+  "scientific": "Columba palumbus",
+  "parent": "columbidae",
+  "shape": { "head": 0.72, "neck": 0.6, "slender": 0.18, "lean": 12 },
+  "paint": { "body": "#8e959f", "wing": "#878b91", "tips": "#44474d", "patch": "#e9e9e6", "head": "#76808d", "breast": "#b08f92", "belly": "#a9a2a6", "collar": "#e9e9e6", "tail": "#878d95", "tailTip": "#37393e", "beak": "#d9a13f", "legs": "#b5564a", "iris": "#e6d9a0" },
+  "size": { "beak": 27.8, "beakWidth": 8, "beakDepth": 7.8, "leg": 31.5, "wing": 246.4, "tip": 101.4, "inner": 145, "tail": 153.2, "weight": 490 },
+  "sizeFrom": "AVONET"
+}

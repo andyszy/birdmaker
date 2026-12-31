@@ -1,0 +1,10 @@
+{
+  "id": "galah",
+  "name": "Galah",
+  "scientific": "Eolophus roseicapilla",
+  "parent": "cacatuidae",
+  "shape": { "thick": 0.72, "lean": 28, "hook": 1.9, "bill": 0.7, "crest": 0.4 },
+  "paint": { "body": "#c56a78", "wing": "#a3a5a9", "tips": "#75777c", "back": "#a9abaf", "crown": "#dfb9bb", "crest": "#dfb9bb", "breast": "#c4606f", "belly": "#c4606f", "rump": "#c3c4c6", "tail": "#85878c", "beak": "#d2cabb", "legs": "#75706d" },
+  "size": { "beak": 31.1, "beakWidth": 18.6, "beakDepth": 27.7, "leg": 23, "wing": 256.2, "tip": 112.6, "inner": 138.4, "tail": 136.8, "weight": 328 },
+  "sizeFrom": "AVONET"
+}

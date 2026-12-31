@@ -1,0 +1,11 @@
+{
+  "id": "swiftlet",
+  "name": "Edible-nest swiftlet",
+  "scientific": "Aerodramus fuciphagus",
+  "alsoCalled": ["Aerodramus germani"],
+  "parent": "apodidae",
+  "shape": { "lean": 30, "fork": 0.3, "foot": 0.5, "folds": 0.8, "flat": 0.9 },
+  "paint": { "body": "#55493f", "wing": "#3b342e", "tips": "#332d28", "back": "#3b342e", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 7, "beakWidth": 2.3, "beakDepth": 2, "leg": 9.5, "wing": 113, "tip": 77, "inner": 36, "tail": 48.9, "weight": 10.7 },
+  "sizeFrom": "AVONET"
+}

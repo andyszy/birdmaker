@@ -1,0 +1,10 @@
+{
+  "id": "titmouse",
+  "name": "Tufted titmouse",
+  "scientific": "Baeolophus bicolor",
+  "parent": "paridae",
+  "shape": { "lean": 22, "crest": 0.7, "head": 1.1 },
+  "paint": { "body": "#c9c7c4", "wing": "#868b92", "tips": "#6b7078", "back": "#868b92", "crown": "#7d828a", "mask": "#1f1f22", "cheek": "#ece9e3", "throat": "#ece9e3", "breast": "#dcd9d4", "flank": "#cf9a6e", "tail": "#787d85", "beak": "#26262a", "legs": "#55606a" },
+  "size": { "beak": 13.3, "beakWidth": 4.9, "beakDepth": 5.5, "leg": 20.5, "wing": 77.9, "tip": 12.5, "inner": 65.2, "tail": 68.6, "weight": 21.6 },
+  "sizeFrom": "AVONET"
+}

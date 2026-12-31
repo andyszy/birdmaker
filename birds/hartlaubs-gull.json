@@ -1,0 +1,11 @@
+{
+  "id": "hartlaubs-gull",
+  "name": "Hartlaub's gull",
+  "scientific": "Larus hartlaubii",
+  "alsoCalled": ["Chroicocephalus hartlaubii"],
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.45, "lean": 4, "head": 0.86, "hook": 0.15, "tipsFrom": 0.8 },
+  "paint": { "body": "#efeeea", "wing": "#a3a9af", "tips": "#2d2f32", "back": "#a3a9af", "tail": "#efeeea", "beak": "#6d231f", "legs": "#55231f" },
+  "size": { "beak": 39.5, "beakWidth": 4.8, "beakDepth": 8.9, "leg": 41.1, "wing": 269.8, "tip": 146, "inner": 123.8, "tail": 97.8, "weight": 292 },
+  "sizeFrom": "AVONET"
+}

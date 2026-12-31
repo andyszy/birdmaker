@@ -1,0 +1,11 @@
+{
+  "id": "woodswallow",
+  "name": "Ashy woodswallow",
+  "scientific": "Artamus fuscus",
+  "parent": "artamidae",
+  "way": "air",
+  "shape": { "lean": 24 },
+  "paint": { "body": "#a3938c", "wing": "#6b6b75", "tips": "#55555f", "head": "#6b6b75", "throat": "#6b6b75", "breast": "#a89890", "tail": "#4a4a55", "tailTip": "#d9d6d0", "beak": "#9fb0c2", "legs": "#55585c" },
+  "size": { "beak": 20.9, "beakWidth": 7.4, "beakDepth": 7.9, "leg": 17.4, "wing": 131.9, "tip": 63.9, "inner": 68.2, "tail": 54.9, "weight": 39.8 },
+  "sizeFrom": "AVONET"
+}

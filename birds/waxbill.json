@@ -1,0 +1,10 @@
+{
+  "id": "waxbill",
+  "name": "Common waxbill",
+  "scientific": "Estrilda astrild",
+  "parent": "estrildidae",
+  "shape": { "lean": 18, "grain": 0.3 },
+  "paint": { "body": "#a5907c", "wing": "#8c7965", "tips": "#75654f", "mask": "#bf3227", "throat": "#ddd5c9", "belly": "#b8604f", "tail": "#6f5f4e", "beak": "#c23a2a", "legs": "#4a423b" },
+  "size": { "beak": 9.7, "beakWidth": 4.8, "beakDepth": 5.9, "leg": 13.6, "wing": 46.6, "tip": 8, "inner": 39.4, "tail": 49.3, "weight": 8.3 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "racket-tailed-drongo",
+  "name": "Greater racket-tailed drongo",
+  "scientific": "Dicrurus paradiseus",
+  "parent": "dicruridae",
+  "shape": { "lean": 24, "crest": 0.6, "fork": 1.6 },
+  "paint": { "body": "#1b1e26", "wing": "#1c202a", "tips": "#1c1e24", "beak": "#1c1c1c", "legs": "#1c1c1c", "iris": "#8f2a1e" },
+  "size": { "beak": 32.5, "beakWidth": 10, "beakDepth": 10.7, "leg": 24.5, "wing": 142.9, "tip": 31.1, "inner": 111.8, "tail": 204.8, "weight": 85.8 },
+  "sizeFrom": "AVONET"
+}

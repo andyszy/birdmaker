@@ -1,0 +1,8 @@
+{
+  "id": "fringillidae",
+  "name": "Finches",
+  "scientific": "Fringillidae",
+  "parent": "passeriformes",
+  "typical": "chaffinch",
+  "way": "song"
+}

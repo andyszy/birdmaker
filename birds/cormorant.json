@@ -1,0 +1,9 @@
+{
+  "id": "cormorant",
+  "name": "Great cormorant",
+  "scientific": "Phalacrocorax carbo",
+  "parent": "phalacrocoracidae",
+  "paint": { "collar": "#26292b", "body": "#26292b", "wing": "#3a352d", "tips": "#26262a", "head": "#232628", "cheek": "#d9c98a", "throat": "#ece4cf", "tail": "#26262a", "beak": "#8d8a80", "legs": "#232323", "iris": "#2f6a55" },
+  "size": { "beak": 82.7, "beakWidth": 13.2, "beakDepth": 18.3, "leg": 64.2, "wing": 340.2, "tip": 124.2, "inner": 211.7, "tail": 148.2, "weight": 2529 },
+  "sizeFrom": "AVONET"
+}

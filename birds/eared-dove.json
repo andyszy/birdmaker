@@ -1,0 +1,10 @@
+{
+  "id": "eared-dove",
+  "name": "Eared dove",
+  "scientific": "Zenaida auriculata",
+  "parent": "columbidae",
+  "shape": { "head": 0.75, "neck": 0.25, "lean": 12 },
+  "paint": { "body": "#a18c7a", "wing": "#8e7d6d", "tips": "#55504b", "bar": "#35312e", "head": "#a89684", "breast": "#b59a8d", "tail": "#8a7b6d", "tailTip": "#d9c9b7", "beak": "#2c2a29", "legs": "#a5493f" },
+  "size": { "beak": 19, "beakWidth": 3.7, "beakDepth": 4, "leg": 21, "wing": 136.2, "tip": 45.2, "inner": 91.7, "tail": 92.9, "weight": 110.2 },
+  "sizeFrom": "AVONET"
+}

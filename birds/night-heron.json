@@ -1,0 +1,11 @@
+{
+  "id": "night-heron",
+  "name": "Black-crowned night heron",
+  "scientific": "Nycticorax nycticorax",
+  "parent": "ardeidae",
+  "way": "nightwader",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 1.4, "tucks": true, "lean": 20, "head": 0.95, "tibia": 0.8, "slender": 0.05, "fan": 0.6 },
+  "paint": { "body": "#c8cacb", "wing": "#8f959b", "back": "#1f2a30", "crown": "#1f2a30", "head": "#e6e4df", "breast": "#dcdbd7", "belly": "#e2e1dd", "tail": "#8f959b", "beak": "#1f2023", "legs": "#cbb85a", "iris": "#b3281e" },
+  "size": { "beak": 80.5, "beakWidth": 12.1, "beakDepth": 18.6, "leg": 69.2, "wing": 285.7, "tip": 92.7, "inner": 187.8, "tail": 95.8, "weight": 810 },
+  "sizeFrom": "AVONET"
+}

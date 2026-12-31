@@ -1,0 +1,8 @@
+{
+  "id": "apodidae",
+  "name": "Swifts",
+  "scientific": "Apodidae",
+  "parent": "apodiformes",
+  "typical": "swift",
+  "way": "air"
+}

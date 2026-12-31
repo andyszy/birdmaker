@@ -1,0 +1,11 @@
+{
+  "id": "australian-pelican",
+  "name": "Australian pelican",
+  "scientific": "Pelecanus conspicillatus",
+  "parent": "pelecanidae",
+  "way": "water",
+  "shape": { "neck": 3.2, "tucks": true, "lean": 8, "head": 0.62, "spoon": true, "slender": 0.45, "arm": 1.4, "fan": 0.5 },
+  "paint": { "body": "#efeeea", "wing": "#26272a", "tips": "#232427", "coverts": "#efeeea", "back": "#efeeea", "tail": "#26272a", "beak": "#dba9a0", "legs": "#55606a" },
+  "size": { "beak": 414.2, "beakWidth": 46.9, "beakDepth": 48.2, "leg": 114.5, "wing": 601.5, "tip": 282, "inner": 319.6, "tail": 151.2, "weight": 5505 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "red-whiskered-bulbul",
+  "name": "Red-whiskered bulbul",
+  "scientific": "Pycnonotus jocosus",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 24, "crest": 1.1 },
+  "paint": { "body": "#e0dbd2", "wing": "#7b6556", "tips": "#65534a", "back": "#7f6a5a", "crown": "#1f1d1c", "crest": "#1f1d1c", "nape": "#57493f", "cheek": "#ece9e3", "mask": "#a8342a", "belly": "#dcd5ca", "vent": "#b8281e", "tail": "#65534a", "tailTip": "#e4e1da", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 17.5, "beakWidth": 4.5, "beakDepth": 4.8, "leg": 20.5, "wing": 86.8, "tip": 12.4, "inner": 74.8, "tail": 88.1, "weight": 29.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "light-vented-bulbul",
+  "name": "Light-vented bulbul",
+  "scientific": "Pycnonotus sinensis",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#b3b0a5", "wing": "#98a05e", "tips": "#7f874f", "back": "#98988a", "crown": "#1f1f20", "nape": "#ece9e3", "head": "#2a2a2a", "throat": "#ece9e3", "breast": "#c9c5b8", "belly": "#dddacf", "tail": "#8a9154", "beak": "#1f1f20", "legs": "#26241f" },
+  "size": { "beak": 17.9, "beakWidth": 4.4, "beakDepth": 4.9, "leg": 21.6, "wing": 86.7, "tip": 17.8, "inner": 68.1, "tail": 82.1, "weight": 34.2 },
+  "sizeFrom": "AVONET"
+}

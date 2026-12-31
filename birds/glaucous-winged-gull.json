@@ -1,0 +1,10 @@
+{
+  "id": "glaucous-winged-gull",
+  "name": "Glaucous-winged gull",
+  "scientific": "Larus glaucescens",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.9, "hook": 0.35 },
+  "paint": { "body": "#ecebe6", "wing": "#a7adb2", "tips": "#8d9398", "back": "#a7adb2", "tail": "#efeeea", "rump": "#efeeea", "beak": "#d9a92e", "bill": "#cf7a2c", "legs": "#cf9f90" },
+  "size": { "beak": 69.8, "beakWidth": 9.2, "beakDepth": 19.7, "leg": 65.2, "wing": 411.8, "tip": 218.2, "inner": 193.5, "tail": 166, "weight": 1056.5 },
+  "sizeFrom": "AVONET"
+}

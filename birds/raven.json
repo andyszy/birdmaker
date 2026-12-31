@@ -1,0 +1,10 @@
+{
+  "id": "raven",
+  "name": "Common raven",
+  "scientific": "Corvus corax",
+  "parent": "corvidae",
+  "shape": { "lean": 10, "head": 1.05 },
+  "paint": { "body": "#202126", "wing": "#23242a", "tips": "#1a1b1f", "beak": "#151515", "legs": "#1b1b1b" },
+  "size": { "beak": 77, "beakWidth": 21.9, "beakDepth": 27.9, "leg": 67.1, "wing": 419.7, "tip": 167.2, "inner": 252.7, "tail": 228.7, "weight": 928 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "ciconiidae",
+  "name": "Storks",
+  "scientific": "Ciconiidae",
+  "parent": "ciconiiformes",
+  "typical": "white-stork",
+  "way": "wader"
+}

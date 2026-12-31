@@ -1,0 +1,6 @@
+{
+  "id": "pigeon-pied",
+  "name": "Rock pigeon, pied",
+  "formOf": "pigeon",
+  "paint": { "body": "#d8d6d1", "wing": "#cfccc6", "tips": "#6b6d73", "head": "#8a7f7a", "throat": "#6f7f74", "collar": "#8b7f86", "tail": "#bdbab5", "beak": "#7a6f6a", "legs": "#b5564a", "iris": "#c8671f" }
+}

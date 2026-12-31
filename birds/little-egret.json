@@ -1,0 +1,10 @@
+{
+  "id": "little-egret",
+  "name": "Little egret",
+  "scientific": "Egretta garzetta",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 4.2, "lean": 24, "head": 0.62, "tibia": 2.8, "slender": 0.74, "arm": 1.2, "fan": 0.6 },
+  "paint": { "body": "#f0efeb", "wing": "#efeeea", "tips": "#ecebe7", "beak": "#232427", "legs": "#26262a", "iris": "#dcd08a" },
+  "size": { "beak": 94.6, "beakWidth": 8.9, "beakDepth": 11.3, "leg": 98.8, "wing": 252.5, "tip": 82.8, "inner": 167.2, "tail": 94.2, "weight": 312 },
+  "sizeFrom": "AVONET"
+}

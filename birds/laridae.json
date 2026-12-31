@@ -1,0 +1,8 @@
+{
+  "id": "laridae",
+  "name": "Gulls and terns",
+  "scientific": "Laridae",
+  "parent": "charadriiformes",
+  "typical": "herring-gull",
+  "way": "gull"
+}

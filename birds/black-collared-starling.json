@@ -1,0 +1,10 @@
+{
+  "id": "black-collared-starling",
+  "name": "Black-collared starling",
+  "scientific": "Gracupica nigricollis",
+  "parent": "sturnidae",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#e4e1da", "wing": "#4a3f39", "tips": "#2f2b29", "bar": "#e4e1da", "back": "#55463d", "collar": "#232323", "head": "#ebe8e1", "cheek": "#d9bb3a", "tail": "#3d3531", "tailTip": "#e4e1da", "beak": "#26262a", "legs": "#a9a58f" },
+  "size": { "beak": 32.4, "beakWidth": 6, "beakDepth": 7.9, "leg": 41.7, "wing": 158.1, "tip": 41.3, "inner": 116, "tail": 95.4, "weight": 156.9 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "magpie",
+  "name": "Eurasian magpie",
+  "scientific": "Pica pica",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14, "fork": -1, "tipsFrom": 0.7 },
+  "paint": { "body": "#1f2023", "wing": "#1d3a52", "tips": "#e4e3de", "coverts": "#1f2023", "back": "#1f2023", "flank": "#eceae5", "belly": "#eceae5", "breast": "#1f2023", "collar": "#1f2023", "vent": "#1f2023", "tail": "#1c4a44", "beak": "#191919", "legs": "#1d1d1d" },
+  "size": { "beak": 40.8, "beakWidth": 12.4, "beakDepth": 13.7, "leg": 49.1, "wing": 194.5, "tip": 44.6, "inner": 149.9, "tail": 237.4, "weight": 217.5 },
+  "sizeFrom": "AVONET"
+}

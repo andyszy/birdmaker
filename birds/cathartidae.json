@@ -1,0 +1,8 @@
+{
+  "id": "cathartidae",
+  "name": "New World vultures",
+  "scientific": "Cathartidae",
+  "parent": "cathartiformes",
+  "typical": "turkey-vulture",
+  "way": "soar"
+}

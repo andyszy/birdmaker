@@ -1,0 +1,10 @@
+{
+  "id": "spotted-wood-owl",
+  "name": "Spotted wood owl",
+  "scientific": "Strix seloputo",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.5, "broad": 1.16, "flat": 0.55, "hook": 1.4, "bill": 0.5, "spots": 0.55 },
+  "paint": { "body": "#d3bfa0", "wing": "#6d5140", "tips": "#55402f", "back": "#6d5140", "head": "#b57a48", "crown": "#6d5140", "throat": "#ece6d8", "breast": "#d8c4a5", "belly": "#ddccb0", "tail": "#755a45", "beak": "#26241f", "legs": "#d3bfa0", "iris": "#1f1814", "face": "#c08a55" },
+  "size": { "beak": 42.1, "beakWidth": 13.3, "beakDepth": 20.4, "leg": 59.3, "wing": 354.5, "tip": 109, "inner": 245.5, "tail": 189.1, "weight": 1011 },
+  "sizeFrom": "AVONET"
+}

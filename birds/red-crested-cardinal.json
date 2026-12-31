@@ -1,0 +1,11 @@
+{
+  "id": "red-crested-cardinal",
+  "name": "Red-crested cardinal",
+  "scientific": "Paroaria coronata",
+  "parent": "thraupidae",
+  "way": "flock",
+  "shape": { "lean": 22, "crest": 0.9 },
+  "paint": { "body": "#e2e0db", "wing": "#8a8c90", "tips": "#67696d", "head": "#b8281e", "throat": "#b8281e", "back": "#8f9195", "nape": "#dcdad5", "tail": "#55575c", "beak": "#a9a39a", "legs": "#4a4744" },
+  "size": { "beak": 16.8, "beakWidth": 6.2, "beakDepth": 8.5, "leg": 25.3, "wing": 98.6, "tip": 17.3, "inner": 81.2, "tail": 85.8, "weight": 37.8 },
+  "sizeFrom": "AVONET"
+}

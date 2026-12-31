@@ -1,0 +1,10 @@
+{
+  "id": "western-gull",
+  "name": "Western gull",
+  "scientific": "Larus occidentalis",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.9, "hook": 0.35 },
+  "paint": { "body": "#ecebe6", "wing": "#60656b", "tips": "#26272a", "tipSpot": "#ecebe6", "back": "#60656b", "tail": "#efeeea", "rump": "#efeeea", "beak": "#dba52a", "bill": "#cf6a2c", "legs": "#cf9f90", "iris": "#cfc48a" },
+  "size": { "beak": 64.8, "beakWidth": 8.5, "beakDepth": 18.3, "leg": 64.2, "wing": 397.5, "tip": 200.6, "inner": 193, "tail": 145.2, "weight": 922.8 },
+  "sizeFrom": "AVONET"
+}

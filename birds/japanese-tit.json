@@ -1,0 +1,11 @@
+{
+  "id": "japanese-tit",
+  "name": "Japanese tit",
+  "scientific": "Parus minor",
+  "alsoCalled": ["Parus cinereus"],
+  "parent": "paridae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#d9d5cb", "wing": "#6d8396", "tips": "#55606b", "bar": "#e6e4df", "back": "#8f9a78", "head": "#1d1f24", "crown": "#1d1f24", "cheek": "#ece9e3", "throat": "#1d1f24", "collar": "#1d1f24", "tail": "#5d6d7c", "tailEdge": "#e6e4df", "beak": "#232323", "legs": "#6a7786" },
+  "size": { "beak": 11.3, "beakWidth": 4, "beakDepth": 4.3, "leg": 17.4, "wing": 70.9, "tip": 13.3, "inner": 57.7, "tail": 61.2, "weight": 16.3 },
+  "sizeFrom": "AVONET"
+}

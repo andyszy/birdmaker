@@ -1,0 +1,10 @@
+{
+  "id": "australian-ibis",
+  "name": "Australian white ibis",
+  "scientific": "Threskiornis molucca",
+  "alsoCalled": ["Threskiornis moluccus"],
+  "parent": "threskiornithidae",
+  "paint": { "body": "#e4dfd3", "wing": "#e2ddd0", "tips": "#232427", "head": "#232427", "crown": "#232427", "throat": "#232427", "nape": "#232427", "tail": "#e2ddd0", "beak": "#232427", "legs": "#55403c" },
+  "size": { "beak": 161, "beakWidth": 14.8, "beakDepth": 20.6, "leg": 97.7, "wing": 351.8, "tip": 110.3, "inner": 241.4, "tail": 128.8, "weight": 1794.9 },
+  "sizeFrom": "AVONET"
+}

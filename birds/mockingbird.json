@@ -1,0 +1,9 @@
+{
+  "id": "mockingbird",
+  "name": "Northern mockingbird",
+  "scientific": "Mimus polyglottos",
+  "parent": "mimidae",
+  "paint": { "body": "#a5a29d", "wing": "#6b6863", "tips": "#54514d", "patch": "#ece9e3", "back": "#95928d", "breast": "#cdc9c2", "belly": "#dedbd4", "tail": "#54514d", "tailEdge": "#ece9e3", "beak": "#37332f", "legs": "#4a453f", "iris": "#b99b3a" },
+  "size": { "beak": 22.1, "beakWidth": 4.6, "beakDepth": 5.3, "leg": 32.2, "wing": 112.3, "tip": 23.1, "inner": 90.5, "tail": 117.6, "weight": 48.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "common-gallinule",
+  "name": "Common gallinule",
+  "scientific": "Gallinula galeata",
+  "parent": "rallidae",
+  "shape": { "neck": 0.6, "lean": 4, "head": 0.85, "foot": 1.5, "fan": 0.6 },
+  "paint": { "body": "#45484e", "wing": "#55493c", "tips": "#45392f", "back": "#57493a", "head": "#2f3136", "flank": "#ece9e3", "vent": "#ece9e3", "tail": "#3a332c", "beak": "#b8281e", "bill": "#dcc03a", "legs": "#a5b04a" },
+  "size": { "beak": 31.4, "beakWidth": 5.4, "beakDepth": 9.8, "leg": 51.1, "wing": 176.1, "tip": 57.9, "inner": 120.5, "tail": 74.9, "weight": 339.6 },
+  "sizeFrom": "AVONET"
+}

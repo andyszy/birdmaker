@@ -1,0 +1,10 @@
+{
+  "id": "coot",
+  "name": "Eurasian coot",
+  "scientific": "Fulica atra",
+  "parent": "rallidae",
+  "shape": { "neck": 0.6, "lean": 0, "head": 0.85, "foot": 1.5, "fan": 0.6 },
+  "paint": { "body": "#33353a", "wing": "#35373c", "tips": "#2d2f33", "head": "#1f2023", "crown": "#1f2023", "throat": "#1f2023", "beak": "#ece9e3", "legs": "#7d8a7a", "iris": "#7d231c" },
+  "size": { "beak": 37.7, "beakWidth": 5.6, "beakDepth": 10.5, "leg": 57, "wing": 198.2, "tip": 78.6, "inner": 120, "tail": 53.9, "weight": 717.1 },
+  "sizeFrom": "AVONET"
+}

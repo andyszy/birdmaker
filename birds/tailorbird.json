@@ -1,0 +1,10 @@
+{
+  "id": "tailorbird",
+  "name": "Common tailorbird",
+  "scientific": "Orthotomus sutorius",
+  "parent": "cisticolidae",
+  "shape": { "lean": 24, "arch": 0.9 },
+  "paint": { "body": "#8a9050", "wing": "#7f8648", "tips": "#5f6538", "head": "#a89078", "crown": "#a5552f", "throat": "#ddd6c6", "breast": "#ddd6c6", "belly": "#d5cdb8", "tail": "#7f8648", "beak": "#6b5648", "legs": "#b08a6c" },
+  "size": { "beak": 15.5, "beakWidth": 2.7, "beakDepth": 2.6, "leg": 19.3, "wing": 45.5, "tip": 4.8, "inner": 40.8, "tail": 47.7, "weight": 7.5 },
+  "sizeFrom": "AVONET"
+}

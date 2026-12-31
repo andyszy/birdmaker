@@ -1,0 +1,11 @@
+{
+  "id": "brown-headed-gull",
+  "name": "Brown-headed gull",
+  "scientific": "Larus brunnicephalus",
+  "alsoCalled": ["Chroicocephalus brunnicephalus"],
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.45, "lean": 4, "head": 0.86, "hook": 0.15, "tipsFrom": 0.8 },
+  "paint": { "body": "#ecebe6", "wing": "#b0b5b9", "tips": "#26272b", "back": "#b0b5b9", "cheek": "#55504d", "tail": "#efeeea", "rump": "#efeeea", "beak": "#a8342a", "bill": "#55231f", "legs": "#a8342a", "iris": "#e2dcc4" },
+  "size": { "beak": 47.4, "beakWidth": 5.6, "beakDepth": 11.1, "leg": 49.5, "wing": 333.9, "tip": 149.8, "inner": 183.1, "tail": 125.7, "weight": 569.3 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "black-billed-magpie",
+  "name": "Black-billed magpie",
+  "scientific": "Pica hudsonia",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14, "fork": -1, "tipsFrom": 0.7 },
+  "paint": { "body": "#1f2023", "wing": "#1d3a52", "tips": "#e4e3de", "coverts": "#1f2023", "back": "#1f2023", "flank": "#eceae5", "belly": "#eceae5", "breast": "#1f2023", "vent": "#1f2023", "tail": "#1c4a44", "beak": "#191919", "legs": "#1d1d1d" },
+  "size": { "beak": 38.6, "beakWidth": 11.1, "beakDepth": 12.9, "leg": 47.7, "wing": 202.8, "tip": 49.6, "inner": 152.1, "tail": 262, "weight": 177.1 },
+  "sizeFrom": "AVONET"
+}

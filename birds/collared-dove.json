@@ -1,0 +1,11 @@
+{
+  "id": "collared-dove",
+  "name": "Eurasian collared dove",
+  "scientific": "Streptopelia decaocto",
+  "parent": "columbidae",
+  "way": "pair",
+  "shape": { "head": 0.8, "neck": 0.25, "lean": 14 },
+  "paint": { "body": "#cbbfb0", "wing": "#b9ab99", "tips": "#5f5a55", "head": "#d3c8bb", "collar": "#3a3734", "tail": "#b3a595", "tailTip": "#e9e5de", "beak": "#33302e", "legs": "#9c4c45", "iris": "#7a1f1c" },
+  "size": { "beak": 20.9, "beakWidth": 3.9, "beakDepth": 3.9, "leg": 20.8, "wing": 173.7, "tip": 60.9, "inner": 111.5, "tail": 134.2, "weight": 149 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "drongo",
+  "name": "Black drongo",
+  "scientific": "Dicrurus macrocercus",
+  "parent": "dicruridae",
+  "shape": { "lean": 35, "fork": 0.6 },
+  "paint": { "body": "#1e2026", "wing": "#1f2229", "tips": "#1a1c21", "beak": "#171717", "legs": "#1a1a1a", "iris": "#6d2019" },
+  "size": { "beak": 25.4, "beakWidth": 8.4, "beakDepth": 8.4, "leg": 22.2, "wing": 141, "tip": 39.2, "inner": 101.2, "tail": 145.6, "weight": 48.3 },
+  "sizeFrom": "AVONET"
+}

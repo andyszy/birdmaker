@@ -1,0 +1,10 @@
+{
+  "id": "kelp-gull",
+  "name": "Kelp gull",
+  "scientific": "Larus dominicanus",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.88, "hook": 0.35 },
+  "paint": { "body": "#ecebe6", "wing": "#2f3135", "tips": "#212225", "tipSpot": "#ecebe6", "back": "#2f3135", "tail": "#efeeea", "rump": "#efeeea", "beak": "#dba52a", "bill": "#cf5a2c", "legs": "#b9b85a", "iris": "#dcd49a" },
+  "size": { "beak": 64.7, "beakWidth": 8.6, "beakDepth": 19.2, "leg": 64.7, "wing": 402, "tip": 224, "inner": 178.5, "tail": 154.2, "weight": 952.4 },
+  "sizeFrom": "AVONET"
+}

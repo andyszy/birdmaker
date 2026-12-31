@@ -1,0 +1,11 @@
+{
+  "id": "downy-woodpecker",
+  "name": "Downy woodpecker",
+  "scientific": "Dryobates pubescens",
+  "alsoCalled": ["Picoides pubescens", "Leuconotopicus pubescens"],
+  "parent": "picidae",
+  "shape": { "lean": 40, "spots": 0.35 },
+  "paint": { "body": "#dcd7cc", "wing": "#26262a", "tips": "#2f2f33", "back": "#dcd7cc", "head": "#26262a", "crown": "#26262a", "nape": "#b3281e", "brow": "#ece9e3", "cheek": "#26262a", "throat": "#dcd7cc", "tail": "#26262a", "tailEdge": "#ece9e3", "beak": "#3b3c42", "legs": "#6b6f76" },
+  "size": { "beak": 17.4, "beakWidth": 4.9, "beakDepth": 4.8, "leg": 15.8, "wing": 91.3, "tip": 24.3, "inner": 65.9, "tail": 58.6, "weight": 25.6 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "mimidae",
+  "name": "Mockingbirds",
+  "scientific": "Mimidae",
+  "parent": "passeriformes",
+  "typical": "mockingbird",
+  "way": "song",
+  "shape": { "lean": 20 }
+}

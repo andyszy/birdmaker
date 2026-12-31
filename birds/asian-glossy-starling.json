@@ -1,0 +1,10 @@
+{
+  "id": "asian-glossy-starling",
+  "name": "Asian glossy starling",
+  "scientific": "Aplonis panayensis",
+  "parent": "sturnidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#1f3530", "wing": "#20332f", "tips": "#1a2725", "beak": "#1a1a1a", "legs": "#1c1c1c", "iris": "#b3261c" },
+  "size": { "beak": 22.2, "beakWidth": 5.2, "beakDepth": 6.3, "leg": 21.8, "wing": 95.5, "tip": 33.2, "inner": 62, "tail": 59.4, "weight": 56.2 },
+  "sizeFrom": "AVONET"
+}

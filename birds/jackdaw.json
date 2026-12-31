@@ -1,0 +1,11 @@
+{
+  "id": "jackdaw",
+  "name": "Western jackdaw",
+  "scientific": "Corvus monedula",
+  "alsoCalled": ["Coloeus monedula"],
+  "parent": "corvidae",
+  "shape": { "lean": 16 },
+  "paint": { "body": "#35363b", "wing": "#28292e", "tips": "#1f2024", "nape": "#83858a", "crown": "#222327", "beak": "#191919", "legs": "#1d1d1d", "iris": "#dcdcd4" },
+  "size": { "beak": 35.2, "beakWidth": 11.2, "beakDepth": 13.3, "leg": 43.3, "wing": 231.1, "tip": 90.5, "inner": 141.3, "tail": 122.4, "weight": 246 },
+  "sizeFrom": "AVONET"
+}

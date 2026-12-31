@@ -1,0 +1,6 @@
+{
+  "id": "house-sparrow-hen",
+  "name": "House sparrow, female",
+  "formOf": "house-sparrow",
+  "paint": { "body": "#ab9e8d", "wing": "#84684e", "tips": "#5b4a3c", "bar": "#dcd3c4", "back": "#8a6f55", "head": "#a5937e", "brow": "#d3c2a6", "crown": "#87735d", "breast": "#b0a494", "belly": "#bdb2a3", "tail": "#5f5144", "beak": "#b09a72", "legs": "#a5806e" }
+}

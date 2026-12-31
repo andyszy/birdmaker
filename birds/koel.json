@@ -1,0 +1,12 @@
+{
+  "id": "koel",
+  "name": "Asian koel",
+  "scientific": "Eudynamys scolopaceus",
+  "alsoCalled": ["Eudynamys orientalis"],
+  "parent": "cuculidae",
+  "way": "song",
+  "shape": { "lean": 16 },
+  "paint": { "body": "#1d2230", "wing": "#1c212e", "tips": "#1b1f2a", "beak": "#a9b08e", "legs": "#5b6470", "iris": "#b8281e" },
+  "size": { "beak": 32.1, "beakWidth": 10.3, "beakDepth": 10.6, "leg": 31, "wing": 196.4, "tip": 62.4, "inner": 136.4, "tail": 179.7, "weight": 194.9 },
+  "sizeFrom": "AVONET"
+}

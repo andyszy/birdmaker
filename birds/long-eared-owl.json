@@ -1,0 +1,10 @@
+{
+  "id": "long-eared-owl",
+  "name": "Long-eared owl",
+  "scientific": "Asio otus",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 56, "head": 1.35, "broad": 1.12, "flat": 0.58, "hook": 1.4, "bill": 0.45, "ears": 1.1, "grain": 0.65 },
+  "paint": { "body": "#b0946d", "wing": "#857055", "tips": "#5f4f3d", "back": "#7d6a52", "head": "#b8824a", "breast": "#b89d75", "belly": "#c3ab85", "tail": "#96805f", "beak": "#26241f", "legs": "#d3bd95", "iris": "#dc8a2c", "face": "#c08a55" },
+  "size": { "beak": 28.3, "beakWidth": 8.8, "beakDepth": 12.5, "leg": 40.1, "wing": 280.7, "tip": 115.5, "inner": 165.2, "tail": 137, "weight": 296.6 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "silver-gull",
+  "name": "Silver gull",
+  "scientific": "Larus novaehollandiae",
+  "alsoCalled": ["Chroicocephalus novaehollandiae"],
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.45, "lean": 4, "head": 0.86, "hook": 0.15, "tipsFrom": 0.8 },
+  "paint": { "body": "#efeeea", "wing": "#b4babf", "tips": "#2d2f32", "tipSpot": "#ecebe6", "back": "#b4babf", "tail": "#efeeea", "rump": "#efeeea", "beak": "#b8342a", "legs": "#b8342a", "iris": "#ece9e3" },
+  "size": { "beak": 39.6, "beakWidth": 5.3, "beakDepth": 10.2, "leg": 44.3, "wing": 277.3, "tip": 146.5, "inner": 129.8, "tail": 107.6, "weight": 269 },
+  "sizeFrom": "AVONET"
+}

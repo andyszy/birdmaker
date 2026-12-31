@@ -1,0 +1,10 @@
+{
+  "id": "great-spotted-woodpecker",
+  "name": "Great spotted woodpecker",
+  "scientific": "Dendrocopos major",
+  "parent": "picidae",
+  "shape": { "lean": 40 },
+  "paint": { "body": "#d5cbbb", "wing": "#26262a", "tips": "#2a2a2e", "patch": "#ece9e3", "back": "#26262a", "head": "#26262a", "cheek": "#ece9e3", "throat": "#d5cbbb", "belly": "#cdbfae", "vent": "#b8281e", "rump": "#26262a", "tail": "#26262a", "tailEdge": "#ece9e3", "beak": "#4a4d55", "legs": "#6b6f76" },
+  "size": { "beak": 27.9, "beakWidth": 9.3, "beakDepth": 8.7, "leg": 23.9, "wing": 136.2, "tip": 40.8, "inner": 98.5, "tail": 88, "weight": 74.9 },
+  "sizeFrom": "AVONET"
+}

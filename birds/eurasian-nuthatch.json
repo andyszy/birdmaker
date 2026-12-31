@@ -1,0 +1,9 @@
+{
+  "id": "eurasian-nuthatch",
+  "name": "Eurasian nuthatch",
+  "scientific": "Sitta europaea",
+  "parent": "sittidae",
+  "paint": { "body": "#d9b58c", "wing": "#74869a", "tips": "#55616d", "back": "#74869a", "crown": "#74869a", "nape": "#74869a", "mask": "#1f1f22", "cheek": "#ece9e3", "throat": "#ece9e3", "breast": "#dcb88f", "flank": "#b5693a", "tail": "#6b7c8f", "beak": "#55606a", "legs": "#b59068" },
+  "size": { "beak": 20.9, "beakWidth": 4.8, "beakDepth": 4.6, "leg": 20.2, "wing": 85.4, "tip": 20.3, "inner": 65, "tail": 46.8, "weight": 20.4 },
+  "sizeFrom": "AVONET"
+}

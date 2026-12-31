@@ -1,0 +1,10 @@
+{
+  "id": "brahminy-kite",
+  "name": "Brahminy kite",
+  "scientific": "Haliastur indus",
+  "parent": "accipitridae",
+  "shape": { "long": 1.05, "lean": 30, "hook": 1.7, "bill": 0.7, "arm": 1.3 },
+  "paint": { "body": "#9e5a30", "wing": "#a35c30", "tips": "#26211f", "head": "#ece9e3", "throat": "#ece9e3", "breast": "#e6e2da", "belly": "#a05a30", "tail": "#ab6638", "beak": "#a9a89a", "legs": "#cfb84a" },
+  "size": { "beak": 48.8, "beakWidth": 12.9, "beakDepth": 17, "leg": 48.2, "wing": 399.8, "tip": 147, "inner": 257.2, "tail": 203.8, "weight": 529 },
+  "sizeFrom": "AVONET"
+}

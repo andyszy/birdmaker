@@ -1,0 +1,10 @@
+{
+  "id": "house-martin",
+  "name": "Western house martin",
+  "scientific": "Delichon urbicum",
+  "parent": "hirundinidae",
+  "shape": { "lean": 18, "fork": 0.6, "foot": 0.6 },
+  "paint": { "body": "#ece9e3", "wing": "#26292f", "tips": "#232529", "back": "#262f45", "head": "#262f45", "crown": "#262f45", "throat": "#ece9e3", "rump": "#ece9e3", "tail": "#26292f", "beak": "#1c1c1c", "legs": "#e4e1da" },
+  "size": { "beak": 10.7, "beakWidth": 3.7, "beakDepth": 2.9, "leg": 11.3, "wing": 108.1, "tip": 58.9, "inner": 49.5, "tail": 61.3, "weight": 14.5 },
+  "sizeFrom": "AVONET"
+}

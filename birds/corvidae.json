@@ -1,0 +1,8 @@
+{
+  "id": "corvidae",
+  "name": "Crows, magpies and jays",
+  "scientific": "Corvidae",
+  "parent": "passeriformes",
+  "typical": "american-crow",
+  "way": "crow"
+}

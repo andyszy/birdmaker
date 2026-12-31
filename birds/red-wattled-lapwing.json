@@ -1,0 +1,10 @@
+{
+  "id": "red-wattled-lapwing",
+  "name": "Red-wattled lapwing",
+  "scientific": "Vanellus indicus",
+  "parent": "charadriidae",
+  "shape": { "lean": 14, "tibia": 2.4 },
+  "paint": { "body": "#ece9e3", "wing": "#96806a", "tips": "#232427", "patch": "#ece9e3", "back": "#96806a", "head": "#232427", "crown": "#232427", "cheek": "#ece9e3", "mask": "#b3281e", "throat": "#232427", "collar": "#232427", "breast": "#232427", "belly": "#ece9e3", "tail": "#ece9e3", "tailTip": "#232427", "beak": "#b3281e", "bill": "#232427", "legs": "#d3b83a" },
+  "size": { "beak": 34.7, "beakWidth": 5.3, "beakDepth": 5.4, "leg": 74.2, "wing": 208.8, "tip": 90.6, "inner": 119, "tail": 104, "weight": 181 },
+  "sizeFrom": "AVONET"
+}

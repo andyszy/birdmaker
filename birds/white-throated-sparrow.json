@@ -1,0 +1,10 @@
+{
+  "id": "white-throated-sparrow",
+  "name": "White-throated sparrow",
+  "scientific": "Zonotrichia albicollis",
+  "parent": "passerellidae",
+  "shape": { "lean": 20, "grain": 0.35 },
+  "paint": { "body": "#a39a8c", "wing": "#8a5f3f", "tips": "#5a4536", "bar": "#ece9e3", "back": "#8a6043", "crown": "#26241f", "brow": "#ece9e3", "head": "#a09a90", "throat": "#f0ede6", "breast": "#a5a096", "belly": "#d5d0c6", "tail": "#6b5240", "beak": "#8a8d94", "legs": "#c29a85" },
+  "size": { "beak": 13.6, "beakWidth": 5.1, "beakDepth": 6.3, "leg": 23, "wing": 72.8, "tip": 14.3, "inner": 58.1, "tail": 70.4, "weight": 24.4 },
+  "sizeFrom": "AVONET"
+}

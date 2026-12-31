@@ -1,0 +1,10 @@
+{
+  "id": "buzzard",
+  "name": "Common buzzard",
+  "scientific": "Buteo buteo",
+  "parent": "accipitridae",
+  "shape": { "long": 1.05, "lean": 42, "hook": 1.7, "bill": 0.7, "arm": 1.25, "grain": 0.35 },
+  "paint": { "body": "#755c48", "wing": "#65503f", "tips": "#33291f", "patch": "#c3b299", "breast": "#a5907a", "belly": "#8d765f", "tail": "#857059", "beak": "#26241f", "legs": "#cfae3a" },
+  "size": { "beak": 35.9, "beakWidth": 12.6, "beakDepth": 16.6, "leg": 75.8, "wing": 382.9, "tip": 147.2, "inner": 236.9, "tail": 214.4, "weight": 759.1 },
+  "sizeFrom": "AVONET"
+}

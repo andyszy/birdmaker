@@ -1,0 +1,9 @@
+{
+  "id": "catbird",
+  "name": "Gray catbird",
+  "scientific": "Dumetella carolinensis",
+  "parent": "mimidae",
+  "paint": { "body": "#75797f", "wing": "#6b6f75", "tips": "#55585e", "crown": "#26262a", "vent": "#8f4a2c", "tail": "#33353a", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 19.2, "beakWidth": 4, "beakDepth": 4.8, "leg": 27.4, "wing": 90.7, "tip": 16.8, "inner": 73.4, "tail": 90.3, "weight": 35.3 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "indochinese-roller",
+  "name": "Indochinese roller",
+  "scientific": "Coracias affinis",
+  "alsoCalled": ["Coracias benghalensis affinis"],
+  "parent": "coraciidae",
+  "shape": { "lean": 22, "head": 1.1 },
+  "paint": { "body": "#6b5a62", "wing": "#4a62a5", "tips": "#2f3f94", "patch": "#6bb5cf", "crown": "#4f9c94", "throat": "#7d5a7a", "breast": "#75586b", "belly": "#5fa0b0", "tail": "#2f52a0", "beak": "#26241f", "legs": "#a5875a" },
+  "size": { "beak": 43, "beakWidth": 10.6, "beakDepth": 14.3, "leg": 26.6, "wing": 190.3, "tip": 52.9, "inner": 137.9, "tail": 126.7, "weight": 157.5 },
+  "sizeFrom": "AVONET"
+}

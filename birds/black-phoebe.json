@@ -1,0 +1,10 @@
+{
+  "id": "black-phoebe",
+  "name": "Black phoebe",
+  "scientific": "Sayornis nigricans",
+  "parent": "tyrannidae",
+  "shape": { "lean": 32 },
+  "paint": { "body": "#2c2b2b", "wing": "#333232", "tips": "#2a2929", "belly": "#ece9e3", "vent": "#ece9e3", "tail": "#26262a", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 18.1, "beakWidth": 5.9, "beakDepth": 4, "leg": 17.4, "wing": 86.3, "tip": 19.4, "inner": 68.9, "tail": 77.2, "weight": 18.6 },
+  "sizeFrom": "AVONET"
+}

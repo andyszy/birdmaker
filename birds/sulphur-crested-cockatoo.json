@@ -1,0 +1,10 @@
+{
+  "id": "sulphur-crested-cockatoo",
+  "name": "Sulphur-crested cockatoo",
+  "scientific": "Cacatua galerita",
+  "parent": "cacatuidae",
+  "shape": { "thick": 0.72, "lean": 30, "hook": 1.9, "bill": 0.7, "crest": 1.2, "head": 1.05 },
+  "paint": { "body": "#ecebe6", "wing": "#e9e8e2", "tips": "#e6e4da", "crest": "#e0cb3a", "beak": "#26262a", "legs": "#3a3a3c" },
+  "size": { "beak": 49.3, "beakWidth": 22.4, "beakDepth": 44.3, "leg": 28.5, "wing": 347.3, "tip": 93.2, "inner": 266, "tail": 198.4, "weight": 720.4 },
+  "sizeFrom": "AVONET"
+}

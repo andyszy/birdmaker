@@ -1,0 +1,11 @@
+{
+  "id": "tui",
+  "name": "Tūī",
+  "scientific": "Prosthemadera novaeseelandiae",
+  "parent": "meliphagidae",
+  "way": "song",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#22302f", "wing": "#1f3a37", "tips": "#26262a", "coverts": "#ece9e3", "throat": "#ece9e3", "collar": "#2f4a47", "back": "#3f342c", "tail": "#1f3a37", "beak": "#1a1a1a", "legs": "#1f1d1c" },
+  "size": { "beak": 31.3, "beakWidth": 5.2, "beakDepth": 5.9, "leg": 36.5, "wing": 147.8, "tip": 29.9, "inner": 114.2, "tail": 118.8, "weight": 105.8 },
+  "sizeFrom": "AVONET"
+}

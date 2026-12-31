@@ -1,0 +1,10 @@
+{
+  "id": "tufted-duck",
+  "name": "Tufted duck",
+  "scientific": "Aythya fuligula",
+  "parent": "anatidae",
+  "shape": { "head": 0.95, "flat": 0.9, "tail": 0.7 },
+  "paint": { "body": "#26262a", "wing": "#2f2e30", "tips": "#26262a", "bar": "#e4e1da", "flank": "#ece9e3", "belly": "#ece9e3", "breast": "#1f1f22", "head": "#2a2436", "tail": "#1f1f22", "beak": "#9fb0c2", "legs": "#6b7580", "iris": "#e2c22e" },
+  "size": { "beak": 43.9, "beakWidth": 19.5, "beakDepth": 13.2, "leg": 31.3, "wing": 196.9, "tip": 99, "inner": 98.6, "tail": 53.4, "weight": 701.2 },
+  "sizeFrom": "AVONET"
+}

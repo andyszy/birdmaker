@@ -1,0 +1,10 @@
+{
+  "id": "black-kite",
+  "name": "Black kite",
+  "scientific": "Milvus migrans",
+  "parent": "accipitridae",
+  "shape": { "long": 1.05, "lean": 30, "hook": 1.7, "bill": 0.7, "fork": 0.35, "arm": 1.35, "grain": 0.3 },
+  "paint": { "body": "#6b5443", "wing": "#5a483b", "tips": "#26241f", "patch": "#8d7a66", "head": "#96836f", "mask": "#4a3c32", "breast": "#755c48", "belly": "#7d5f45", "tail": "#705a47", "beak": "#26241f", "legs": "#cfae3a", "iris": "#55423a" },
+  "size": { "beak": 40, "beakWidth": 13, "beakDepth": 17.4, "leg": 51.4, "wing": 457.4, "tip": 219.9, "inner": 237.5, "tail": 269.5, "weight": 734.1 },
+  "sizeFrom": "AVONET"
+}

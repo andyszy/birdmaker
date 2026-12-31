@@ -1,0 +1,10 @@
+{
+  "id": "herring-gull",
+  "name": "European herring gull",
+  "scientific": "Larus argentatus",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.35, "tipsFrom": 0.8 },
+  "paint": { "body": "#ecebe6", "wing": "#a3a9af", "tips": "#2f3134", "tipSpot": "#ecebe6", "head": "#efeeea", "back": "#a3a9af", "tail": "#efeeea", "rump": "#efeeea", "beak": "#d9a92e", "bill": "#cf8a2c", "legs": "#cf9f90", "iris": "#e2d79a" },
+  "size": { "beak": 74, "beakWidth": 8.9, "beakDepth": 19.6, "leg": 63.2, "wing": 430.8, "tip": 230.3, "inner": 200.5, "tail": 170.2, "weight": 1091 },
+  "sizeFrom": "AVONET"
+}

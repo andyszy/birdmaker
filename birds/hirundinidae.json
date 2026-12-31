@@ -1,0 +1,8 @@
+{
+  "id": "hirundinidae",
+  "name": "Swallows and martins",
+  "scientific": "Hirundinidae",
+  "parent": "passeriformes",
+  "typical": "barn-swallow",
+  "way": "air"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "canada-goose",
+  "name": "Canada goose",
+  "scientific": "Branta canadensis",
+  "parent": "anatidae",
+  "way": "graze",
+  "shape": { "neck": 3, "lean": 4, "head": 0.62, "spoon": true, "slender": 0.55, "grain": 0.3 },
+  "paint": { "body": "#a5947f", "wing": "#7a6a5a", "tips": "#55493f", "head": "#1f1f21", "crown": "#1f1f21", "throat": "#1f1f21", "nape": "#1f1f21", "cheek": "#ece9e3", "collar": "#1f1f21", "breast": "#bfb09c", "belly": "#b5a591", "vent": "#ece9e3", "rump": "#ece9e3", "tail": "#1f1f21", "beak": "#1c1c1c", "legs": "#232323" },
+  "size": { "beak": 50, "beakWidth": 19.9, "beakDepth": 15.3, "leg": 73.3, "wing": 422.9, "tip": 206.5, "inner": 210.9, "tail": 121.6, "weight": 2811.7 },
+  "sizeFrom": "AVONET"
+}

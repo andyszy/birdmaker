@@ -1,0 +1,11 @@
+{
+  "id": "goldfinch",
+  "name": "European goldfinch",
+  "scientific": "Carduelis carduelis",
+  "parent": "fringillidae",
+  "way": "flock",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#b99c7c", "wing": "#26241f", "tips": "#2f2c28", "patch": "#e2bf35", "head": "#ece9e3", "crown": "#26241f", "cheek": "#ece9e3", "throat": "#b3281e", "breast": "#cdb497", "belly": "#e4e1da", "tail": "#26241f", "tailTip": "#e4e1da", "beak": "#dccfb8", "legs": "#b59a84" },
+  "size": { "beak": 15.4, "beakWidth": 5.5, "beakDepth": 7.2, "leg": 14.7, "wing": 77.4, "tip": 25.8, "inner": 51.6, "tail": 48.6, "weight": 16 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "hornero",
+  "name": "Rufous hornero",
+  "scientific": "Furnarius rufus",
+  "parent": "furnariidae",
+  "way": "lawn",
+  "shape": { "lean": 16 },
+  "paint": { "body": "#b58f68", "wing": "#94603c", "tips": "#7a5034", "back": "#96643f", "head": "#8c6547", "brow": "#d3b592", "throat": "#e4ddcf", "breast": "#c09c76", "belly": "#d0b595", "tail": "#a5562f", "beak": "#6d5a4b", "legs": "#7a6558" },
+  "size": { "beak": 23.4, "beakWidth": 3.9, "beakDepth": 4.8, "leg": 30.9, "wing": 95.8, "tip": 15.4, "inner": 80.3, "tail": 67.4, "weight": 46.4 },
+  "sizeFrom": "AVONET"
+}

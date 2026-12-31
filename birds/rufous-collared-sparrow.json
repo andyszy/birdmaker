@@ -1,0 +1,10 @@
+{
+  "id": "rufous-collared-sparrow",
+  "name": "Rufous-collared sparrow",
+  "scientific": "Zonotrichia capensis",
+  "parent": "passerellidae",
+  "shape": { "lean": 20, "grain": 0.25 },
+  "paint": { "body": "#b3a898", "wing": "#8a6a4c", "tips": "#655240", "collar": "#a5562c", "nape": "#a5562c", "crown": "#8c8c88", "cheek": "#8c8c88", "throat": "#e4e1da", "back": "#8f7355", "tail": "#7a6650", "beak": "#55504a", "legs": "#b08a72" },
+  "size": { "beak": 13.6, "beakWidth": 5.3, "beakDepth": 6.5, "leg": 23.8, "wing": 63.9, "tip": 11.4, "inner": 56.8, "tail": 59.4, "weight": 20.3 },
+  "sizeFrom": "AVONET"
+}

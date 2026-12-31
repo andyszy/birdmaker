@@ -1,0 +1,10 @@
+{
+  "id": "indian-roller",
+  "name": "Indian roller",
+  "scientific": "Coracias benghalensis",
+  "parent": "coraciidae",
+  "shape": { "lean": 35, "head": 1.15 },
+  "paint": { "body": "#a98d7f", "wing": "#4a7fb0", "tips": "#2f4a94", "patch": "#7fb8cc", "back": "#8c8064", "crown": "#5f9aa8", "throat": "#b89a94", "breast": "#b59184", "belly": "#8fb8c0", "tail": "#3a5fa0", "beak": "#26241f", "legs": "#b59a5c" },
+  "size": { "beak": 41.4, "beakWidth": 10.1, "beakDepth": 14.2, "leg": 24.5, "wing": 180.1, "tip": 52.1, "inner": 127.9, "tail": 121.9, "weight": 157.5 },
+  "sizeFrom": "AVONET"
+}

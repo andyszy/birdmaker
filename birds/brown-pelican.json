@@ -1,0 +1,11 @@
+{
+  "id": "brown-pelican",
+  "name": "Brown pelican",
+  "scientific": "Pelecanus occidentalis",
+  "parent": "pelecanidae",
+  "way": "perch",
+  "shape": { "neck": 3.2, "tucks": true, "lean": 10, "head": 0.62, "spoon": true, "slender": 0.45, "arm": 1.35, "fan": 0.5 },
+  "paint": { "body": "#6b645b", "wing": "#857d72", "tips": "#33312f", "head": "#ece6d3", "crown": "#e2d49a", "nape": "#6d4030", "throat": "#ece9e3", "breast": "#55504a", "belly": "#55504a", "tail": "#857d72", "beak": "#a5988a", "bill": "#b58a55", "legs": "#3a3835" },
+  "size": { "beak": 319.5, "beakWidth": 38.8, "beakDepth": 43.4, "leg": 71.7, "wing": 494.6, "tip": 241, "inner": 259.5, "tail": 128.2, "weight": 3427.8 },
+  "sizeFrom": "AVONET"
+}

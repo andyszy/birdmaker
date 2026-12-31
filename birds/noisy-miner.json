@@ -1,0 +1,11 @@
+{
+  "id": "noisy-miner",
+  "name": "Noisy miner",
+  "scientific": "Manorina melanocephala",
+  "parent": "meliphagidae",
+  "way": "flock",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#b9b8b4", "wing": "#85847c", "tips": "#6a6a63", "patch": "#a5a04c", "back": "#97968f", "head": "#c3c2be", "crown": "#26262a", "cheek": "#26262a", "breast": "#b0afab", "belly": "#dbdad5", "tail": "#83827b", "beak": "#dcb435", "legs": "#d9ab35", "ring": "#dcb435" },
+  "size": { "beak": 24.3, "beakWidth": 4.1, "beakDepth": 5.6, "leg": 30.7, "wing": 136.1, "tip": 33.9, "inner": 102.9, "tail": 121.3, "weight": 60.2 },
+  "sizeFrom": "AVONET"
+}

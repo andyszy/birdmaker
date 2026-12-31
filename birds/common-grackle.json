@@ -1,0 +1,10 @@
+{
+  "id": "common-grackle",
+  "name": "Common grackle",
+  "scientific": "Quiscalus quiscula",
+  "parent": "icteridae",
+  "shape": { "lean": 14 },
+  "paint": { "body": "#37312c", "wing": "#302b2c", "tips": "#262324", "head": "#25344a", "throat": "#25344a", "tail": "#2f2838", "beak": "#1a1a1a", "legs": "#1c1c1c", "iris": "#e8d987" },
+  "size": { "beak": 33, "beakWidth": 7.3, "beakDepth": 10.5, "leg": 35.6, "wing": 132.9, "tip": 34.3, "inner": 98.2, "tail": 118.2, "weight": 105.2 },
+  "sizeFrom": "AVONET"
+}

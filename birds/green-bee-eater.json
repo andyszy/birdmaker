@@ -1,0 +1,10 @@
+{
+  "id": "green-bee-eater",
+  "name": "Asian green bee-eater",
+  "scientific": "Merops orientalis",
+  "parent": "meropidae",
+  "shape": { "lean": 24, "fork": -1.2 },
+  "paint": { "body": "#62a84a", "wing": "#5a9c46", "tips": "#6b8a45", "crown": "#b38a3f", "nape": "#b38a3f", "mask": "#1f1f22", "throat": "#4fa39a", "breast": "#6bb04f", "tail": "#55984a", "beak": "#1c1c1c", "legs": "#55585c" },
+  "size": { "beak": 29.4, "beakWidth": 5.4, "beakDepth": 4.8, "leg": 11.3, "wing": 91.2, "tip": 32.2, "inner": 59, "tail": 69.8, "weight": 14.8 },
+  "sizeFrom": "AVONET"
+}

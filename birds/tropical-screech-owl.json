@@ -1,0 +1,10 @@
+{
+  "id": "tropical-screech-owl",
+  "name": "Tropical screech owl",
+  "scientific": "Megascops choliba",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.45, "broad": 1.15, "flat": 0.58, "hook": 1.4, "bill": 0.5, "ears": 0.6, "eye": 1.05, "grain": 0.65 },
+  "paint": { "body": "#a8957d", "wing": "#85725c", "tips": "#6d5e4c", "back": "#85725c", "head": "#aa9a85", "breast": "#bfae96", "belly": "#cfc0a9", "tail": "#85725c", "beak": "#a5a58a", "legs": "#cfc0a9", "iris": "#e0c338" },
+  "size": { "beak": 21.8, "beakWidth": 7, "beakDepth": 11.7, "leg": 30, "wing": 162.8, "tip": 33.6, "inner": 124.5, "tail": 91.3, "weight": 132 },
+  "sizeFrom": "AVONET"
+}

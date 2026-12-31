@@ -1,0 +1,10 @@
+{
+  "id": "blackbird",
+  "name": "Common blackbird",
+  "scientific": "Turdus merula",
+  "parent": "turdidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#222120", "wing": "#252422", "tips": "#22211f", "beak": "#dd9a24", "legs": "#4a3a30", "ring": "#dd9a24" },
+  "size": { "beak": 28.5, "beakWidth": 5.3, "beakDepth": 7.5, "leg": 33.6, "wing": 128.4, "tip": 29.8, "inner": 98.6, "tail": 106.3, "weight": 102.7 },
+  "sizeFrom": "AVONET"
+}

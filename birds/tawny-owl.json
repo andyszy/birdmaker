@@ -1,0 +1,10 @@
+{
+  "id": "tawny-owl",
+  "name": "Tawny owl",
+  "scientific": "Strix aluco",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.6, "broad": 1.18, "flat": 0.55, "hook": 1.4, "bill": 0.5, "neck": 0.05, "grain": 0.6 },
+  "paint": { "body": "#a08565", "wing": "#7d644b", "tips": "#655140", "bar": "#d3c3a8", "back": "#7a614a", "head": "#a89378", "crown": "#75604c", "throat": "#c3b295", "breast": "#b5a083", "belly": "#c0ad90", "tail": "#857059", "beak": "#cfc48a", "legs": "#c3b598", "iris": "#1f1814" },
+  "size": { "beak": 30.4, "beakWidth": 8.2, "beakDepth": 15.2, "leg": 46.4, "wing": 264.8, "tip": 77.7, "inner": 187.1, "tail": 171.1, "weight": 472.5 },
+  "sizeFrom": "AVONET"
+}

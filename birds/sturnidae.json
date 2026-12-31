@@ -1,0 +1,8 @@
+{
+  "id": "sturnidae",
+  "name": "Starlings and mynas",
+  "scientific": "Sturnidae",
+  "parent": "passeriformes",
+  "typical": "starling",
+  "way": "flock"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "great-horned-owl",
+  "name": "Great horned owl",
+  "scientific": "Bubo virginianus",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.35, "broad": 1.15, "flat": 0.58, "hook": 1.4, "bill": 0.5, "ears": 0.95, "neck": 0.05, "grain": 0.7 },
+  "paint": { "body": "#a08c72", "wing": "#75644f", "tips": "#5a4c3d", "back": "#6f5e4a", "head": "#a9855c", "crown": "#75634d", "throat": "#ece6d8", "breast": "#b09b7d", "belly": "#b8a78c", "tail": "#857257", "beak": "#26241f", "legs": "#c9b698", "iris": "#e0bd30", "face": "#b5814f" },
+  "size": { "beak": 44.7, "beakWidth": 17.8, "beakDepth": 25.4, "leg": 75.4, "wing": 371.2, "tip": 112.7, "inner": 258.5, "tail": 197, "weight": 1354.5 },
+  "sizeFrom": "AVONET"
+}

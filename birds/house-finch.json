@@ -1,0 +1,11 @@
+{
+  "id": "house-finch",
+  "name": "House finch",
+  "scientific": "Haemorhous mexicanus",
+  "alsoCalled": ["Carpodacus mexicanus"],
+  "parent": "fringillidae",
+  "shape": { "lean": 22, "grain": 0.3 },
+  "paint": { "body": "#9a8a7a", "wing": "#7b6b5d", "tips": "#5f5247", "head": "#b14a3c", "crown": "#b14a3c", "throat": "#b14a3c", "breast": "#b86a58", "belly": "#c9beb0", "tail": "#65574b", "beak": "#7d6f62", "legs": "#7a6455" },
+  "size": { "beak": 10.6, "beakWidth": 6.6, "beakDepth": 8.2, "leg": 17.4, "wing": 77.2, "tip": 21.2, "inner": 55.8, "tail": 66.2, "weight": 21.4 },
+  "sizeFrom": "AVONET"
+}

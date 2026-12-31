@@ -1,0 +1,10 @@
+{
+  "id": "scops-owl",
+  "name": "Eurasian scops owl",
+  "scientific": "Otus scops",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 55, "head": 1.35, "broad": 1.12, "flat": 0.58, "hook": 1.4, "bill": 0.5, "ears": 0.6, "grain": 0.7 },
+  "paint": { "body": "#a0968a", "wing": "#80766a", "tips": "#6a6056", "back": "#80766a", "breast": "#aba195", "belly": "#b8aea1", "tail": "#80766a", "beak": "#55606a", "legs": "#b8aea1", "iris": "#e0c338" },
+  "size": { "beak": 17.4, "beakWidth": 4.8, "beakDepth": 8.6, "leg": 26.6, "wing": 147.2, "tip": 51, "inner": 96.2, "tail": 65.5, "weight": 92 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "sayaca-tanager",
+  "name": "Sayaca tanager",
+  "scientific": "Thraupis sayaca",
+  "alsoCalled": ["Tangara sayaca"],
+  "parent": "thraupidae",
+  "way": "song",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#8fa3a8", "wing": "#5f8d9c", "tips": "#4f7887", "back": "#8a9da1", "belly": "#b9c4c5", "tail": "#5f8d9c", "beak": "#4a4d50", "legs": "#4a4744" },
+  "size": { "beak": 15.5, "beakWidth": 6.5, "beakDepth": 7.2, "leg": 19.6, "wing": 90.3, "tip": 21.1, "inner": 69, "tail": 66, "weight": 32.5 },
+  "sizeFrom": "AVONET"
+}

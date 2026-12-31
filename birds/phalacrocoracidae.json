@@ -1,0 +1,9 @@
+{
+  "id": "phalacrocoracidae",
+  "name": "Cormorants",
+  "scientific": "Phalacrocoracidae",
+  "parent": "suliformes",
+  "typical": "cormorant",
+  "way": "perch",
+  "shape": { "neck": 2.6, "lean": 28, "head": 0.62, "hook": 0.7, "slender": 0.35, "fan": 0.7 }
+}

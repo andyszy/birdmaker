@@ -1,0 +1,7 @@
+{
+  "id": "rooster",
+  "name": "Rooster",
+  "formOf": "chicken",
+  "shape": { "neck": 1.9, "slender": 0.25, "lean": 14, "comb": 1.1, "arch": 1.9, "droop": 5.2, "fan": 0.8, "tail": 1.25, "head": 0.6, "long": 1.02, "scale": 1.1, "bill": 0.8, "hook": 0.3 },
+  "paint": { "body": "#5a2413", "wing": "#6e2a14", "tips": "#8a5a2c", "coverts": "#8c2f14", "bar": "#1c3a33", "head": "#b5651d", "crown": "#b3261c", "throat": "#b3261c", "nape": "#c9791f", "collar": "#cf8522", "breast": "#1d1c1c", "belly": "#1b1a1a", "back": "#a8461a", "rump": "#c9791f", "tail": "#14302c", "beak": "#b99a5c", "legs": "#a9a07a", "iris": "#b8571f" }
+}

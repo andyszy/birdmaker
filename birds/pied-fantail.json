@@ -1,0 +1,11 @@
+{
+  "id": "pied-fantail",
+  "name": "Malaysian pied fantail",
+  "scientific": "Rhipidura javanica",
+  "parent": "rhipiduridae",
+  "way": "song",
+  "shape": { "lean": 20, "arch": 0.9, "fan": 1.7 },
+  "paint": { "body": "#ddd9d0", "wing": "#3b3a3a", "tips": "#2f2e2e", "back": "#3b3a3a", "head": "#26262a", "throat": "#ece9e3", "collar": "#26262a", "breast": "#ddd9d0", "belly": "#e2ded5", "tail": "#2f2e30", "tailTip": "#ece9e3", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 14, "beakWidth": 4.5, "beakDepth": 3.7, "leg": 16.1, "wing": 68, "tip": 10, "inner": 58, "tail": 67.3, "weight": 12.5 },
+  "sizeFrom": "AVONET"
+}

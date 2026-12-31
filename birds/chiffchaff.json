@@ -1,0 +1,11 @@
+{
+  "id": "chiffchaff",
+  "name": "Common chiffchaff",
+  "scientific": "Phylloscopus collybita",
+  "parent": "phylloscopidae",
+  "way": "song",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#a39d74", "wing": "#7d7955", "tips": "#625f45", "brow": "#cfc79c", "throat": "#c9c3a2", "breast": "#c4bd98", "belly": "#d2ccb5", "tail": "#6b6849", "beak": "#3b3733", "legs": "#332f2c" },
+  "size": { "beak": 11.6, "beakWidth": 2.3, "beakDepth": 2.2, "leg": 19.7, "wing": 58.8, "tip": 10.8, "inner": 47.7, "tail": 48.5, "weight": 8.3 },
+  "sizeFrom": "AVONET"
+}

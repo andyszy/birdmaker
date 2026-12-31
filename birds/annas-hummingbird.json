@@ -1,0 +1,11 @@
+{
+  "id": "annas-hummingbird",
+  "name": "Anna's hummingbird",
+  "scientific": "Calypte anna",
+  "parent": "trochilidae",
+  "way": "song",
+  "shape": { "lean": 36, "fork": 0.3 },
+  "paint": { "body": "#8f9a86", "wing": "#55585a", "tips": "#4a4d4f", "back": "#4f8a55", "crown": "#b8325a", "throat": "#b8325a", "head": "#a83a58", "breast": "#a5aa9c", "belly": "#a3ab98", "tail": "#3f4a42", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 20.6, "beakWidth": 1.6, "beakDepth": 1.7, "leg": 4.6, "wing": 49, "tip": 32.1, "inner": 16.9, "tail": 30, "weight": 4.2 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "crested-pigeon",
+  "name": "Crested pigeon",
+  "scientific": "Ocyphaps lophotes",
+  "parent": "columbidae",
+  "shape": { "head": 0.75, "neck": 0.25, "lean": 12, "crest": 1.1, "grain": 0.25 },
+  "paint": { "body": "#a49d99", "wing": "#9b8d7f", "tips": "#5f554e", "patch": "#5d7f6d", "head": "#aaa7a5", "crest": "#2c2a29", "tail": "#5d5a5e", "tailTip": "#dcd8d3", "beak": "#5a5450", "legs": "#a5453d", "ring": "#b0382f" },
+  "size": { "beak": 17.7, "beakWidth": 4.2, "beakDepth": 4.3, "leg": 26.4, "wing": 160.6, "tip": 64.1, "inner": 96.2, "tail": 134.4, "weight": 204 },
+  "sizeFrom": "AVONET"
+}

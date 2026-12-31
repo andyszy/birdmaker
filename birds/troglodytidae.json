@@ -1,0 +1,8 @@
+{
+  "id": "troglodytidae",
+  "name": "Wrens",
+  "scientific": "Troglodytidae",
+  "parent": "passeriformes",
+  "typical": "wren",
+  "way": "song"
+}

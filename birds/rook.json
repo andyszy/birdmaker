@@ -1,0 +1,10 @@
+{
+  "id": "rook",
+  "name": "Rook",
+  "scientific": "Corvus frugilegus",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#23222a", "wing": "#26252e", "tips": "#1d1c23", "beak": "#a8a29a", "bill": "#6c6762", "throat": "#8f8a83", "legs": "#1c1c1c" },
+  "size": { "beak": 59.5, "beakWidth": 14.8, "beakDepth": 18.3, "leg": 55.7, "wing": 312.3, "tip": 127.8, "inner": 184.2, "tail": 166.8, "weight": 452.1 },
+  "sizeFrom": "AVONET"
+}

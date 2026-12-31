@@ -1,0 +1,10 @@
+{
+  "id": "barn-swallow",
+  "name": "Barn swallow",
+  "scientific": "Hirundo rustica",
+  "parent": "hirundinidae",
+  "shape": { "lean": 18, "fork": 1.4, "foot": 0.6 },
+  "paint": { "body": "#ddcbb3", "wing": "#2a3350", "tips": "#26262d", "back": "#26345a", "head": "#26345a", "crown": "#26345a", "throat": "#8f4528", "collar": "#26345a", "breast": "#dccab2", "belly": "#e2d4be", "tail": "#26304a", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 12.4, "beakWidth": 4.5, "beakDepth": 2.7, "leg": 11.7, "wing": 115.8, "tip": 62.3, "inner": 56, "tail": 71.4, "weight": 17.9 },
+  "sizeFrom": "AVONET"
+}

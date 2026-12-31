@@ -1,0 +1,10 @@
+{
+  "id": "american-herring-gull",
+  "name": "American herring gull",
+  "scientific": "Larus smithsonianus",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.35, "tipsFrom": 0.8 },
+  "paint": { "body": "#ecebe6", "wing": "#a9aeb3", "tips": "#2f3134", "tipSpot": "#ecebe6", "back": "#a9aeb3", "head": "#e9e7e1", "tail": "#efeeea", "rump": "#efeeea", "beak": "#d9b23c", "bill": "#cf8a2c", "legs": "#cf9f90", "iris": "#e2d79a" },
+  "size": { "beak": 69.3, "beakWidth": 8.9, "beakDepth": 18.3, "leg": 64.4, "wing": 429.5, "tip": 240.8, "inner": 188.8, "tail": 166, "weight": 1091 },
+  "sizeFrom": "AVONET"
+}

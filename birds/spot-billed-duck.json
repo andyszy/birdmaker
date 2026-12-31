@@ -1,0 +1,11 @@
+{
+  "id": "spot-billed-duck",
+  "name": "Eastern spot-billed duck",
+  "scientific": "Anas zonorhyncha",
+  "alsoCalled": ["Anas poecilorhyncha"],
+  "parent": "anatidae",
+  "shape": { "neck": 0.9, "lean": 4, "head": 0.9, "spoon": true, "fan": 0.8, "tucks": true, "slender": 0.3, "grain": 0.5 },
+  "paint": { "body": "#75644f", "wing": "#5d5042", "tips": "#45403a", "bar": "#35509a", "head": "#ccbfa8", "crown": "#45382c", "mask": "#45382c", "breast": "#96846c", "tail": "#3a342e", "beak": "#26262a", "bill": "#d8b03a", "legs": "#cf6a2c" },
+  "size": { "beak": 59.9, "beakWidth": 20.9, "beakDepth": 15.8, "leg": 39.8, "wing": 268.2, "tip": 132.2, "inner": 136, "tail": 87.2, "weight": 1156 },
+  "sizeFrom": "AVONET"
+}

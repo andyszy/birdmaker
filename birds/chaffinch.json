@@ -1,0 +1,10 @@
+{
+  "id": "chaffinch",
+  "name": "Common chaffinch",
+  "scientific": "Fringilla coelebs",
+  "parent": "fringillidae",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#b98573", "wing": "#4a413b", "tips": "#3a3430", "bar": "#ece9e3", "back": "#8c5f4a", "head": "#b0806e", "crown": "#7a8998", "nape": "#7a8998", "throat": "#b98573", "breast": "#bb8674", "belly": "#d8bdaf", "tail": "#45413f", "tailEdge": "#ece9e3", "beak": "#7b8591", "legs": "#8d6f5e" },
+  "size": { "beak": 14.7, "beakWidth": 5.5, "beakDepth": 6.7, "leg": 17.8, "wing": 85.9, "tip": 23.7, "inner": 62.2, "tail": 65.9, "weight": 23.8 },
+  "sizeFrom": "AVONET"
+}

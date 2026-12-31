@@ -1,0 +1,10 @@
+{
+  "id": "turkey-vulture",
+  "name": "Turkey vulture",
+  "scientific": "Cathartes aura",
+  "parent": "cathartidae",
+  "shape": { "long": 1.05, "lean": 25, "hook": 1.4, "bill": 0.8, "head": 0.7, "neck": 0.5, "arm": 1.3, "tipsFrom": 0.5 },
+  "paint": { "body": "#33291f", "wing": "#35291f", "tips": "#6d655c", "flight": "#857c72", "head": "#b34a3f", "crown": "#b34a3f", "throat": "#b34a3f", "tail": "#45382c", "beak": "#e6ddc9", "legs": "#b59a8c" },
+  "size": { "beak": 51.5, "beakWidth": 14.3, "beakDepth": 17.2, "leg": 54, "wing": 508.5, "tip": 135.6, "inner": 369, "tail": 244, "weight": 1518.2 },
+  "sizeFrom": "AVONET"
+}

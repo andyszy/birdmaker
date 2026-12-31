@@ -1,0 +1,10 @@
+{
+  "id": "blue-tit",
+  "name": "Eurasian blue tit",
+  "scientific": "Cyanistes caeruleus",
+  "parent": "paridae",
+  "shape": { "lean": 22, "head": 1.05 },
+  "paint": { "body": "#d8ca68", "wing": "#5f8bb8", "tips": "#4f7296", "bar": "#e6e4df", "back": "#8f9f62", "head": "#ece9e3", "crown": "#5a8cc0", "mask": "#22304a", "throat": "#22304a", "tail": "#5f8bb8", "beak": "#2a2a2c", "legs": "#5f6d80" },
+  "size": { "beak": 9.7, "beakWidth": 3.2, "beakDepth": 4.2, "leg": 15.2, "wing": 65.6, "tip": 13.8, "inner": 51.8, "tail": 51.4, "weight": 11.1 },
+  "sizeFrom": "AVONET"
+}

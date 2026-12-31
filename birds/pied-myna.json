@@ -1,0 +1,11 @@
+{
+  "id": "pied-myna",
+  "name": "Indian pied myna",
+  "scientific": "Gracupica contra",
+  "alsoCalled": ["Sturnus contra"],
+  "parent": "sturnidae",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#26262a", "wing": "#26262a", "tips": "#1f1f22", "bar": "#ece9e3", "cheek": "#ece9e3", "throat": "#26262a", "breast": "#26262a", "belly": "#d9d3c9", "rump": "#ece9e3", "vent": "#d9d3c9", "tail": "#26262a", "beak": "#dc8f3a", "legs": "#d9b05a", "ring": "#d9782e" },
+  "size": { "beak": 32.8, "beakWidth": 6.4, "beakDepth": 7, "leg": 33, "wing": 112.2, "tip": 25.9, "inner": 89, "tail": 66.6, "weight": 84 },
+  "sizeFrom": "AVONET"
+}

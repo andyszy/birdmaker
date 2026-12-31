@@ -1,0 +1,10 @@
+{
+  "id": "red-crowned-parrot",
+  "name": "Red-crowned parrot",
+  "scientific": "Amazona viridigenalis",
+  "parent": "psittacidae",
+  "shape": { "thick": 0.72, "lean": 35, "hook": 1.9, "bill": 0.75 },
+  "paint": { "body": "#5f9440", "wing": "#578a3c", "tips": "#33457a", "patch": "#b32f28", "crown": "#b32f28", "nape": "#5a6f9a", "cheek": "#79a855", "tail": "#6a9c45", "tailTip": "#a9b75a", "beak": "#d8cfae", "legs": "#a39e90" },
+  "size": { "beak": 33.5, "beakWidth": 16.4, "beakDepth": 27.5, "leg": 20.1, "wing": 199, "tip": 70.9, "inner": 124.6, "tail": 99.6, "weight": 316 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "house-sparrow",
+  "name": "House sparrow",
+  "scientific": "Passer domesticus",
+  "parent": "passeridae",
+  "paint": { "body": "#a39c92", "wing": "#7b5334", "tips": "#55402f", "bar": "#e4ddd1", "back": "#80583a", "head": "#a7a29a", "crown": "#7f7c78", "nape": "#7d4a2c", "throat": "#26231f", "cheek": "#c3beb5", "breast": "#a19a90", "belly": "#b9b2a7", "tail": "#55463a", "beak": "#2c2a28", "legs": "#a5806e" },
+  "size": { "beak": 13.5, "beakWidth": 6.3, "beakDepth": 7.4, "leg": 17.9, "wing": 74.9, "tip": 20.4, "inner": 54.4, "tail": 57.2, "weight": 26.5 },
+  "sizeFrom": "AVONET"
+}

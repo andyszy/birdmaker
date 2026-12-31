@@ -1,0 +1,10 @@
+{
+  "id": "barred-owl",
+  "name": "Barred owl",
+  "scientific": "Strix varia",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.6, "broad": 1.18, "flat": 0.55, "hook": 1.4, "bill": 0.5, "grain": 0.65 },
+  "paint": { "body": "#c3b5a0", "wing": "#857462", "tips": "#6a5c4e", "bar": "#ddd3c2", "back": "#857462", "head": "#b5a794", "crown": "#8d7d6b", "breast": "#c9bda9", "belly": "#d8cfbf", "tail": "#857462", "beak": "#d9bd4a", "legs": "#d3c9b8", "iris": "#1f1814" },
+  "size": { "beak": 38.8, "beakWidth": 11.2, "beakDepth": 19.6, "leg": 60.1, "wing": 341.2, "tip": 101, "inner": 240.2, "tail": 218.3, "weight": 711.5 },
+  "sizeFrom": "AVONET"
+}

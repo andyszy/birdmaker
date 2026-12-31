@@ -1,0 +1,8 @@
+{
+  "id": "psittaculidae",
+  "name": "Old World parrots",
+  "scientific": "Psittaculidae",
+  "parent": "psittaciformes",
+  "typical": "ring-necked-parakeet",
+  "way": "parrot"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "european-robin",
+  "name": "European robin",
+  "scientific": "Erithacus rubecula",
+  "parent": "muscicapidae",
+  "shape": { "lean": 24, "head": 1.05 },
+  "paint": { "body": "#8d8069", "wing": "#7f7259", "tips": "#6a5f4b", "head": "#c8652b", "crown": "#86795f", "nape": "#86795f", "throat": "#c8652b", "collar": "#c8652b", "breast": "#c8652b", "belly": "#dcd6ca", "tail": "#7b6d56", "beak": "#35302a", "legs": "#7a5f4c" },
+  "size": { "beak": 14, "beakWidth": 2.9, "beakDepth": 3.3, "leg": 24.5, "wing": 71.6, "tip": 14.2, "inner": 57.3, "tail": 56.9, "weight": 17.7 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "waterhen",
+  "name": "White-breasted waterhen",
+  "scientific": "Amaurornis phoenicurus",
+  "parent": "rallidae",
+  "way": "ibis",
+  "shape": { "lean": 12, "neck": 0.8, "arch": 0.7 },
+  "paint": { "body": "#ece9e3", "wing": "#4f5358", "tips": "#3f4246", "back": "#4f5358", "crown": "#4a4e53", "nape": "#4a4e53", "head": "#ece9e3", "breast": "#ece9e3", "flank": "#55585c", "vent": "#b5602f", "tail": "#4a4e53", "beak": "#b5b04a", "legs": "#cfb84a" },
+  "size": { "beak": 37.1, "beakWidth": 4.4, "beakDepth": 8.8, "leg": 50.8, "wing": 147, "tip": 33.7, "inner": 111.5, "tail": 57.6, "weight": 180 },
+  "sizeFrom": "AVONET"
+}

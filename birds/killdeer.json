@@ -1,0 +1,10 @@
+{
+  "id": "killdeer",
+  "name": "Killdeer",
+  "scientific": "Charadrius vociferus",
+  "parent": "charadriidae",
+  "shape": { "lean": 14, "tibia": 1.2, "fork": -0.4 },
+  "paint": { "body": "#ece9e3", "wing": "#8a7058", "tips": "#45392f", "bar": "#ece9e3", "back": "#8a7058", "crown": "#8a7058", "head": "#ece9e3", "brow": "#26241f", "collar": "#26241f", "rump": "#b8693a", "tail": "#96653f", "beak": "#232323", "legs": "#b59a8c", "ring": "#b3382a" },
+  "size": { "beak": 21.5, "beakWidth": 3.5, "beakDepth": 4.2, "leg": 34.4, "wing": 158.8, "tip": 83.5, "inner": 75.2, "tail": 85.8, "weight": 96.4 },
+  "sizeFrom": "AVONET"
+}

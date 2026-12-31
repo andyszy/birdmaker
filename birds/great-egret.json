@@ -1,0 +1,11 @@
+{
+  "id": "great-egret",
+  "name": "Great egret",
+  "scientific": "Ardea alba",
+  "alsoCalled": ["Casmerodius albus"],
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 4.8, "lean": 24, "head": 0.56, "tibia": 3.4, "slender": 0.76, "arm": 1.35, "fan": 0.6 },
+  "paint": { "body": "#f0efeb", "wing": "#efeeea", "tips": "#ecebe7", "beak": "#d9b23a", "legs": "#232323", "iris": "#dcd08a" },
+  "size": { "beak": 126.3, "beakWidth": 12, "beakDepth": 18.1, "leg": 141.6, "wing": 378.8, "tip": 120.7, "inner": 257.2, "tail": 140.5, "weight": 871.3 },
+  "sizeFrom": "AVONET"
+}

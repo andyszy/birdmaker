@@ -1,0 +1,11 @@
+{
+  "id": "streak-eared-bulbul",
+  "name": "Streak-eared bulbul",
+  "scientific": "Pycnonotus blanfordi",
+  "alsoCalled": ["Pycnonotus conradi"],
+  "parent": "pycnonotidae",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#8a7d66", "wing": "#776b52", "tips": "#5f5542", "head": "#8d8069", "throat": "#b5aa95", "breast": "#a89c86", "belly": "#c2b8a0", "tail": "#6b6049", "beak": "#3b3834", "legs": "#5b5148", "iris": "#d8dde0" },
+  "size": { "beak": 16.7, "beakWidth": 3.7, "beakDepth": 4.5, "leg": 19, "wing": 82.6, "tip": 11.6, "inner": 70.9, "tail": 81.6, "weight": 33.4 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "black-tailed-gull",
+  "name": "Black-tailed gull",
+  "scientific": "Larus crassirostris",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.3 },
+  "paint": { "body": "#ecebe6", "wing": "#6f757c", "tips": "#232427", "back": "#6f757c", "tail": "#ecebe6", "tailTip": "#232427", "rump": "#efeeea", "beak": "#d9b23c", "bill": "#a83a2a", "legs": "#cfb83a", "iris": "#e6dfa8" },
+  "size": { "beak": 58.7, "beakWidth": 6.5, "beakDepth": 14.5, "leg": 53.4, "wing": 364.2, "tip": 217.2, "inner": 149.8, "tail": 135.4, "weight": 561 },
+  "sizeFrom": "AVONET"
+}

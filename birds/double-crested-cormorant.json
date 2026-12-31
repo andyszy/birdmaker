@@ -1,0 +1,10 @@
+{
+  "id": "double-crested-cormorant",
+  "name": "Double-crested cormorant",
+  "scientific": "Phalacrocorax auritus",
+  "alsoCalled": ["Nannopterum auritum", "Nannopterum auritus"],
+  "parent": "phalacrocoracidae",
+  "paint": { "collar": "#26282a", "body": "#26282a", "wing": "#35312b", "tips": "#26262a", "cheek": "#cf8a2c", "throat": "#cf8a2c", "beak": "#a5926a", "legs": "#232323", "iris": "#2f7a6a" },
+  "size": { "beak": 68.2, "beakWidth": 12, "beakDepth": 17, "leg": 64.2, "wing": 311.8, "tip": 126.8, "inner": 185, "tail": 154.2, "weight": 1806.5 },
+  "sizeFrom": "AVONET"
+}

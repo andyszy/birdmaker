@@ -1,0 +1,10 @@
+{
+  "id": "house-crow",
+  "name": "House crow",
+  "scientific": "Corvus splendens",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#2b2c31", "wing": "#292a2f", "tips": "#1f2024", "head": "#222327", "crown": "#222327", "nape": "#8b8680", "collar": "#87827d", "breast": "#5d5b5b", "tail": "#232428", "beak": "#191919", "legs": "#1d1d1d" },
+  "size": { "beak": 49.7, "beakWidth": 13.9, "beakDepth": 16.7, "leg": 45.9, "wing": 258.2, "tip": 93.8, "inner": 163.9, "tail": 151.9, "weight": 292.6 },
+  "sizeFrom": "AVONET"
+}

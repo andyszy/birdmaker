@@ -1,0 +1,10 @@
+{
+  "id": "mute-swan",
+  "name": "Mute swan",
+  "scientific": "Cygnus olor",
+  "parent": "anatidae",
+  "shape": { "neck": 5, "lean": 6, "head": 0.52, "spoon": true, "slender": 0.76, "arm": 1.1 },
+  "paint": { "body": "#f0efeb", "wing": "#eeede9", "tips": "#ecebe7", "mask": "#26262a", "beak": "#cf6a2c", "legs": "#2a2a2c" },
+  "size": { "beak": 96.1, "beakWidth": 31, "beakDepth": 26.4, "leg": 96.1, "wing": 581.5, "tip": 244.9, "inner": 336.6, "tail": 198.1, "weight": 10682 },
+  "sizeFrom": "AVONET"
+}

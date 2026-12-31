@@ -1,0 +1,10 @@
+{
+  "id": "white-eared-bulbul",
+  "name": "White-eared bulbul",
+  "scientific": "Pycnonotus leucotis",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#b3a48f", "wing": "#8d7c66", "tips": "#6d6050", "head": "#26231f", "cheek": "#ece9e3", "throat": "#26231f", "breast": "#bfb19c", "vent": "#d8b43a", "tail": "#57493c", "tailTip": "#e4e1da", "beak": "#1f1d1c", "legs": "#2a2723" },
+  "size": { "beak": 15.8, "beakWidth": 4.1, "beakDepth": 4.9, "leg": 20, "wing": 84.6, "tip": 14.2, "inner": 71.1, "tail": 83.2, "weight": 27.1 },
+  "sizeFrom": "AVONET"
+}

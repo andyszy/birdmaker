@@ -1,0 +1,11 @@
+{
+  "id": "barbet",
+  "name": "White-cheeked barbet",
+  "scientific": "Psilopogon viridis",
+  "alsoCalled": ["Psilopogon lineatus", "Psilopogon zeylanicus"],
+  "parent": "megalaimidae",
+  "shape": { "lean": 28, "head": 1.15, "thick": 1.1 },
+  "paint": { "body": "#6b9c45", "wing": "#4f8a38", "tips": "#47703a", "head": "#85705c", "crown": "#7d6853", "throat": "#a59a88", "breast": "#9c8f7a", "belly": "#7aa552", "back": "#4f8a38", "tail": "#47803a", "beak": "#c9a58a", "legs": "#7d8285" },
+  "size": { "beak": 25.2, "beakWidth": 8.6, "beakDepth": 11.5, "leg": 26.2, "wing": 104.2, "tip": 21.8, "inner": 83.5, "tail": 63, "weight": 80.5 },
+  "sizeFrom": "AVONET"
+}

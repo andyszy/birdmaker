@@ -1,0 +1,12 @@
+{
+  "id": "australian-magpie",
+  "name": "Australian magpie",
+  "scientific": "Gymnorhina tibicen",
+  "alsoCalled": ["Cracticus tibicen"],
+  "parent": "artamidae",
+  "way": "lawn",
+  "shape": { "lean": 14 },
+  "paint": { "body": "#202124", "wing": "#212226", "coverts": "#ece9e3", "tips": "#1d1e21", "nape": "#ece9e3", "back": "#e4e1da", "head": "#202124", "throat": "#202124", "vent": "#ece9e3", "rump": "#ece9e3", "tail": "#ece9e3", "tailTip": "#202124", "beak": "#b9c4d0", "bill": "#3a3d42", "legs": "#232323", "iris": "#8c3a22" },
+  "size": { "beak": 54.7, "beakWidth": 11.9, "beakDepth": 15.8, "leg": 56.2, "wing": 256.6, "tip": 108.3, "inner": 157.9, "tail": 137.2, "weight": 284.9 },
+  "sizeFrom": "AVONET"
+}

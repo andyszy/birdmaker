@@ -1,0 +1,11 @@
+{
+  "id": "flicker",
+  "name": "Northern flicker",
+  "scientific": "Colaptes auratus",
+  "parent": "picidae",
+  "way": "lawn",
+  "shape": { "lean": 24, "spots": 0.2, "grain": 0.4 },
+  "paint": { "body": "#cdb79c", "wing": "#9c8468", "tips": "#55483b", "back": "#9c8468", "head": "#b59a80", "crown": "#8d8f94", "nape": "#b8321f", "throat": "#b99a80", "collar": "#1f1f22", "belly": "#dccdb5", "rump": "#ece9e3", "tail": "#2f2c28", "beak": "#3b3c42", "legs": "#6b6f76" },
+  "size": { "beak": 38.4, "beakWidth": 8.2, "beakDepth": 7.9, "leg": 28.4, "wing": 151.8, "tip": 37.5, "inner": 114.3, "tail": 105.3, "weight": 131.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "blue-tailed-bee-eater",
+  "name": "Blue-tailed bee-eater",
+  "scientific": "Merops philippinus",
+  "parent": "meropidae",
+  "shape": { "lean": 24, "fork": -1 },
+  "paint": { "body": "#6b9c55", "wing": "#5a8f4a", "tips": "#5a7d4a", "mask": "#1f1f22", "throat": "#b5693a", "breast": "#7aa55f", "belly": "#8ab58a", "rump": "#3f8fb5", "tail": "#3a86b0", "beak": "#1c1c1c", "legs": "#55585c" },
+  "size": { "beak": 42.1, "beakWidth": 7, "beakDepth": 7.4, "leg": 13, "wing": 129.5, "tip": 26.6, "inner": 104.2, "tail": 106, "weight": 34 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "tree-swallow",
+  "name": "Tree swallow",
+  "scientific": "Tachycineta bicolor",
+  "parent": "hirundinidae",
+  "shape": { "lean": 18, "fork": 0.3, "foot": 0.6 },
+  "paint": { "body": "#ece9e3", "wing": "#33404a", "tips": "#2a2d33", "back": "#2f5f7a", "head": "#2f5f7a", "crown": "#2f5f7a", "throat": "#ece9e3", "tail": "#2f3a45", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 10.8, "beakWidth": 3.8, "beakDepth": 2.8, "leg": 12.2, "wing": 115.9, "tip": 61.3, "inner": 54.3, "tail": 54, "weight": 21.2 },
+  "sizeFrom": "AVONET"
+}

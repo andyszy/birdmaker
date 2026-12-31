@@ -1,0 +1,10 @@
+{
+  "id": "chimney-swift",
+  "name": "Chimney swift",
+  "scientific": "Chaetura pelagica",
+  "parent": "apodidae",
+  "shape": { "lean": 30, "foot": 0.5, "folds": 0.8, "flat": 0.9 },
+  "paint": { "body": "#4a423a", "wing": "#3f3831", "tips": "#332e29", "throat": "#857a6d", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 6.3, "beakWidth": 2.9, "beakDepth": 2.4, "leg": 11.6, "wing": 124.4, "tip": 86.8, "inner": 36.6, "tail": 43.8, "weight": 23.6 },
+  "sizeFrom": "AVONET"
+}

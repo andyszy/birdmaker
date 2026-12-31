@@ -1,0 +1,10 @@
+{
+  "id": "brown-eared-bulbul",
+  "name": "Brown-eared bulbul",
+  "scientific": "Hypsipetes amaurotis",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 18, "grain": 0.25 },
+  "paint": { "body": "#8b8e92", "wing": "#7a736c", "tips": "#635d57", "head": "#9a9da1", "cheek": "#8a5a3e", "breast": "#95979a", "belly": "#b3b1ad", "tail": "#736d67", "beak": "#2a2a2a", "legs": "#4a4038" },
+  "size": { "beak": 29.8, "beakWidth": 5.3, "beakDepth": 6.4, "leg": 21.6, "wing": 128.3, "tip": 27, "inner": 99.4, "tail": 120.6, "weight": 70.9 },
+  "sizeFrom": "AVONET"
+}

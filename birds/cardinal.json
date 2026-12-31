@@ -1,0 +1,11 @@
+{
+  "id": "cardinal",
+  "name": "Northern cardinal",
+  "scientific": "Cardinalis cardinalis",
+  "parent": "cardinalidae",
+  "way": "song",
+  "shape": { "lean": 28, "crest": 1 },
+  "paint": { "body": "#b3261f", "wing": "#96281f", "tips": "#7d2a24", "head": "#bf2a20", "throat": "#26211f", "back": "#9f2f27", "tail": "#a02a20", "beak": "#cf5a2c", "legs": "#6d3a33" },
+  "size": { "beak": 17.6, "beakWidth": 9.3, "beakDepth": 12.3, "leg": 24.5, "wing": 93.5, "tip": 14.2, "inner": 77.7, "tail": 101.8, "weight": 42.6 },
+  "sizeFrom": "AVONET"
+}

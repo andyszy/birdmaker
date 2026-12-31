@@ -1,0 +1,11 @@
+{
+  "id": "song-sparrow",
+  "name": "Song sparrow",
+  "scientific": "Melospiza melodia",
+  "parent": "passerellidae",
+  "way": "song",
+  "shape": { "lean": 20, "grain": 0.4 },
+  "paint": { "body": "#b9ac9a", "wing": "#85684c", "tips": "#65523f", "back": "#8a7259", "crown": "#7a5a40", "brow": "#a9a59b", "breast": "#cfc5b5", "belly": "#ddd6c9", "tail": "#83684d", "beak": "#7a7066", "legs": "#b08a72" },
+  "size": { "beak": 13.4, "beakWidth": 5.3, "beakDepth": 6.7, "leg": 21.5, "wing": 66.3, "tip": 13.2, "inner": 52.6, "tail": 67.2, "weight": 21.9 },
+  "sizeFrom": "AVONET"
+}

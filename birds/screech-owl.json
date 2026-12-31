@@ -1,0 +1,10 @@
+{
+  "id": "screech-owl",
+  "name": "Eastern screech owl",
+  "scientific": "Megascops asio",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.45, "broad": 1.15, "flat": 0.58, "hook": 1.4, "bill": 0.5, "ears": 0.7, "eye": 1.05, "grain": 0.7 },
+  "paint": { "body": "#9f9a92", "wing": "#85807a", "tips": "#6a6560", "back": "#85807a", "head": "#a09b93", "breast": "#b0aba2", "belly": "#bdb8ae", "tail": "#85807a", "beak": "#a5a58a", "legs": "#bdb8ae", "iris": "#e0c338" },
+  "size": { "beak": 22, "beakWidth": 6.4, "beakDepth": 11.8, "leg": 35.5, "wing": 168.5, "tip": 48.4, "inner": 120.1, "tail": 77.5, "weight": 180 },
+  "sizeFrom": "AVONET"
+}

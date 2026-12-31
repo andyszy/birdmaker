@@ -1,0 +1,8 @@
+{
+  "id": "charadriidae",
+  "name": "Plovers and lapwings",
+  "scientific": "Charadriidae",
+  "parent": "charadriiformes",
+  "typical": "killdeer",
+  "way": "lawn"
+}

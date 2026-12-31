@@ -1,0 +1,11 @@
+{
+  "id": "java-sparrow",
+  "name": "Java sparrow",
+  "scientific": "Lonchura oryzivora",
+  "alsoCalled": ["Padda oryzivora"],
+  "parent": "estrildidae",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#8d939c", "wing": "#858b94", "tips": "#6d727a", "head": "#1f1f22", "cheek": "#ece9e3", "throat": "#1f1f22", "belly": "#b99a98", "vent": "#e4e1da", "tail": "#1f1f22", "beak": "#c8473f", "legs": "#cf8c80", "ring": "#c8473f" },
+  "size": { "beak": 15.8, "beakWidth": 8.7, "beakDepth": 10.1, "leg": 18.3, "wing": 68.7, "tip": 15.5, "inner": 53.4, "tail": 50.3, "weight": 24.8 },
+  "sizeFrom": "AVONET"
+}

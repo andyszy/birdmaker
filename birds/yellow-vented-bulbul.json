@@ -1,0 +1,10 @@
+{
+  "id": "yellow-vented-bulbul",
+  "name": "Yellow-vented bulbul",
+  "scientific": "Pycnonotus goiavier",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#b8ab98", "wing": "#857760", "tips": "#6d6250", "back": "#8c7f69", "head": "#ddd8cd", "crown": "#5a4a3a", "mask": "#2f2822", "throat": "#e4e0d6", "belly": "#d6cfc0", "vent": "#d8c23e", "tail": "#776a55", "beak": "#26241f", "legs": "#3a3632" },
+  "size": { "beak": 18.5, "beakWidth": 4.3, "beakDepth": 5, "leg": 20.9, "wing": 87, "tip": 12.9, "inner": 75.9, "tail": 77.2, "weight": 27.8 },
+  "sizeFrom": "AVONET"
+}

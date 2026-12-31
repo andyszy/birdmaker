@@ -1,0 +1,9 @@
+{
+  "id": "yellow-rumped-warbler",
+  "name": "Yellow-rumped warbler",
+  "scientific": "Setophaga coronata",
+  "parent": "parulidae",
+  "paint": { "body": "#a5a29a", "wing": "#6b7079", "tips": "#4a4d55", "bar": "#ece9e3", "back": "#7d8086", "crown": "#7d8086", "throat": "#ece9e3", "breast": "#8a8a88", "flank": "#e2c832", "belly": "#e4e1da", "rump": "#e2c832", "tail": "#3f4249", "beak": "#1c1c1c", "legs": "#1c1c1c" },
+  "size": { "beak": 12.6, "beakWidth": 3.4, "beakDepth": 3.4, "leg": 18.1, "wing": 71.6, "tip": 17.6, "inner": 54.1, "tail": 56.3, "weight": 11.9 },
+  "sizeFrom": "AVONET"
+}

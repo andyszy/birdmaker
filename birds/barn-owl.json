@@ -1,0 +1,11 @@
+{
+  "id": "barn-owl",
+  "name": "Barn owl",
+  "scientific": "Tyto alba",
+  "parent": "tytonidae",
+  "way": "owl",
+  "shape": { "owl": true, "lean": 52, "head": 1.5, "broad": 1.12, "flat": 0.55, "hook": 1.4, "bill": 0.45, "eye": 0.9, "neck": 0.1, "arm": 1.2, "spots": 0.35 },
+  "paint": { "body": "#ece6da", "wing": "#c9a56e", "tips": "#a98a5c", "back": "#bf9f6d", "head": "#f0ece2", "crown": "#c3a069", "nape": "#c3a069", "throat": "#f0ece2", "breast": "#ece4d3", "tail": "#cdb07d", "beak": "#d8c4b0", "legs": "#ddd3c2", "iris": "#1f1814" },
+  "size": { "beak": 32, "beakWidth": 8.5, "beakDepth": 13.1, "leg": 59.6, "wing": 280.2, "tip": 111.5, "inner": 168.7, "tail": 118.3, "weight": 403.3 },
+  "sizeFrom": "AVONET"
+}

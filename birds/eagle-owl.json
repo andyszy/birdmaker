@@ -1,0 +1,10 @@
+{
+  "id": "eagle-owl",
+  "name": "Eurasian eagle-owl",
+  "scientific": "Bubo bubo",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.15, "broad": 1.12, "flat": 0.6, "hook": 1.4, "bill": 0.55, "ears": 0.9, "grain": 0.65 },
+  "paint": { "body": "#b08f62", "wing": "#7d6344", "tips": "#5a4733", "back": "#75593c", "head": "#a5875c", "throat": "#ece6d8", "breast": "#b8955f", "belly": "#c3a675", "tail": "#96794f", "beak": "#26241f", "legs": "#cfb58a", "iris": "#dc7a24", "face": "#b8935c" },
+  "size": { "beak": 50.4, "beakWidth": 17.9, "beakDepth": 26, "leg": 79.9, "wing": 438.5, "tip": 144.8, "inner": 293.8, "tail": 244.5, "weight": 2668.5 },
+  "sizeFrom": "AVONET"
+}

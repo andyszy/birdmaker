@@ -1,0 +1,10 @@
+{
+  "id": "white-crowned-sparrow",
+  "name": "White-crowned sparrow",
+  "scientific": "Zonotrichia leucophrys",
+  "parent": "passerellidae",
+  "shape": { "lean": 20, "grain": 0.25 },
+  "paint": { "body": "#a8a096", "wing": "#7d6852", "tips": "#5f5143", "bar": "#e2dcd0", "back": "#8d7a66", "crown": "#e9e6df", "brow": "#26241f", "cheek": "#a5a29c", "tail": "#6f6050", "beak": "#cf9a5c", "legs": "#b08a72" },
+  "size": { "beak": 15.4, "beakWidth": 4.5, "beakDepth": 6, "leg": 22.8, "wing": 78.7, "tip": 18.5, "inner": 60.9, "tail": 70.6, "weight": 28 },
+  "sizeFrom": "AVONET"
+}

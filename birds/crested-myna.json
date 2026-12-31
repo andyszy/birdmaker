@@ -1,0 +1,10 @@
+{
+  "id": "crested-myna",
+  "name": "Crested myna",
+  "scientific": "Acridotheres cristatellus",
+  "parent": "sturnidae",
+  "shape": { "lean": 20, "crest": 0.5 },
+  "paint": { "body": "#2b2b2e", "wing": "#2a2a2d", "tips": "#232326", "patch": "#ece9e3", "tail": "#26262a", "tailTip": "#d9d6d0", "beak": "#ddcfa0", "legs": "#d0a03a", "iris": "#d58a35" },
+  "size": { "beak": 27.1, "beakWidth": 6.1, "beakDepth": 8.1, "leg": 38.1, "wing": 134, "tip": 32.1, "inner": 101.5, "tail": 81.2, "weight": 116.3 },
+  "sizeFrom": "AVONET"
+}

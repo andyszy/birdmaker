@@ -1,0 +1,10 @@
+{
+  "id": "california-gull",
+  "name": "California gull",
+  "scientific": "Larus californicus",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.3 },
+  "paint": { "body": "#ecebe6", "wing": "#8f959b", "tips": "#2a2c2f", "tipSpot": "#ecebe6", "back": "#8f959b", "tail": "#efeeea", "rump": "#efeeea", "beak": "#d9b23c", "bill": "#6d3a2a", "legs": "#b9b85a" },
+  "size": { "beak": 55.7, "beakWidth": 7, "beakDepth": 14.2, "leg": 57, "wing": 377, "tip": 220.2, "inner": 156.8, "tail": 140, "weight": 683.4 },
+  "sizeFrom": "AVONET"
+}

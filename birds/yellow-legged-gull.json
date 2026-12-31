@@ -1,0 +1,10 @@
+{
+  "id": "yellow-legged-gull",
+  "name": "Yellow-legged gull",
+  "scientific": "Larus michahellis",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.35, "tipsFrom": 0.78 },
+  "paint": { "body": "#ecebe6", "wing": "#969ca3", "tips": "#2a2c2f", "tipSpot": "#ecebe6", "back": "#969ca3", "tail": "#efeeea", "rump": "#efeeea", "beak": "#dba52a", "bill": "#cf5a2c", "legs": "#dbb03a", "iris": "#e2d79a" },
+  "size": { "beak": 67.6, "beakWidth": 8.6, "beakDepth": 18.2, "leg": 66, "wing": 422.8, "tip": 231.2, "inner": 191.5, "tail": 163, "weight": 1111.9 },
+  "sizeFrom": "AVONET"
+}

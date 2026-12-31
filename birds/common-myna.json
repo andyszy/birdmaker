@@ -1,0 +1,10 @@
+{
+  "id": "common-myna",
+  "name": "Common myna",
+  "scientific": "Acridotheres tristis",
+  "parent": "sturnidae",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#6d4a36", "wing": "#5e4030", "tips": "#26211f", "patch": "#ece9e3", "head": "#26241f", "throat": "#26241f", "collar": "#3b3029", "breast": "#74503b", "belly": "#87634c", "vent": "#e8e3da", "tail": "#26211f", "tailTip": "#ece9e3", "cheek": "#e2b233", "beak": "#e0ab2c", "legs": "#d9a52e", "ring": "#e2b233" },
+  "size": { "beak": 26.8, "beakWidth": 6.4, "beakDepth": 8, "leg": 38.6, "wing": 139.8, "tip": 32.8, "inner": 106.3, "tail": 84.8, "weight": 116.4 },
+  "sizeFrom": "AVONET"
+}

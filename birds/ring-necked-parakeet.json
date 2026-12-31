@@ -1,0 +1,11 @@
+{
+  "id": "ring-necked-parakeet",
+  "name": "Rose-ringed parakeet",
+  "scientific": "Psittacula krameri",
+  "alsoCalled": ["Alexandrinus krameri"],
+  "parent": "psittaculidae",
+  "shape": { "thick": 0.72, "lean": 40, "hook": 1.9, "bill": 0.8, "fork": -1, "head": 0.95 },
+  "paint": { "body": "#7fae3f", "wing": "#6f9f3a", "tips": "#4f7a35", "head": "#86b548", "collar": "#26241f", "nape": "#b0687a", "throat": "#26241f", "belly": "#93bb55", "tail": "#5f9a72", "beak": "#b32f28", "legs": "#7d8374", "ring": "#cf6a3a" },
+  "size": { "beak": 25.4, "beakWidth": 14.4, "beakDepth": 20.8, "leg": 13.8, "wing": 155.8, "tip": 75.3, "inner": 82.2, "tail": 215.2, "weight": 116.1 },
+  "sizeFrom": "AVONET"
+}

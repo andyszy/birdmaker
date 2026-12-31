@@ -1,0 +1,10 @@
+{
+  "id": "black-vulture",
+  "name": "Black vulture",
+  "scientific": "Coragyps atratus",
+  "parent": "cathartidae",
+  "shape": { "long": 1.05, "lean": 25, "hook": 1.4, "bill": 0.8, "head": 0.7, "neck": 0.6, "arm": 1.2, "tipsFrom": 0.8 },
+  "paint": { "body": "#232325", "wing": "#26262a", "tips": "#b9b6b0", "head": "#6a6765", "crown": "#6a6765", "tail": "#232325", "beak": "#55504a", "legs": "#b9b2a5" },
+  "size": { "beak": 60, "beakWidth": 14.8, "beakDepth": 16.1, "leg": 76.1, "wing": 410.1, "tip": 58.4, "inner": 352.6, "tail": 180, "weight": 1881.7 },
+  "sizeFrom": "AVONET"
+}

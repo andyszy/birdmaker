@@ -1,0 +1,11 @@
+{
+  "id": "pied-currawong",
+  "name": "Pied currawong",
+  "scientific": "Strepera graculina",
+  "parent": "artamidae",
+  "way": "crow",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#212226", "wing": "#212226", "patch": "#ece9e3", "vent": "#ece9e3", "tail": "#212226", "tailTip": "#ece9e3", "beak": "#1a1a1a", "legs": "#1c1c1c", "iris": "#dcb435" },
+  "size": { "beak": 59.6, "beakWidth": 14.3, "beakDepth": 19.8, "leg": 52.6, "wing": 260.6, "tip": 76.7, "inner": 182.5, "tail": 193.8, "weight": 298.9 },
+  "sizeFrom": "AVONET"
+}

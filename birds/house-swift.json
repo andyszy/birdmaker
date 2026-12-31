@@ -1,0 +1,10 @@
+{
+  "id": "house-swift",
+  "name": "House swift",
+  "scientific": "Apus nipalensis",
+  "parent": "apodidae",
+  "shape": { "lean": 30, "foot": 0.5, "folds": 0.8, "flat": 0.9 },
+  "paint": { "body": "#26262a", "wing": "#2f2c2b", "tips": "#26262a", "rump": "#ece9e3", "throat": "#dcd8d0", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 8.9, "beakWidth": 3.2, "beakDepth": 2.1, "leg": 11.3, "wing": 130, "tip": 89, "inner": 42.7, "tail": 48, "weight": 29.8 },
+  "sizeFrom": "AVONET"
+}

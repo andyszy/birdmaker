@@ -1,0 +1,11 @@
+{
+  "id": "blue-jay",
+  "name": "Blue jay",
+  "scientific": "Cyanocitta cristata",
+  "parent": "corvidae",
+  "way": "song",
+  "shape": { "lean": 25, "crest": 0.8 },
+  "paint": { "body": "#d9dadb", "wing": "#4b78b3", "tips": "#3f689f", "bar": "#e9e9e8", "back": "#6d8cb8", "head": "#dfe0e1", "crown": "#5d82b5", "collar": "#26272b", "belly": "#e2e2e1", "tail": "#4b78b3", "tailEdge": "#e9e9e8", "beak": "#232323", "legs": "#2a2a2a" },
+  "size": { "beak": 29.9, "beakWidth": 10.1, "beakDepth": 8.9, "leg": 34.7, "wing": 130, "tip": 22.9, "inner": 108.3, "tail": 121.4, "weight": 88 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "white-eye",
+  "name": "Warbling white-eye",
+  "scientific": "Zosterops japonicus",
+  "alsoCalled": ["Zosterops simplex"],
+  "parent": "zosteropidae",
+  "way": "song",
+  "shape": { "lean": 16, "head": 1.05 },
+  "paint": { "body": "#d2cdb8", "wing": "#8c9a4c", "tips": "#6d7644", "back": "#8c9a4c", "head": "#94a34d", "throat": "#cfc85c", "breast": "#d5cfbc", "tail": "#7c8648", "beak": "#3a3d42", "legs": "#5f6a78", "ring": "#f2f1ec" },
+  "size": { "beak": 13.4, "beakWidth": 2.8, "beakDepth": 2.9, "leg": 17.1, "wing": 56.8, "tip": 11.3, "inner": 45.5, "tail": 41.6, "weight": 11.3 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "neotropic-cormorant",
+  "name": "Neotropic cormorant",
+  "scientific": "Phalacrocorax brasilianus",
+  "alsoCalled": ["Nannopterum brasilianum", "Nannopterum brasilianus"],
+  "parent": "phalacrocoracidae",
+  "shape": { "neck": 2.6, "lean": 28, "head": 0.62, "hook": 0.7, "slender": 0.35, "fan": 0.8 },
+  "paint": { "collar": "#26282a", "body": "#26282a", "wing": "#302e2a", "tips": "#26262a", "throat": "#b8954a", "beak": "#8d8468", "legs": "#232323", "iris": "#2f7a6a" },
+  "size": { "beak": 62.6, "beakWidth": 11.9, "beakDepth": 14.9, "leg": 48.7, "wing": 275.4, "tip": 91.8, "inner": 191.7, "tail": 187.2, "weight": 1239.3 },
+  "sizeFrom": "AVONET"
+}

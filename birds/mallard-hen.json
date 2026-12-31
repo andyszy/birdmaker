@@ -1,0 +1,7 @@
+{
+  "id": "mallard-hen",
+  "name": "Mallard, female",
+  "formOf": "mallard",
+  "shape": { "neck": 0.9, "lean": 4, "head": 0.9, "spoon": true, "fan": 0.8, "tucks": true, "slender": 0.3, "grain": 0.5 },
+  "paint": { "body": "#a08363", "wing": "#7d6650", "tips": "#655445", "bar": "#3a55a0", "back": "#80684f", "head": "#b09674", "crown": "#6d5641", "mask": "#55443a", "breast": "#96785a", "belly": "#b09674", "tail": "#b8a488", "beak": "#b0762f", "legs": "#cf7a2c" }
+}

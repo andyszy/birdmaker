@@ -1,0 +1,9 @@
+{
+  "id": "parulidae",
+  "name": "New World warblers",
+  "scientific": "Parulidae",
+  "parent": "passeriformes",
+  "typical": "yellow-rumped-warbler",
+  "way": "song",
+  "shape": { "lean": 20, "grain": 0.4 }
+}

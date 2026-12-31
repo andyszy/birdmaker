@@ -1,0 +1,11 @@
+{
+  "id": "azure-winged-magpie",
+  "name": "Azure-winged magpie",
+  "scientific": "Cyanopica cyanus",
+  "parent": "corvidae",
+  "way": "flock",
+  "shape": { "lean": 12, "fork": -1 },
+  "paint": { "body": "#b5a99c", "wing": "#7fa6c4", "tips": "#6b90ad", "back": "#a69a90", "crown": "#1f2023", "nape": "#1f2023", "head": "#1f2023", "throat": "#ebe8e1", "breast": "#ccc3b8", "belly": "#cfc7bd", "tail": "#7fa6c4", "tailTip": "#e6e4df", "beak": "#191919", "legs": "#1d1d1d" },
+  "size": { "beak": 29.1, "beakWidth": 8.6, "beakDepth": 8.6, "leg": 35.6, "wing": 141.3, "tip": 20.2, "inner": 120.4, "tail": 212, "weight": 95.9 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "red-billed-blue-magpie",
+  "name": "Red-billed blue magpie",
+  "scientific": "Urocissa erythroryncha",
+  "parent": "corvidae",
+  "way": "song",
+  "shape": { "lean": 15, "fork": -1 },
+  "paint": { "body": "#d9d6d0", "wing": "#4b7fb5", "tips": "#3f6c9b", "back": "#6f8db0", "head": "#1c1d20", "throat": "#1c1d20", "crown": "#1c1d20", "nape": "#cfd3d8", "tail": "#4b7fb5", "tailTip": "#e9e8e4", "beak": "#c8452f", "legs": "#c8452f" },
+  "size": { "beak": 38.7, "beakWidth": 12.1, "beakDepth": 13, "leg": 45.3, "wing": 181.3, "tip": 35, "inner": 146.6, "tail": 366.3, "weight": 151.5 },
+  "sizeFrom": "AVONET"
+}

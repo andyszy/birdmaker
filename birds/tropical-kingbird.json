@@ -1,0 +1,10 @@
+{
+  "id": "tropical-kingbird",
+  "name": "Tropical kingbird",
+  "scientific": "Tyrannus melancholicus",
+  "parent": "tyrannidae",
+  "shape": { "lean": 30 },
+  "paint": { "body": "#d9c041", "wing": "#6d6358", "tips": "#554d45", "back": "#8c9478", "head": "#a3a6a6", "mask": "#6d6f70", "throat": "#dcdad2", "breast": "#a9a85a", "belly": "#d9c041", "tail": "#554d45", "beak": "#1f1d1c", "legs": "#26241f" },
+  "size": { "beak": 23.5, "beakWidth": 9.7, "beakDepth": 7.4, "leg": 18.7, "wing": 108.8, "tip": 25.5, "inner": 81.6, "tail": 91.9, "weight": 37.4 },
+  "sizeFrom": "AVONET"
+}

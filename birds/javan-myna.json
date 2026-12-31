@@ -1,0 +1,10 @@
+{
+  "id": "javan-myna",
+  "name": "Javan myna",
+  "scientific": "Acridotheres javanicus",
+  "parent": "sturnidae",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#46474a", "wing": "#34363a", "tips": "#26272a", "patch": "#ece9e3", "head": "#26272a", "belly": "#55565a", "vent": "#ece9e3", "tail": "#26272a", "tailTip": "#ece9e3", "beak": "#e2b233", "legs": "#dcaa2e", "iris": "#e3d083" },
+  "size": { "beak": 25.9, "beakWidth": 5.9, "beakDepth": 7.2, "leg": 35.9, "wing": 122.6, "tip": 26.1, "inner": 96.5, "tail": 70.5, "weight": 93.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "corella",
+  "name": "Little corella",
+  "scientific": "Cacatua sanguinea",
+  "parent": "cacatuidae",
+  "shape": { "thick": 0.72, "lean": 30, "hook": 1.9, "bill": 0.75, "crest": 0.4 },
+  "paint": { "body": "#ecebe6", "wing": "#e9e8e2", "tips": "#e6e4da", "throat": "#e6ddd6", "beak": "#d8d2c4", "legs": "#6d6a68", "ring": "#8fa5ba" },
+  "size": { "beak": 34, "beakWidth": 15.9, "beakDepth": 30.8, "leg": 24.2, "wing": 256.2, "tip": 95.8, "inner": 160.5, "tail": 121.8, "weight": 523.7 },
+  "sizeFrom": "AVONET"
+}

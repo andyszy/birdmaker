@@ -1,0 +1,8 @@
+{
+  "id": "cisticolidae",
+  "name": "Cisticolas",
+  "scientific": "Cisticolidae",
+  "parent": "passeriformes",
+  "typical": "tailorbird",
+  "way": "song"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "carrion-crow",
+  "name": "Carrion crow",
+  "scientific": "Corvus corone",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#232428", "wing": "#25262b", "tips": "#1c1d21", "beak": "#171717", "legs": "#1b1b1b" },
+  "size": { "beak": 55, "beakWidth": 15.1, "beakDepth": 18.5, "leg": 59.4, "wing": 323.9, "tip": 119.6, "inner": 204.6, "tail": 179.6, "weight": 570 },
+  "sizeFrom": "AVONET"
+}

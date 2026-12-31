@@ -1,0 +1,10 @@
+{
+  "id": "white-stork",
+  "name": "White stork",
+  "scientific": "Ciconia ciconia",
+  "parent": "ciconiidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 3.4, "lean": 18, "head": 0.58, "tibia": 4, "slender": 0.5, "arm": 1.3, "fan": 0.6 },
+  "paint": { "body": "#efeeea", "wing": "#232427", "tips": "#1f2023", "coverts": "#efeeea", "back": "#efeeea", "tail": "#efeeea", "beak": "#b8382a", "legs": "#b8382a" },
+  "size": { "beak": 189.1, "beakWidth": 23.5, "beakDepth": 33.1, "leg": 217.2, "wing": 565.6, "tip": 260.2, "inner": 306.8, "tail": 249.8, "weight": 3445.8 },
+  "sizeFrom": "AVONET"
+}

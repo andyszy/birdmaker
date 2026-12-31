@@ -1,0 +1,8 @@
+{
+  "id": "pycnonotidae",
+  "name": "Bulbuls",
+  "scientific": "Pycnonotidae",
+  "parent": "passeriformes",
+  "typical": "common-bulbul",
+  "way": "song"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "zebra-dove",
+  "name": "Zebra dove",
+  "scientific": "Geopelia striata",
+  "parent": "columbidae",
+  "shape": { "head": 0.8, "neck": 0.2, "lean": 12, "fork": -0.6, "grain": 0.45 },
+  "paint": { "body": "#9c8b7a", "wing": "#8d7c6b", "tips": "#5c5047", "head": "#98a3ad", "throat": "#a9b2b8", "collar": "#8b8680", "breast": "#b98f82", "belly": "#cdbdad", "tail": "#7d6e60", "tailTip": "#ddd6cb", "beak": "#6a7a86", "legs": "#a35a52" },
+  "size": { "beak": 17.2, "beakWidth": 2.5, "beakDepth": 2.9, "leg": 15.5, "wing": 97, "tip": 27.1, "inner": 70.6, "tail": 95, "weight": 56.6 },
+  "sizeFrom": "AVONET"
+}

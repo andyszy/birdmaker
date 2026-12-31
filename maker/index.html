@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bird Maker – Free 3D Bird Models | Tactile Earth</title>
+  <meta name="description" content="250 birds in 3D, from pigeons to pelicans. Change their colors and shape, add your own, and download a free GLB model or transparent PNG.">
+  <link rel="canonical" href="https://tactile.earth/birds/">
+  <link rel="alternate" type="application/json" title="Bird catalog" href="./catalog.json">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bird Maker · Tactile Earth">
+  <meta property="og:description" content="250 birds in 3D. Change one, add your own, and download it as a 3D model or a transparent PNG.">
+  <meta property="og:url" content="https://tactile.earth/birds/">
+  <meta property="og:image" content="https://tactile.earth/birds/birds.png">
+  <meta property="og:image:alt" content="A heron, a mallard, an owl, a cardinal, a rooster, a pigeon and a parrot in a row">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Bird Maker",
+      "url": "https://tactile.earth/birds/",
+      "description": "Find or draw a 3D bird and download it as a GLB model or a transparent PNG.",
+      "image": "https://tactile.earth/birds/birds.png",
+      "applicationCategory": "DesignApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript and WebGL 2",
+      "license": "https://github.com/andyszy/birdmaker/blob/main/LICENSE",
+      "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" }
+    }
+  </script>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header>
+    <a href="https://tactile.earth/">← tactile.earth</a>
+    <h1>Bird Maker</h1>
+    <a href="#draw" id="add">Add a bird</a>
+  </header>
+  <main>
+    <div class="sky">
+      <canvas id="view" aria-label="Your bird. Drag to turn it."></canvas>
+      <p role="alert"></p>
+      <div class="pills top" id="amount" role="group" aria-label="How many birds">
+        <button aria-pressed="true" value="one">One bird</button>
+        <button aria-pressed="false" value="flock">A flock</button>
+      </div>
+      <div class="pills" id="pose" role="group" aria-label="What it does">
+        <button aria-pressed="true" value="stand">Stand</button>
+        <button aria-pressed="false" value="feed">Feed</button>
+        <button aria-pressed="false" value="rest">Rest</button>
+        <button aria-pressed="false" value="glide">Glide</button>
+        <button aria-pressed="false" value="fly">Fly</button>
+      </div>
+    </div>
+    <div class="controls">
+      <div class="title">
+        <div>
+          <h2 id="name"></h2>
+          <p id="about"></p>
+        </div>
+        <label id="kinds" hidden>Kind<select id="form"></select></label>
+        <button id="png" disabled>↓ PNG</button>
+        <button id="glb" disabled>↓ 3D model</button>
+      </div>
+      <details id="draw">
+        <summary>Change this bird, or add your own</summary>
+        <p>Every bird is one small file. Change it here and send it to us on GitHub, without writing any code.</p>
+        <div class="pills choice" id="mode" role="group" aria-label="What you are doing">
+          <button aria-pressed="true" value="change">Change this bird</button>
+          <button aria-pressed="false" value="new">Add a new bird that starts from it</button>
+        </div>
+        <div class="fields" id="who">
+          <label>Name<input id="newName" placeholder="Fieldfare" autocomplete="off"></label>
+          <label>Scientific name<input id="newScientific" placeholder="Turdus pilaris" autocomplete="off"></label>
+          <label>Family<select id="newFamily"></select></label>
+        </div>
+        <h3>Colors</h3>
+        <p>Parts without a color take the one beside them.</p>
+        <div id="paint"></div>
+        <h3>Shape</h3>
+        <label class="slide">Size of the whole bird<output></output><input type="range" id="whole" min="-1.5" max="1.5" step="0.01" value="0"></label>
+        <div class="slides" id="shape"></div>
+        <details id="more"><summary>More shapes</summary><div class="slides" id="moreShape"></div></details>
+        <details id="measures">
+          <summary>Measurements</summary>
+          <p>In millimeters and grams, the way <a href="https://doi.org/10.6084/m9.figshare.16586228">AVONET</a> takes them for 11,000 species.</p>
+          <div id="size"></div>
+          <label>Where they come from<input id="sizeFrom" autocomplete="off"></label>
+        </details>
+        <h3>Your file</h3>
+        <ul id="problems"></ul>
+        <pre id="file" tabindex="0"></pre>
+        <div class="send">
+          <button id="send">Suggest it on GitHub</button>
+          <button id="copy" class="plain">Copy the file</button>
+          <button id="reset" class="plain">Start over</button>
+        </div>
+        <p id="sent" role="status"></p>
+      </details>
+      <fieldset>
+        <legend>Choose a bird</legend>
+        <div class="toolbar">
+          <span id="count"></span>
+          <select id="group" aria-label="Show one group"><option value="">All birds</option></select>
+          <input type="search" id="search" aria-label="Find a bird" placeholder="Find a bird">
+        </div>
+        <p id="empty" hidden>We don't have that bird yet. <a href="#draw" id="missing">Add it</a></p>
+        <div id="birds"></div>
+      </fieldset>
+      <footer>
+        Birds from <a href="https://opencities.dev">OpenCities</a>, shaped after <a href="https://github.com/marcbadger/avian-mesh">3D Bird Reconstruction</a> and measured by <a href="https://doi.org/10.6084/m9.figshare.16586228">AVONET</a>. Their colors are estimates.
+        <br><a href="https://github.com/andyszy/birdmaker">Open-source TypeScript library</a> · <a href="./CREDITS.md">Credits</a> · <a href="./catalog.json">JSON catalog</a> · <a href="./llms.txt">Agent guide</a> · <a href="./LICENSE">License</a>
+      </footer>
+    </div>
+  </main>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

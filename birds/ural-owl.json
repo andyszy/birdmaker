@@ -1,0 +1,10 @@
+{
+  "id": "ural-owl",
+  "name": "Ural owl",
+  "scientific": "Strix uralensis",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.55, "broad": 1.16, "flat": 0.55, "hook": 1.4, "bill": 0.5, "grain": 0.55 },
+  "paint": { "body": "#d8d0c2", "wing": "#a09483", "tips": "#7d7263", "back": "#a09483", "head": "#ccc3b3", "breast": "#ddd5c8", "belly": "#e2dbcf", "tail": "#a09483", "beak": "#cfb45a", "legs": "#ddd5c8", "iris": "#1f1814" },
+  "size": { "beak": 38, "beakWidth": 10.7, "beakDepth": 18, "leg": 50.8, "wing": 352.8, "tip": 101.5, "inner": 249.5, "tail": 259.8, "weight": 780.6 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "psittacidae",
+  "name": "African and New World parrots",
+  "scientific": "Psittacidae",
+  "parent": "psittaciformes",
+  "typical": "monk-parakeet",
+  "way": "parrot"
+}

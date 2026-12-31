@@ -1,0 +1,11 @@
+{
+  "id": "greylag-goose",
+  "name": "Greylag goose",
+  "scientific": "Anser anser",
+  "parent": "anatidae",
+  "way": "graze",
+  "shape": { "neck": 2.4, "lean": 4, "head": 0.7, "spoon": true, "slender": 0.45, "grain": 0.3 },
+  "paint": { "body": "#a3978a", "wing": "#80766c", "tips": "#55504c", "coverts": "#a9aeb3", "head": "#998d80", "breast": "#ada295", "belly": "#bcb3a8", "vent": "#ece9e3", "rump": "#ece9e3", "tail": "#75706a", "tailTip": "#ece9e3", "beak": "#cf8245", "legs": "#cf9282" },
+  "size": { "beak": 61.2, "beakWidth": 22.5, "beakDepth": 21.6, "leg": 76.2, "wing": 435.7, "tip": 204.7, "inner": 229.4, "tail": 136.1, "weight": 3302.4 },
+  "sizeFrom": "AVONET"
+}

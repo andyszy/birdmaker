@@ -1,0 +1,10 @@
+{
+  "id": "spotted-owlet",
+  "name": "Spotted owlet",
+  "scientific": "Athene brama",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.4, "broad": 1.15, "flat": 0.6, "hook": 1.4, "bill": 0.55, "eye": 1.05, "spots": 0.5 },
+  "paint": { "body": "#b8aa95", "wing": "#7d6c5a", "tips": "#655849", "back": "#7d6c5a", "head": "#8c7a66", "brow": "#ece6d8", "collar": "#ece6d8", "breast": "#c9bda9", "belly": "#ddd5c5", "tail": "#7d6c5a", "beak": "#b5b08a", "legs": "#ddd3c2", "iris": "#e0c338", "face": "#a5957f" },
+  "size": { "beak": 19.7, "beakWidth": 7.5, "beakDepth": 11.3, "leg": 25.6, "wing": 153, "tip": 44.5, "inner": 108.5, "tail": 74.2, "weight": 112 },
+  "sizeFrom": "AVONET"
+}

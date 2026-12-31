@@ -1,0 +1,11 @@
+{
+  "id": "pigeon",
+  "name": "Rock pigeon",
+  "scientific": "Columba livia",
+  "parent": "columbidae",
+  "shape": { "head": 0.86, "neck": 0.75, "slender": 0.22, "lean": 18 },
+  "paint": { "body": "#8a909a", "wing": "#a6abb3", "tips": "#5c6069", "bar": "#3c3f46", "head": "#59616c", "throat": "#4b6b5e", "collar": "#5a5f74", "tail": "#8a909a", "tailTip": "#45484f", "rump": "#c9ccd0", "beak": "#4a4745", "legs": "#b5564a", "iris": "#c8671f" },
+  "size": { "beak": 23.2, "beakWidth": 4.3, "beakDepth": 5, "leg": 26.5, "wing": 219.6, "tip": 98.8, "inner": 120.4, "tail": 105.5, "weight": 354.2 },
+  "sizeFrom": "AVONET",
+  "share": 6
+}

@@ -1,0 +1,10 @@
+{
+  "id": "american-crow",
+  "name": "American crow",
+  "scientific": "Corvus brachyrhynchos",
+  "parent": "corvidae",
+  "shape": { "long": 1.18, "deep": 0.86, "neck": 0.35, "lean": 14 },
+  "paint": { "body": "#24252a", "wing": "#26272c", "tips": "#1d1e22", "beak": "#181818", "legs": "#1c1c1c" },
+  "size": { "beak": 51.1, "beakWidth": 14.7, "beakDepth": 17.7, "leg": 59.3, "wing": 309.6, "tip": 109.1, "inner": 199.9, "tail": 177.3, "weight": 448.8 },
+  "sizeFrom": "AVONET"
+}

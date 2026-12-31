@@ -1,0 +1,10 @@
+{
+  "id": "lapwing",
+  "name": "Southern lapwing",
+  "scientific": "Vanellus chilensis",
+  "parent": "charadriidae",
+  "shape": { "lean": 14, "tibia": 1.8, "crest": 0.4 },
+  "paint": { "body": "#a39c94", "wing": "#857d75", "tips": "#232427", "patch": "#ece9e3", "coverts": "#6d8073", "head": "#a5a19c", "throat": "#232427", "collar": "#a5a19c", "breast": "#232427", "belly": "#ece9e3", "tail": "#ece9e3", "tailTip": "#232427", "beak": "#b8453a", "bill": "#232427", "legs": "#b8453a", "iris": "#b3281e" },
+  "size": { "beak": 35.1, "beakWidth": 6.4, "beakDepth": 7.1, "leg": 74.6, "wing": 226, "tip": 72.7, "inner": 153.7, "tail": 101.3, "weight": 327 },
+  "sizeFrom": "AVONET"
+}

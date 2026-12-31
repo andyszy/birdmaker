@@ -1,0 +1,9 @@
+{
+  "id": "threskiornithidae",
+  "name": "Ibises",
+  "scientific": "Threskiornithidae",
+  "parent": "pelecaniformes",
+  "typical": "white-ibis",
+  "way": "ibis",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 2.4, "lean": 14, "head": 0.62, "hook": 0.85, "tibia": 1.6, "slender": 0.5, "fan": 0.6, "tipsFrom": 0.88 }
+}

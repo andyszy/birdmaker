@@ -1,0 +1,10 @@
+{
+  "id": "rufous-bellied-thrush",
+  "name": "Rufous-bellied thrush",
+  "scientific": "Turdus rufiventris",
+  "parent": "turdidae",
+  "shape": { "lean": 22 },
+  "paint": { "body": "#7b6b5b", "wing": "#6d5e4f", "throat": "#b3a898", "breast": "#a08c78", "belly": "#b8652f", "vent": "#b8652f", "tail": "#6a5b4c", "beak": "#b9a24a", "legs": "#7d6f60", "ring": "#d8a83a" },
+  "size": { "beak": 25.2, "beakWidth": 5.3, "beakDepth": 6.7, "leg": 33.4, "wing": 115.5, "tip": 20.1, "inner": 95, "tail": 101.5, "weight": 69.4 },
+  "sizeFrom": "AVONET"
+}

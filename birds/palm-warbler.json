@@ -1,0 +1,9 @@
+{
+  "id": "palm-warbler",
+  "name": "Palm warbler",
+  "scientific": "Setophaga palmarum",
+  "parent": "parulidae",
+  "paint": { "body": "#b5a57a", "wing": "#857755", "tips": "#665b42", "crown": "#8f4f2c", "brow": "#d9c65a", "throat": "#dcc84a", "breast": "#c9b872", "belly": "#cfc6a8", "vent": "#dcc84a", "tail": "#6b5f45", "beak": "#3b3733", "legs": "#3b3733" },
+  "size": { "beak": 12.9, "beakWidth": 2.8, "beakDepth": 3.1, "leg": 19.1, "wing": 63.7, "tip": 12.7, "inner": 50.4, "tail": 51, "weight": 10.3 },
+  "sizeFrom": "AVONET"
+}

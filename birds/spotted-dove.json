@@ -1,0 +1,12 @@
+{
+  "id": "spotted-dove",
+  "name": "Spotted dove",
+  "scientific": "Spilopelia chinensis",
+  "alsoCalled": ["Streptopelia chinensis"],
+  "parent": "columbidae",
+  "way": "pair",
+  "shape": { "head": 0.75, "neck": 0.25, "lean": 12, "fork": -0.5, "grain": 0.2 },
+  "paint": { "body": "#a98f84", "wing": "#8b7664", "tips": "#54483e", "head": "#a7a3a1", "breast": "#b8948c", "collar": "#3a3735", "belly": "#b89c94", "tail": "#6d5f54", "tailTip": "#e6e1d9", "beak": "#3b3937", "legs": "#a5493f" },
+  "size": { "beak": 19.9, "beakWidth": 3.5, "beakDepth": 3.5, "leg": 19.9, "wing": 138.8, "tip": 42, "inner": 96.7, "tail": 127.3, "weight": 159 },
+  "sizeFrom": "AVONET"
+}

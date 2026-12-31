@@ -1,0 +1,10 @@
+{
+  "id": "powerful-owl",
+  "name": "Powerful owl",
+  "scientific": "Ninox strenua",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 52, "head": 1.05, "broad": 1.1, "flat": 0.62, "hook": 1.4, "bill": 0.6, "grain": 0.7 },
+  "paint": { "body": "#ddd5c5", "wing": "#65564a", "tips": "#55483d", "back": "#65564a", "head": "#6d5e51", "breast": "#ddd3c0", "belly": "#e2dacb", "tail": "#65564a", "beak": "#75777a", "legs": "#ddd3c2", "iris": "#e0bd30", "face": "#8d7f70" },
+  "size": { "beak": 48, "beakWidth": 15.9, "beakDepth": 26.1, "leg": 57.5, "wing": 400.8, "tip": 116.8, "inner": 281.9, "tail": 261.7, "weight": 1346 },
+  "sizeFrom": "AVONET"
+}

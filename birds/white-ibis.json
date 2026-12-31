@@ -1,0 +1,10 @@
+{
+  "id": "white-ibis",
+  "name": "American white ibis",
+  "scientific": "Eudocimus albus",
+  "parent": "threskiornithidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 2.4, "lean": 14, "head": 0.62, "hook": 0.85, "tibia": 1.8, "slender": 0.5, "fan": 0.6, "tipsFrom": 0.9 },
+  "paint": { "body": "#f0efeb", "wing": "#efeeea", "tips": "#232427", "mask": "#cf6a55", "beak": "#cf6a55", "legs": "#cf7a68", "iris": "#a5c0dc" },
+  "size": { "beak": 144.1, "beakWidth": 12.2, "beakDepth": 17, "leg": 90.4, "wing": 280.2, "tip": 97.2, "inner": 179.3, "tail": 102.4, "weight": 889.7 },
+  "sizeFrom": "AVONET"
+}

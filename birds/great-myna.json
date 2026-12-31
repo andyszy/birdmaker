@@ -1,0 +1,11 @@
+{
+  "id": "great-myna",
+  "name": "Great myna",
+  "scientific": "Acridotheres grandis",
+  "alsoCalled": ["Acridotheres fuscus"],
+  "parent": "sturnidae",
+  "shape": { "lean": 20, "crest": 0.6 },
+  "paint": { "body": "#33343a", "wing": "#2d2e33", "tips": "#222327", "patch": "#ece9e3", "head": "#26272b", "breast": "#3b3c42", "vent": "#e8e3da", "tail": "#26272b", "tailTip": "#ece9e3", "beak": "#e0ab2c", "legs": "#d9a52e" },
+  "size": { "beak": 25.9, "beakWidth": 6.6, "beakDepth": 7.9, "leg": 36.5, "wing": 134.6, "tip": 33.5, "inner": 101.2, "tail": 77.2, "weight": 98.9 },
+  "sizeFrom": "AVONET"
+}

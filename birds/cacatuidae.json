@@ -1,0 +1,8 @@
+{
+  "id": "cacatuidae",
+  "name": "Cockatoos",
+  "scientific": "Cacatuidae",
+  "parent": "psittaciformes",
+  "typical": "sulphur-crested-cockatoo",
+  "way": "parrot"
+}

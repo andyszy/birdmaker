@@ -1,0 +1,10 @@
+{
+  "id": "ring-billed-gull",
+  "name": "Ring-billed gull",
+  "scientific": "Larus delawarensis",
+  "parent": "laridae",
+  "shape": { "thick": 0.8, "long": 1.18, "deep": 0.85, "neck": 0.5, "lean": 4, "head": 0.86, "hook": 0.25, "tipsFrom": 0.8 },
+  "paint": { "body": "#ecebe6", "wing": "#b0b5b9", "tips": "#2a2c2f", "tipSpot": "#ecebe6", "back": "#b0b5b9", "tail": "#efeeea", "rump": "#efeeea", "beak": "#dcbc4a", "bill": "#33302c", "legs": "#d3c04a", "iris": "#e6dfa8" },
+  "size": { "beak": 48.1, "beakWidth": 6.2, "beakDepth": 13, "leg": 51.2, "wing": 366, "tip": 205.5, "inner": 160, "tail": 133.2, "weight": 516.3 },
+  "sizeFrom": "AVONET"
+}

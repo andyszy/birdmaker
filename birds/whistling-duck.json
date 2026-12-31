@@ -1,0 +1,10 @@
+{
+  "id": "whistling-duck",
+  "name": "Lesser whistling duck",
+  "scientific": "Dendrocygna javanica",
+  "parent": "anatidae",
+  "shape": { "head": 0.9, "neck": 1.6, "slender": 0.4 },
+  "paint": { "body": "#a5683c", "wing": "#55443a", "tips": "#2f2b29", "coverts": "#8f4526", "crown": "#6b523f", "head": "#c9ae8a", "throat": "#d9c6a5", "breast": "#b88a58", "belly": "#a5602f", "flank": "#b3764a", "tail": "#33292a", "beak": "#4a4d55", "legs": "#55606a" },
+  "size": { "beak": 43.5, "beakWidth": 15.7, "beakDepth": 13.1, "leg": 41.6, "wing": 193.8, "tip": 62.8, "inner": 128, "tail": 51.2, "weight": 519.6 },
+  "sizeFrom": "AVONET"
+}

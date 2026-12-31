@@ -1,0 +1,10 @@
+{
+  "id": "white-throated-kingfisher",
+  "name": "White-throated kingfisher",
+  "scientific": "Halcyon smyrnensis",
+  "parent": "alcedinidae",
+  "shape": { "lean": 38, "head": 1.35 },
+  "paint": { "body": "#6d3a24", "wing": "#2f8fae", "tips": "#26241f", "coverts": "#55321f", "back": "#2f8fae", "head": "#6d3a24", "throat": "#ece9e3", "breast": "#ece9e3", "belly": "#6d3a24", "tail": "#2f8fae", "beak": "#b8382a", "legs": "#b8382a" },
+  "size": { "beak": 59.8, "beakWidth": 13.7, "beakDepth": 14.3, "leg": 15, "wing": 113.2, "tip": 24.5, "inner": 88.7, "tail": 78.3, "weight": 91.4 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "snowy-egret",
+  "name": "Snowy egret",
+  "scientific": "Egretta thula",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 4.2, "lean": 24, "head": 0.62, "tibia": 2.8, "slender": 0.74, "arm": 1.2, "fan": 0.6 },
+  "paint": { "body": "#f0efeb", "wing": "#efeeea", "tips": "#ecebe7", "mask": "#dcc03a", "beak": "#232427", "legs": "#26262a", "iris": "#dcd08a" },
+  "size": { "beak": 86.3, "beakWidth": 9.4, "beakDepth": 12, "leg": 93.3, "wing": 252.8, "tip": 79.8, "inner": 167.3, "tail": 110.3, "weight": 371 },
+  "sizeFrom": "AVONET"
+}

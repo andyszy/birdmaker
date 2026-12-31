@@ -1,0 +1,10 @@
+{
+  "id": "american-coot",
+  "name": "American coot",
+  "scientific": "Fulica americana",
+  "parent": "rallidae",
+  "shape": { "neck": 0.6, "lean": 0, "head": 0.85, "foot": 1.5, "fan": 0.6 },
+  "paint": { "body": "#45474c", "wing": "#45474c", "tips": "#3a3c40", "head": "#232427", "throat": "#232427", "vent": "#ece9e3", "beak": "#ece9e3", "bill": "#8c3a2a", "legs": "#9aa55a", "iris": "#7d231c" },
+  "size": { "beak": 37.3, "beakWidth": 5.9, "beakDepth": 10.7, "leg": 54.8, "wing": 183.1, "tip": 65.8, "inner": 115.7, "tail": 50.6, "weight": 636.7 },
+  "sizeFrom": "AVONET"
+}

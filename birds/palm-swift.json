@@ -1,0 +1,10 @@
+{
+  "id": "palm-swift",
+  "name": "Asian palm swift",
+  "scientific": "Cypsiurus balasiensis",
+  "parent": "apodidae",
+  "shape": { "lean": 30, "fork": 1.1, "foot": 0.5, "folds": 0.8, "flat": 0.9 },
+  "paint": { "body": "#55493f", "wing": "#4a4037", "tips": "#3b342d", "throat": "#7d7265", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 6.5, "beakWidth": 3.5, "beakDepth": 2.1, "leg": 9.1, "wing": 114.7, "tip": 78.1, "inner": 36.3, "tail": 59.9, "weight": 9.1 },
+  "sizeFrom": "AVONET"
+}

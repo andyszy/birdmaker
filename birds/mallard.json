@@ -1,0 +1,10 @@
+{
+  "id": "mallard",
+  "name": "Mallard",
+  "scientific": "Anas platyrhynchos",
+  "parent": "anatidae",
+  "shape": { "neck": 0.9, "lean": 4, "head": 0.9, "spoon": true, "fan": 0.8, "tucks": true, "slender": 0.3 },
+  "paint": { "body": "#b3afa9", "wing": "#857a6f", "tips": "#655c54", "bar": "#3a55a0", "back": "#8f8277", "head": "#1f5a3c", "crown": "#1f5a3c", "throat": "#1f5a3c", "nape": "#1f5a3c", "collar": "#ece9e3", "breast": "#5f3627", "belly": "#c3bfb9", "flank": "#bab6b0", "vent": "#26262a", "rump": "#26262a", "tail": "#ddd9d2", "beak": "#bfae3f", "legs": "#cf7a2c" },
+  "size": { "beak": 58.5, "beakWidth": 20.8, "beakDepth": 17.8, "leg": 40.6, "wing": 263.4, "tip": 133.5, "inner": 129.9, "tail": 86.9, "weight": 843.4 },
+  "sizeFrom": "AVONET"
+}

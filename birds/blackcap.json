@@ -1,0 +1,11 @@
+{
+  "id": "blackcap",
+  "name": "Eurasian blackcap",
+  "scientific": "Sylvia atricapilla",
+  "parent": "sylviidae",
+  "way": "song",
+  "shape": { "lean": 20 },
+  "paint": { "body": "#9a9a94", "wing": "#7a7a72", "tips": "#62625c", "crown": "#1f1f22", "head": "#a5a5a0", "breast": "#aeaea8", "belly": "#c9c6be", "tail": "#6b6b64", "beak": "#3b3c42", "legs": "#55585c" },
+  "size": { "beak": 15.2, "beakWidth": 3.2, "beakDepth": 3.4, "leg": 20.8, "wing": 75.9, "tip": 20.5, "inner": 55.4, "tail": 62.2, "weight": 16.7 },
+  "sizeFrom": "AVONET"
+}

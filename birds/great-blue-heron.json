@@ -1,0 +1,10 @@
+{
+  "id": "great-blue-heron",
+  "name": "Great blue heron",
+  "scientific": "Ardea herodias",
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 4.6, "lean": 26, "head": 0.6, "tibia": 3.2, "slender": 0.74, "arm": 1.4, "fan": 0.6 },
+  "paint": { "body": "#9a9fa8", "wing": "#7f8894", "tips": "#2f3238", "head": "#e6e4df", "crown": "#232427", "nape": "#a8908c", "throat": "#ece9e3", "collar": "#a8958f", "breast": "#b5b1ae", "belly": "#85858a", "tail": "#7f8894", "beak": "#cfa23a", "legs": "#6a6350", "iris": "#dcc03a" },
+  "size": { "beak": 145.2, "beakWidth": 15.8, "beakDepth": 23.7, "leg": 167.5, "wing": 463.5, "tip": 169.5, "inner": 294, "tail": 159.2, "weight": 2523.4 },
+  "sizeFrom": "AVONET"
+}

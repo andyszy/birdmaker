@@ -1,0 +1,10 @@
+{
+  "id": "sooty-headed-bulbul",
+  "name": "Sooty-headed bulbul",
+  "scientific": "Pycnonotus aurigaster",
+  "parent": "pycnonotidae",
+  "shape": { "lean": 20, "crest": 0.35 },
+  "paint": { "body": "#8d8074", "wing": "#75695c", "tips": "#5f554a", "crown": "#1f1d1c", "mask": "#1f1d1c", "throat": "#d5cfc5", "breast": "#c2b9ad", "belly": "#cfc6ba", "vent": "#b8321f", "rump": "#dcd8d0", "tail": "#4a4037", "tailTip": "#e4e1da", "beak": "#1c1c1c", "legs": "#26241f" },
+  "size": { "beak": 19.4, "beakWidth": 4.1, "beakDepth": 4.8, "leg": 21.9, "wing": 91.8, "tip": 14, "inner": 76.4, "tail": 82.4, "weight": 44.3 },
+  "sizeFrom": "AVONET"
+}

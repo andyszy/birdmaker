@@ -1,0 +1,11 @@
+{
+  "id": "eastern-cattle-egret",
+  "name": "Eastern cattle egret",
+  "scientific": "Bubulcus coromandus",
+  "alsoCalled": ["Ardea coromanda"],
+  "parent": "ardeidae",
+  "shape": { "long": 1.15, "wide": 0.8, "deep": 0.78, "neck": 2.2, "tucks": true, "lean": 22, "head": 0.72, "tibia": 1.6, "slender": 0.4, "arm": 1.1, "fan": 0.6 },
+  "paint": { "body": "#f0efeb", "wing": "#efeeea", "tips": "#ecebe7", "crown": "#e0b87d", "beak": "#d9b23a", "legs": "#45423a", "iris": "#dcd08a" },
+  "size": { "beak": 63.3, "beakWidth": 8.6, "beakDepth": 11.5, "leg": 76.8, "wing": 244.4, "tip": 73, "inner": 171.2, "tail": 90.9, "weight": 366 },
+  "sizeFrom": "AVONET"
+}

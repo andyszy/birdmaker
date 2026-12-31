@@ -1,0 +1,10 @@
+{
+  "id": "red-bellied-woodpecker",
+  "name": "Red-bellied woodpecker",
+  "scientific": "Melanerpes carolinus",
+  "parent": "picidae",
+  "shape": { "lean": 40, "spots": 0.6 },
+  "paint": { "body": "#c9bfb0", "wing": "#55534f", "tips": "#2f2e2e", "back": "#6b6863", "head": "#c9bfb0", "crown": "#b8321f", "nape": "#b8321f", "throat": "#c9bfb0", "belly": "#c9a893", "tail": "#3b3a3a", "beak": "#33353a", "legs": "#6b6f6a" },
+  "size": { "beak": 32.6, "beakWidth": 7.1, "beakDepth": 7.6, "leg": 21.1, "wing": 127.2, "tip": 35.5, "inner": 90.4, "tail": 76.8, "weight": 69.5 },
+  "sizeFrom": "AVONET"
+}

@@ -1,0 +1,8 @@
+{
+  "id": "accipitridae",
+  "name": "Hawks, eagles and kites",
+  "scientific": "Accipitridae",
+  "parent": "accipitriformes",
+  "typical": "red-tailed-hawk",
+  "way": "soar"
+}

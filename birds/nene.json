@@ -1,0 +1,11 @@
+{
+  "id": "nene",
+  "name": "Nēnē (Hawaiian goose)",
+  "scientific": "Branta sandvicensis",
+  "parent": "anatidae",
+  "way": "graze",
+  "shape": { "neck": 2, "lean": 8, "head": 0.7, "spoon": true, "slender": 0.35, "grain": 0.5 },
+  "paint": { "body": "#9c8e7d", "wing": "#75695b", "tips": "#4f473f", "head": "#201f1f", "crown": "#201f1f", "throat": "#201f1f", "nape": "#c3a878", "cheek": "#cbb07f", "collar": "#d2bd97", "breast": "#b5a792", "belly": "#aea08c", "vent": "#ece9e3", "tail": "#201f1f", "beak": "#1c1c1c", "legs": "#26262a" },
+  "size": { "beak": 43.8, "beakWidth": 16.8, "beakDepth": 13.5, "leg": 80.9, "wing": 364, "tip": 146.8, "inner": 217, "tail": 141.6, "weight": 2044.1 },
+  "sizeFrom": "AVONET"
+}

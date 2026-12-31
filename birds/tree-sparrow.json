@@ -1,0 +1,9 @@
+{
+  "id": "tree-sparrow",
+  "name": "Eurasian tree sparrow",
+  "scientific": "Passer montanus",
+  "parent": "passeridae",
+  "paint": { "body": "#b3a898", "wing": "#84593a", "tips": "#58432f", "bar": "#e4ddd1", "back": "#8a6040", "head": "#e0dbd1", "crown": "#7a4527", "nape": "#7a4527", "throat": "#26231f", "cheek": "#2c2824", "breast": "#b8ae9f", "belly": "#c6bdaf", "tail": "#5f4a39", "beak": "#26241f", "legs": "#a5806e" },
+  "size": { "beak": 13.2, "beakWidth": 5.5, "beakDepth": 6.5, "leg": 16.4, "wing": 67.9, "tip": 16.7, "inner": 51.2, "tail": 51, "weight": 21.4 },
+  "sizeFrom": "AVONET"
+}

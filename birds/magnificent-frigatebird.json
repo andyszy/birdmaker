@@ -1,0 +1,9 @@
+{
+  "id": "magnificent-frigatebird",
+  "name": "Magnificent frigatebird",
+  "scientific": "Fregata magnificens",
+  "parent": "fregatidae",
+  "paint": { "body": "#232326", "wing": "#26272a", "tips": "#1f2023", "throat": "#b3281e", "beak": "#8d8f94", "legs": "#55403c" },
+  "size": { "beak": 121.9, "beakWidth": 25.8, "beakDepth": 22.5, "leg": 28.9, "wing": 642, "tip": 413, "inner": 232.2, "tail": 439.8, "weight": 1490.5 },
+  "sizeFrom": "AVONET"
+}

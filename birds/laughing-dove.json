@@ -1,0 +1,12 @@
+{
+  "id": "laughing-dove",
+  "name": "Laughing dove",
+  "scientific": "Spilopelia senegalensis",
+  "alsoCalled": ["Streptopelia senegalensis"],
+  "parent": "columbidae",
+  "way": "pair",
+  "shape": { "head": 0.78, "neck": 0.2, "lean": 12, "fork": -0.5 },
+  "paint": { "body": "#b98e7e", "wing": "#9a7059", "tips": "#51494a", "coverts": "#8d99a6", "head": "#bf9490", "collar": "#54413a", "belly": "#e2d6ce", "tail": "#7d7473", "tailEdge": "#e9e5e0", "beak": "#3a3736", "legs": "#a5564d" },
+  "size": { "beak": 17.8, "beakWidth": 2.7, "beakDepth": 3, "leg": 18.9, "wing": 132.2, "tip": 45.1, "inner": 86.9, "tail": 108.5, "weight": 82.1 },
+  "sizeFrom": "AVONET"
+}

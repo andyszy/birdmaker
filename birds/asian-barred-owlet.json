@@ -1,0 +1,10 @@
+{
+  "id": "asian-barred-owlet",
+  "name": "Asian barred owlet",
+  "scientific": "Glaucidium cuculoides",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 50, "head": 1.4, "broad": 1.14, "flat": 0.6, "hook": 1.4, "bill": 0.6, "grain": 0.7 },
+  "paint": { "body": "#a58f73", "wing": "#755f4a", "tips": "#5f4d3d", "back": "#755f4a", "head": "#80694f", "throat": "#ece6d8", "breast": "#96805f", "belly": "#ddd3c0", "tail": "#755f4a", "tailTip": "#ddd3c0", "beak": "#b5b56a", "legs": "#ddd3c2", "iris": "#e0c338", "face": "#8f7a60" },
+  "size": { "beak": 20.7, "beakWidth": 8, "beakDepth": 13.4, "leg": 23.4, "wing": 147.8, "tip": 34.5, "inner": 113.2, "tail": 81, "weight": 198.2 },
+  "sizeFrom": "AVONET"
+}

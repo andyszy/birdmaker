@@ -1,0 +1,10 @@
+{
+  "id": "starling",
+  "name": "Common starling",
+  "scientific": "Sturnus vulgaris",
+  "parent": "sturnidae",
+  "shape": { "lean": 22, "head": 0.95, "spots": 0.6 },
+  "paint": { "body": "#2c2f33", "wing": "#3a3633", "tips": "#35302c", "head": "#2a3038", "throat": "#2b3834", "breast": "#2d3a35", "back": "#333230", "tail": "#2f2d2c", "beak": "#d8b445", "legs": "#a56a4c" },
+  "size": { "beak": 30.2, "beakWidth": 6.6, "beakDepth": 6.5, "leg": 29, "wing": 128.3, "tip": 49.2, "inner": 79.1, "tail": 65.8, "weight": 77.1 },
+  "sizeFrom": "AVONET"
+}

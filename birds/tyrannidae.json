@@ -1,0 +1,8 @@
+{
+  "id": "tyrannidae",
+  "name": "Tyrant flycatchers",
+  "scientific": "Tyrannidae",
+  "parent": "passeriformes",
+  "typical": "tropical-kingbird",
+  "way": "song"
+}

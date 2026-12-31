@@ -1,0 +1,10 @@
+{
+  "id": "chickadee",
+  "name": "Black-capped chickadee",
+  "scientific": "Poecile atricapillus",
+  "parent": "paridae",
+  "shape": { "lean": 20, "head": 1.1 },
+  "paint": { "body": "#c9b9a4", "wing": "#6b6e72", "tips": "#55585c", "back": "#8b8a80", "head": "#1d1f22", "crown": "#1d1f22", "cheek": "#ece9e3", "throat": "#1d1f22", "breast": "#dcd6cb", "tail": "#5f6266", "beak": "#232323", "legs": "#55606a" },
+  "size": { "beak": 10.3, "beakWidth": 3.7, "beakDepth": 4, "leg": 16.8, "wing": 64.4, "tip": 12, "inner": 52.5, "tail": 61.7, "weight": 10.8 },
+  "sizeFrom": "AVONET"
+}

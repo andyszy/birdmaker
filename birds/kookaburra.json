@@ -1,0 +1,10 @@
+{
+  "id": "kookaburra",
+  "name": "Laughing kookaburra",
+  "scientific": "Dacelo novaeguineae",
+  "parent": "alcedinidae",
+  "shape": { "lean": 38, "head": 1.3, "flat": 1.05 },
+  "paint": { "body": "#ddd8cd", "wing": "#6b5342", "tips": "#55443a", "coverts": "#6d8f9e", "back": "#6b5342", "head": "#dfdace", "crown": "#7a6350", "mask": "#55443a", "belly": "#e2ddd2", "tail": "#a86d45", "tailTip": "#e4e1da", "beak": "#3a3632", "bill": "#55504a", "legs": "#8d8672" },
+  "size": { "beak": 68.6, "beakWidth": 22.6, "beakDepth": 24.4, "leg": 26.8, "wing": 216.1, "tip": 62.5, "inner": 152.3, "tail": 153.1, "weight": 333.8 },
+  "sizeFrom": "AVONET"
+}

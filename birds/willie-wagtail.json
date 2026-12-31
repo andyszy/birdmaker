@@ -1,0 +1,11 @@
+{
+  "id": "willie-wagtail",
+  "name": "Willie wagtail",
+  "scientific": "Rhipidura leucophrys",
+  "parent": "rhipiduridae",
+  "way": "lawn",
+  "shape": { "lean": 22, "arch": 0.4 },
+  "paint": { "body": "#1f2023", "wing": "#26241f", "tips": "#2a2724", "brow": "#ece9e3", "belly": "#ece9e3", "breast": "#ece9e3", "collar": "#1f2023", "tail": "#1f2023", "beak": "#1a1a1a", "legs": "#1c1c1c" },
+  "size": { "beak": 18.1, "beakWidth": 5.1, "beakDepth": 4.1, "leg": 26.1, "wing": 99, "tip": 19.5, "inner": 81, "tail": 101.5, "weight": 27.4 },
+  "sizeFrom": "AVONET"
+}

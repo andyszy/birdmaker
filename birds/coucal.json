@@ -1,0 +1,11 @@
+{
+  "id": "coucal",
+  "name": "Greater coucal",
+  "scientific": "Centropus sinensis",
+  "parent": "cuculidae",
+  "way": "crow",
+  "shape": { "lean": 8 },
+  "paint": { "body": "#1d2130", "wing": "#8f4a26", "tips": "#7a3d1f", "head": "#1b1f2e", "tail": "#1b2030", "beak": "#1c1c1c", "legs": "#26241f", "iris": "#a5281e" },
+  "size": { "beak": 46.6, "beakWidth": 9.9, "beakDepth": 16.3, "leg": 55.6, "wing": 212.4, "tip": 30.9, "inner": 181.9, "tail": 260.9, "weight": 280.7 },
+  "sizeFrom": "AVONET"
+}

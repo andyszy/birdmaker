@@ -1,0 +1,10 @@
+{
+  "id": "scaly-munia",
+  "name": "Scaly munia",
+  "scientific": "Lonchura punctulata",
+  "parent": "estrildidae",
+  "shape": { "lean": 22, "grain": 0.8 },
+  "paint": { "body": "#8f6846", "wing": "#85603f", "tips": "#6b4c33", "head": "#7a4a2c", "throat": "#6b3c22", "breast": "#c9b8a0", "belly": "#d5c8b2", "back": "#85603f", "tail": "#94764c", "beak": "#3b3c42", "legs": "#55585c" },
+  "size": { "beak": 11.8, "beakWidth": 6.7, "beakDepth": 7.5, "leg": 14, "wing": 52.6, "tip": 11.9, "inner": 42.4, "tail": 39, "weight": 13.6 },
+  "sizeFrom": "AVONET"
+}

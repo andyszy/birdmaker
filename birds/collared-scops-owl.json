@@ -1,0 +1,10 @@
+{
+  "id": "collared-scops-owl",
+  "name": "Collared scops owl",
+  "scientific": "Otus lettia",
+  "parent": "strigidae",
+  "shape": { "owl": true, "lean": 54, "head": 1.45, "broad": 1.15, "flat": 0.58, "hook": 1.4, "bill": 0.5, "ears": 0.65, "eye": 1.1, "grain": 0.6 },
+  "paint": { "body": "#b09d82", "wing": "#85735d", "tips": "#6d5e4c", "back": "#85735d", "collar": "#d3c3a8", "breast": "#b8a58a", "belly": "#c3b298", "tail": "#85735d", "beak": "#b5ab8a", "legs": "#c3b298", "iris": "#4a2f1c" },
+  "size": { "beak": 21.2, "beakWidth": 6.6, "beakDepth": 10.6, "leg": 33.8, "wing": 155.8, "tip": 39.8, "inner": 116, "tail": 81.2, "weight": 139 },
+  "sizeFrom": "AVONET"
+}

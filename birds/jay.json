@@ -1,0 +1,11 @@
+{
+  "id": "jay",
+  "name": "Eurasian jay",
+  "scientific": "Garrulus glandarius",
+  "parent": "corvidae",
+  "way": "song",
+  "shape": { "lean": 18 },
+  "paint": { "body": "#b0897c", "wing": "#2e2d30", "coverts": "#6c93b8", "patch": "#eceae5", "back": "#a98174", "head": "#b58d80", "crown": "#b9a097", "throat": "#e8e3dc", "rump": "#efede8", "tail": "#26262a", "beak": "#2a2a2a", "legs": "#a58a72", "iris": "#b9c4cc" },
+  "size": { "beak": 33, "beakWidth": 9, "beakDepth": 11.6, "leg": 39.1, "wing": 181.1, "tip": 35.4, "inner": 147.3, "tail": 150.2, "weight": 159.5 },
+  "sizeFrom": "AVONET"
+}

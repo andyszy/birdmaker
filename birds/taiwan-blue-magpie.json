@@ -1,0 +1,11 @@
+{
+  "id": "taiwan-blue-magpie",
+  "name": "Taiwan blue magpie",
+  "scientific": "Urocissa caerulea",
+  "parent": "corvidae",
+  "way": "song",
+  "shape": { "lean": 15, "fork": -1 },
+  "paint": { "body": "#2f5f9e", "wing": "#2f63a8", "tips": "#27528c", "head": "#1c1d20", "throat": "#1c1d20", "collar": "#1c1d20", "tail": "#2f63a8", "tailTip": "#e9e8e4", "beak": "#c23a2a", "legs": "#c23a2a", "iris": "#dccb74" },
+  "size": { "beak": 45.8, "beakWidth": 13.1, "beakDepth": 16.6, "leg": 51.3, "wing": 198.9, "tip": 29.5, "inner": 169.4, "tail": 386.8, "weight": 257 },
+  "sizeFrom": "AVONET"
+}

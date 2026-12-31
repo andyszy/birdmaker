@@ -1,0 +1,8 @@
+{
+  "id": "chick",
+  "name": "Chick",
+  "formOf": "chicken",
+  "share": 5,
+  "shape": { "scale": 0.34, "head": 0.95, "neck": 0.5, "lean": 10, "fan": 0.6, "folds": 0.45, "tail": 0.12, "deep": 1, "wide": 1.05, "long": 0.92 },
+  "paint": { "body": "#d9b45a", "wing": "#b98c45", "head": "#dfbd68", "crown": "#8f6235", "back": "#9a6c3b", "belly": "#e6cf92", "tail": "#a77b40", "beak": "#c9a56a", "legs": "#c2a268" }
+}

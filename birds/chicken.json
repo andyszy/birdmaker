@@ -1,0 +1,11 @@
+{
+  "id": "chicken",
+  "name": "Chicken",
+  "scientific": "Gallus gallus",
+  "alsoCalled": ["Gallus gallus domesticus"],
+  "parent": "phasianidae",
+  "typical": "hen",
+  "way": "chicken",
+  "size": { "beak": 30.9, "beakWidth": 8.9, "beakDepth": 8.9, "leg": 68.1, "wing": 218.2, "tip": 48.9, "inner": 167.6, "tail": 194, "weight": 751.7 },
+  "sizeFrom": "AVONET"
+}
